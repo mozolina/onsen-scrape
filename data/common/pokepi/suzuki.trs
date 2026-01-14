@@ -1,0 +1,79 @@
+R20.wav
+R08.wav
+R21.wav
+R22.wav
+R02.wav
+R01.wav
+R03V.wav
+R23V.wav
+R04V.wav
+R05V.wav
+R06.wav
+R14V.wav
+C17.wav
+C16-2.wav
+R13V.wav
+C4.wav
+R07.wav
+YUKI_ATARI2.wav
+
+clap01 100 R07.wav -5 22050
+clap02 155 R07.wav -5 22050
+dance 100 R20.wav -5 22050
+dance 500 R20.wav -5 22050
+dance 900 R20.wav -5 22050
+dance 1300 R20.wav -5 22050
+dance 1700 R20.wav -5 22050
+dance 2233 R08.wav -5 22050
+dance 2633 R08.wav -5 22050
+dance 3033 R08.wav -5 22050
+dance 3433 R08.wav -5 22050
+dance 3833 R08.wav -5 22050
+dance 4233 R08.wav -5 22050
+dance 4633 R08.wav -5 22050
+dance 5066 R20.wav -5 22050
+dance 5166 R21.wav -10 22050
+dance 5300 R21.wav -7 22050
+dance 5400 R22.wav -5 22050
+dance 6400 R02.wav -5 22050
+dance 6666 R01.wav -7 17200
+jump01 316 R02.wav -8 23150
+jump01 650 R02.wav -5 17200
+jump02 300 R02.wav -7 23150
+jump02 400 R22.wav -10 22050
+jump02 666 R02.wav -5 17200
+korobu 400 C4.wav -5 22050
+run 66 R02.wav -5 22050
+run 466 R02.wav -5 22050
+sd_a03 633 R01.wav -5 22050
+sleep02a 266 R03V.wav -9 22050
+sleep02a 1280 R23V.wav -5 22050
+sleep03b 0 R22.wav -5 0
+sleep02b 33 R04V.wav -5 22050
+sleep03b 33 R06.wav -5 22050
+sleep03b 680 R22.wav -5 0
+sleep03b 3380 R22.wav -5 0
+sleep03b 3766 R14V.wav -5 22050
+talk08 0 C17.wav -5 22050
+talk08 200 C17.wav -5 22050
+te04 440 R22.wav -5 0
+te05 480 R22.wav -5 0
+te07 0 R22.wav -5 0
+te07 66 C16-2.wav -5 22050
+te11 466 R13V.wav -5 22050
+te12 583 R14V.wav -5 22050
+walk 0 R01.wav -5 22050
+walk 666 R01.wav -5 22050
+hammer_df01 420 R22.wav -5 0
+hammer_df02 440 R22.wav -5 0
+hammer_of01 620 R22.wav -5 0
+hammer_of02 440 R22.wav -5 0
+hammer_of03 0 R22.wav -5 0
+ita_uti03 0 R22.wav -5 0
+ita_uti03 1000 R22.wav -5 0
+yuki_02 320 R22.wav -5 0
+yuki_02 960 R22.wav -5 0
+yuki_03 400 R22.wav -5 0
+yuki_03 1440 R22.wav -5 0
+yuki_04 520 R22.wav -5 0
+yuki_04 580 YUKI_ATARI2.wav 0 22050

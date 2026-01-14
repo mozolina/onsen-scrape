@@ -1,0 +1,830 @@
+//──────────────────────────────────────────
+//	プレイヤー情報入力画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "frontend/inpinfo/";
+	&common_tex_folder	= "common/texture/";
+	&pokepi_folder		= "common/pokepi/";
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	<エラーダイアログ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// 3D 設定（ダミー）
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	set_property( &scene, "BG", &data_folder + "inpinfo_bg.jpg" );
+	set_property( &scene, "BGM", &data_folder + "BGM_03.wav" );
+
+	set_property( &scene, "fade_color", "1 1 1" );	// ホワイトアウト
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	// かばんは各オブジェクトよりも背面におきたいので、最初にaddしておく
+	&bag_lt	= create_object( "Sprite" );
+	&bag_rt	= create_object( "Sprite" );
+	&bag_lb	= create_object( "Sprite" );
+	&bag_rb	= create_object( "Sprite" );
+	
+	add_child( &scene, &bag_lt );
+	add_child( &scene, &bag_rt );
+	add_child( &scene, &bag_lb );
+	add_child( &scene, &bag_rb );
+	
+	// ポケピ選択画面・説明ラベル
+	&title_selpokepi	= create_object( "Sprite" );
+	&label_esc			= create_object( "Sprite" );
+	&label_selpokepi	= create_object( "Sprite" );
+	&label_enterpokepi	= create_object( "Sprite" );
+	
+	add_child( &scene, &title_selpokepi );
+	add_child( &scene, &label_esc );
+	add_child( &scene, &label_selpokepi );
+	add_child( &scene, &label_enterpokepi );
+
+	// ポケピ選択メニュー
+	&menu_pokepi = create_object( "VibrateMenu" );
+		&btn_toro	 = create_object( "Button" );
+		&btn_jun	 = create_object( "Button" );
+		&btn_pierre	 = create_object( "Button" );
+		&btn_ricky	 = create_object( "Button" );
+		&btn_suzuki	 = create_object( "Button" );
+		add_child( &menu_pokepi, &btn_toro );
+		add_child( &menu_pokepi, &btn_jun );
+		add_child( &menu_pokepi, &btn_pierre );
+		add_child( &menu_pokepi, &btn_ricky );
+		add_child( &menu_pokepi, &btn_suzuki );
+
+	add_child( &scene, &menu_pokepi );
+	
+	// ポケピ名前入力画面
+	&title_pokepiname	= create_object( "Sprite" );
+	&plate_toro			= create_object( "Sprite" );
+	&plate_jun			= create_object( "Sprite" );
+	&plate_pierre		= create_object( "Sprite" );
+	&plate_ricky		= create_object( "Sprite" );
+	&plate_suzuki		= create_object( "Sprite" );
+	&input_pokepiname	= create_object( "InputBox" );
+	
+	add_child( &scene, &title_pokepiname );
+	add_child( &scene, &plate_toro );
+	add_child( &scene, &plate_jun );
+	add_child( &scene, &plate_pierre );
+	add_child( &scene, &plate_ricky );
+	add_child( &scene, &plate_suzuki );
+	add_child( &scene, &input_pokepiname );
+	
+	// プレイヤー情報画面・説明ラベル
+	&title_playerinfo	= create_object( "Sprite" );
+	&label_enternext	= create_object( "Sprite" );
+	&label_back			= create_object( "Sprite" );
+	
+	add_child( &scene, &title_playerinfo );
+	add_child( &scene, &label_enternext );
+	add_child( &scene, &label_back );
+	
+	// ポケピ名札
+	&mplate_toro		= create_object( "Sprite" );
+	&mplate_jun			= create_object( "Sprite" );
+	&mplate_pierre		= create_object( "Sprite" );
+	&mplate_ricky		= create_object( "Sprite" );
+	&mplate_suzuki		= create_object( "Sprite" );
+	&tbox_pokepiname	= create_object( "TextBox" );
+	
+	add_child( &scene, &mplate_toro );
+	add_child( &scene, &mplate_jun );
+	add_child( &scene, &mplate_pierre );
+	add_child( &scene, &mplate_ricky );
+	add_child( &scene, &mplate_suzuki );
+	add_child( &scene, &tbox_pokepiname );
+	
+	// プレイヤー名パネル
+	&plate_name			= create_object( "Sprite" );
+	&plate_name_flat	= create_object( "Sprite" );
+	&input_name			= create_object( "InputBox" );
+	&tbox_name			= create_object( "TextBox" );
+	
+	add_child( &scene, &plate_name );
+	add_child( &scene, &plate_name_flat );
+	add_child( &scene, &input_name );
+	add_child( &scene, &tbox_name );
+	
+	// 誕生日と年齢パネル
+	&plate_birthday		= create_object( "Sprite" );
+	&plate_birthday_flat= create_object( "Sprite" );
+	&input_month		= create_object( "InputBox" );
+	&tbox_month			= create_object( "TextBox" );
+	&input_day			= create_object( "InputBox" );
+	&tbox_day			= create_object( "TextBox" );
+	&input_age			= create_object( "InputBox" );
+	&tbox_age			= create_object( "TextBox" );
+	
+	add_child( &scene, &plate_birthday );
+	add_child( &scene, &plate_birthday_flat );
+	add_child( &scene, &input_month );
+	add_child( &scene, &tbox_month );
+	add_child( &scene, &input_day );
+	add_child( &scene, &tbox_day );
+	add_child( &scene, &input_age );
+	add_child( &scene, &tbox_age );
+	
+	// 性別・血液型パネル
+	&plate_sexblood		= create_object( "Sprite" );
+	&plate_sexblood_flat= create_object( "Sprite" );
+
+	&menu_sex		= create_object( "Menu" );
+		&btn_male	= create_object( "Button" );
+		&btn_female	= create_object( "Button" );
+		add_child( &menu_sex, &btn_male );
+		add_child( &menu_sex, &btn_female );
+
+	&spr_male		= create_object( "Sprite" );
+	&spr_female		= create_object( "Sprite" );
+
+	&menu_blood		= create_object( "Menu" );
+		&btn_a		= create_object( "Button" );
+		&btn_b		= create_object( "Button" );
+		&btn_o		= create_object( "Button" );
+		&btn_ab		= create_object( "Button" );
+		add_child( &menu_blood, &btn_a );
+		add_child( &menu_blood, &btn_b );
+		add_child( &menu_blood, &btn_o );
+		add_child( &menu_blood, &btn_ab );
+
+	&spr_a			= create_object( "Sprite" );
+	&spr_b			= create_object( "Sprite" );
+	&spr_o			= create_object( "Sprite" );
+	&spr_ab			= create_object( "Sprite" );
+		
+	add_child( &scene, &plate_sexblood );
+	add_child( &scene, &plate_sexblood_flat );
+	add_child( &scene, &menu_sex );
+	add_child( &scene, &spr_male );
+	add_child( &scene, &spr_female );
+	add_child( &scene, &menu_blood );
+	add_child( &scene, &spr_a );
+	add_child( &scene, &spr_b );
+	add_child( &scene, &spr_o );
+	add_child( &scene, &spr_ab );
+	
+	// 決定ボタン
+	&spr_determine = create_object( "Sprite" );
+	add_child( &scene, &spr_determine );
+	
+	// ヘルプパネル
+	&fader				= create_object( "Fader" );
+	&help_pokepi		= create_object( "Sprite" );
+	&help_pokepiname	= create_object( "Sprite" );
+	&help_aboutyou		= create_object( "Sprite" );
+	add_child( &scene, &fader );
+	add_child( &scene, &help_pokepi );
+	add_child( &scene, &help_pokepiname );
+	add_child( &scene, &help_aboutyou );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	// ---------- タイトルラベル
+	
+	&title_x		= 16;
+	&title_y		= 0;
+	&title_width	= 256;
+	&title_height	= 64;
+
+	set_property( &title_selpokepi, "name", "title_selpokepi" );
+	set_property( &title_selpokepi, "filename", &data_folder + "title_selpokepi.png" );
+	set_property( &title_selpokepi, "x", &title_x );
+	set_property( &title_selpokepi, "y", &title_y );
+	set_property( &title_selpokepi, "width", &title_width );
+	set_property( &title_selpokepi, "height", &title_height );
+
+	set_property( &title_pokepiname, "name", "title_pokepiname" );
+	set_property( &title_pokepiname, "visible", 0 );
+	set_property( &title_pokepiname, "filename", &data_folder + "title_pokepiname.png" );
+	set_property( &title_pokepiname, "x", &title_x );
+	set_property( &title_pokepiname, "y", &title_y );
+	set_property( &title_pokepiname, "width", &title_width );
+	set_property( &title_pokepiname, "height", &title_height );
+
+	set_property( &title_playerinfo, "name", "title_playerinfo" );
+	set_property( &title_playerinfo, "visible", 0 );
+	set_property( &title_playerinfo, "filename", &data_folder + "title_playerinfo.png" );
+	set_property( &title_playerinfo, "x", &title_x );
+	set_property( &title_playerinfo, "y", &title_y );
+	set_property( &title_playerinfo, "width", &title_width );
+	set_property( &title_playerinfo, "height", &title_height );
+
+	// ---------- 説明ラベル
+	
+	set_property( &label_esc, "name", "label_esc" );
+	set_property( &label_esc, "filename", &data_folder + "label_esc.png" );
+	set_property( &label_esc, "x", 280 );
+	set_property( &label_esc, "y", 0 );
+	set_property( &label_esc, "width", 128 );
+	set_property( &label_esc, "height", 128 );
+	
+	set_property( &label_selpokepi, "name", "label_selpokepi" );
+	set_property( &label_selpokepi, "filename", &data_folder + "label_selpokepi.png" );
+	set_property( &label_selpokepi, "x", 390 );
+	set_property( &label_selpokepi, "y", 0 );
+	set_property( &label_selpokepi, "width", 128 );
+	set_property( &label_selpokepi, "height", 128 );
+	
+	set_property( &label_back, "name", "label_back" );
+	set_property( &label_back, "visible", 0 );
+	set_property( &label_back, "filename", &data_folder + "label_back.png" );
+	set_property( &label_back, "x", 390 );
+	set_property( &label_back, "y", 0 );
+	set_property( &label_back, "width", 128 );
+	set_property( &label_back, "height", 128 );
+
+	set_property( &label_enterpokepi, "name", "label_enterpokepi" );
+	set_property( &label_enterpokepi, "filename", &data_folder + "label_enterpokepi.png" );
+	set_property( &label_enterpokepi, "x", 510 );
+	set_property( &label_enterpokepi, "y", 0 );
+	set_property( &label_enterpokepi, "width", 128 );
+	set_property( &label_enterpokepi, "height", 128 );
+
+	set_property( &label_enternext, "name", "label_enternext" );
+	set_property( &label_enternext, "visible", 0 );
+	set_property( &label_enternext, "filename", &data_folder + "label_enternext.png" );
+	set_property( &label_enternext, "x", 510 );
+	set_property( &label_enternext, "y", 0 );
+	set_property( &label_enternext, "width", 128 );
+	set_property( &label_enternext, "height", 128 );
+	
+
+	// ---------- ポケピ選択メニュー
+	
+	set_property( &menu_pokepi, "name", "menu_pokepi" );
+	set_property( &menu_pokepi, "focus", 0 );
+	set_property( &menu_pokepi, "vib_amplitude", 5 );
+	set_property( &menu_pokepi, "vib_period", 500 );
+	
+	&button_width	= 128;
+	&button_height	= 128;
+	&y_upper		= 180;
+	&y_lower		= 320;
+
+	set_property( &btn_toro, "name", "btn_toro" );
+	set_property( &btn_toro, "texture_normal", &data_folder + "btn_toro_a.png" );
+	set_property( &btn_toro, "texture_focus",  &data_folder + "btn_toro_b.png" );
+	set_property( &btn_toro, "x", 44 );
+	set_property( &btn_toro, "y", &y_upper );
+	set_property( &btn_toro, "width",  &button_width );
+	set_property( &btn_toro, "height", &button_height );
+	
+	set_property( &btn_jun, "name", "btn_jun" );
+	set_property( &btn_jun, "texture_normal", &data_folder + "btn_jun_a.png" );
+	set_property( &btn_jun, "texture_focus",  &data_folder + "btn_jun_b.png" );
+	set_property( &btn_jun, "x", 128 );
+	set_property( &btn_jun, "y", &y_lower );
+	set_property( &btn_jun, "width",  &button_width );
+	set_property( &btn_jun, "height", &button_height );
+
+	set_property( &btn_pierre, "name", "btn_pierre" );
+	set_property( &btn_pierre, "texture_normal", &data_folder + "btn_pierre_a.png" );
+	set_property( &btn_pierre, "texture_focus",  &data_folder + "btn_pierre_b.png" );
+	set_property( &btn_pierre, "x", 256 );
+	set_property( &btn_pierre, "y", &y_upper );
+	set_property( &btn_pierre, "width",  &button_width );
+	set_property( &btn_pierre, "height", &button_height );
+	
+	set_property( &btn_ricky, "name", "btn_ricky" );
+	set_property( &btn_ricky, "texture_normal", &data_folder + "btn_ricky_a.png" );
+	set_property( &btn_ricky, "texture_focus",  &data_folder + "btn_ricky_b.png" );
+	set_property( &btn_ricky, "x", 384 );
+	set_property( &btn_ricky, "y", &y_lower );
+	set_property( &btn_ricky, "width",  &button_width );
+	set_property( &btn_ricky, "height", &button_height );
+
+	set_property( &btn_suzuki, "name", "btn_suzuki" );
+	set_property( &btn_suzuki, "texture_normal", &data_folder + "btn_suzuki_a.png" );
+	set_property( &btn_suzuki, "texture_focus",  &data_folder + "btn_suzuki_b.png" );
+	set_property( &btn_suzuki, "x", 468 );
+	set_property( &btn_suzuki, "y", &y_upper );
+	set_property( &btn_suzuki, "width",  &button_width );
+	set_property( &btn_suzuki, "height", &button_height );
+	
+	// ---------- ポケピ名前入力
+	&plate_x		= 64;
+	&plate_y		= 184;
+	&plate_width	= 512;
+	&plate_height	= 128;
+
+	set_property( &plate_toro, "name", "plate_toro" );
+	set_property( &plate_toro, "visible", 0 );
+	set_property( &plate_toro, "filename", &data_folder + "plate_toro.png" );
+	set_property( &plate_toro, "x", &plate_x );
+	set_property( &plate_toro, "y", &plate_y );
+	set_property( &plate_toro, "width",  &plate_width );
+	set_property( &plate_toro, "height", &plate_height );
+
+	set_property( &plate_jun, "name", "plate_jun" );
+	set_property( &plate_jun, "visible", 0 );
+	set_property( &plate_jun, "filename", &data_folder + "plate_jun.png" );
+	set_property( &plate_jun, "x", &plate_x );
+	set_property( &plate_jun, "y", &plate_y );
+	set_property( &plate_jun, "width",  &plate_width );
+	set_property( &plate_jun, "height", &plate_height );
+
+	set_property( &plate_pierre, "name", "plate_pierre" );
+	set_property( &plate_pierre, "visible", 0 );
+	set_property( &plate_pierre, "filename", &data_folder + "plate_pierre.png" );
+	set_property( &plate_pierre, "x", &plate_x );
+	set_property( &plate_pierre, "y", &plate_y );
+	set_property( &plate_pierre, "width",  &plate_width );
+	set_property( &plate_pierre, "height", &plate_height );
+
+	set_property( &plate_ricky, "name", "plate_ricky" );
+	set_property( &plate_ricky, "visible", 0 );
+	set_property( &plate_ricky, "filename", &data_folder + "plate_ricky.png" );
+	set_property( &plate_ricky, "x", &plate_x );
+	set_property( &plate_ricky, "y", &plate_y );
+	set_property( &plate_ricky, "width",  &plate_width );
+	set_property( &plate_ricky, "height", &plate_height );
+
+	set_property( &plate_suzuki, "name", "plate_suzuki" );
+	set_property( &plate_suzuki, "visible", 0 );
+	set_property( &plate_suzuki, "filename", &data_folder + "plate_suzuki.png" );
+	set_property( &plate_suzuki, "x", &plate_x );
+	set_property( &plate_suzuki, "y", &plate_y );
+	set_property( &plate_suzuki, "width",  &plate_width );
+	set_property( &plate_suzuki, "height", &plate_height );
+
+	// ラインエディタ
+	set_property( &input_pokepiname, "name", "input_pokepiname" );
+	set_property( &input_pokepiname, "visible", 0 );
+	set_property( &input_pokepiname, "filename", "inpframe.png" );
+	set_property( &input_pokepiname, "font", "ＭＳ Ｐゴシック" );
+	set_property( &input_pokepiname, "font_height", 24 );
+	set_property( &input_pokepiname, "x", 243 );
+	set_property( &input_pokepiname, "y", 228 );
+	set_property( &input_pokepiname, "width", 252 );
+	set_property( &input_pokepiname, "height", 36 );
+	set_property( &input_pokepiname, "auto_ime", 1 );
+	set_property( &input_pokepiname, "digit", 0 );
+
+
+	// ---------- プレイヤー情報入力
+	
+	&pi_edit_font_height = 16;
+	
+	// かばん
+	set_property( &bag_lt, "name", "bag_lt" );
+	set_property( &bag_lt, "visible", 0 );
+	set_property( &bag_lt, "filename", &data_folder + "bag_lt.png" );
+	set_property( &bag_lt, "x", 64 );
+	set_property( &bag_lt, "y", 80 );
+	set_property( &bag_lt, "width",  256 );
+	set_property( &bag_lt, "height", 256 );
+
+	set_property( &bag_rt, "name", "bag_rt" );
+	set_property( &bag_rt, "visible", 0 );
+	set_property( &bag_rt, "filename", &data_folder + "bag_rt.png" );
+	set_property( &bag_rt, "x", 320 );
+	set_property( &bag_rt, "y", 80 );
+	set_property( &bag_rt, "width",  256 );
+	set_property( &bag_rt, "height", 256 );
+
+	set_property( &bag_lb, "name", "bag_lb" );
+	set_property( &bag_lb, "visible", 0 );
+	set_property( &bag_lb, "filename", &data_folder + "bag_lb.png" );
+	set_property( &bag_lb, "x", 64 );
+	set_property( &bag_lb, "y", 336 );
+	set_property( &bag_lb, "width",  256 );
+	set_property( &bag_lb, "height", 128 );
+
+	set_property( &bag_rb, "name", "bag_rb" );
+	set_property( &bag_rb, "visible", 0 );
+	set_property( &bag_rb, "filename", &data_folder + "bag_rb.png" );
+	set_property( &bag_rb, "x", 320 );
+	set_property( &bag_rb, "y", 336 );
+	set_property( &bag_rb, "width",  256 );
+	set_property( &bag_rb, "height", 128 );
+
+	// ポケピ名入力エリア
+	<ポケピ名エリア設定>;
+
+	// プレイヤー名入力エリア
+	set_property( &plate_name, "name", "plate_name" );
+	set_property( &plate_name, "visible", 0 );
+	set_property( &plate_name, "filename", &data_folder + "plate_name.png" );
+	set_property( &plate_name, "x", 16 );
+	set_property( &plate_name, "y", 190 );
+	set_property( &plate_name, "width",  512 );
+	set_property( &plate_name, "height", 128 );
+
+	set_property( &plate_name_flat, "name", "plate_name_flat" );
+	set_property( &plate_name_flat, "visible", 0 );
+	set_property( &plate_name_flat, "filename", &data_folder + "plate_name_f.png" );
+	set_property( &plate_name_flat, "x", 16 );
+	set_property( &plate_name_flat, "y", 190 );
+	set_property( &plate_name_flat, "width",  512 );
+	set_property( &plate_name_flat, "height", 128 );
+	
+	set_property( &input_name, "name", "input_name" );
+	set_property( &input_name, "visible", 0 );
+	set_property( &input_name, "filename", "inpframe.png" );
+	set_property( &input_name, "font", "ＭＳ Ｐゴシック" );
+	set_property( &input_name, "font_height", &pi_edit_font_height );
+	set_property( &input_name, "x", 40 );
+	set_property( &input_name, "y", 230 );
+	set_property( &input_name, "width", 200 );
+	set_property( &input_name, "height", &pi_edit_font_height + 12 );
+	set_property( &input_name, "auto_ime", 1 );
+	set_property( &input_name, "digit", 0 );
+	set_property( &input_name, "limit", 20 );
+
+	set_property( &tbox_name, "name", "text_name" );
+	set_property( &tbox_name, "visible", 0 );
+	set_property( &tbox_name, "font", "" );
+	set_property( &tbox_name, "font_height", 20 );
+	set_property( &tbox_name, "font_color", "0.05 0.05 0.05" );
+	set_property( &tbox_name, "x", 40 );
+	set_property( &tbox_name, "y", 230 );
+	set_property( &tbox_name, "width", 250 );
+	set_property( &tbox_name, "height", 28 );
+
+	// 誕生日エリア
+	&base_x = 80;
+	&base_y = 340;
+	&base_width = 40;
+
+	set_property( &plate_birthday, "name", "plate_birthday" );
+	set_property( &plate_birthday, "visible", 0 );
+	set_property( &plate_birthday, "filename", &data_folder + "plate_birthday.png" );
+	set_property( &plate_birthday, "x", &base_x );
+	set_property( &plate_birthday, "y", 340 );
+	set_property( &plate_birthday, "width",  256 );
+	set_property( &plate_birthday, "height", 128 );
+
+	set_property( &plate_birthday_flat, "name", "plate_birthday_flat" );
+	set_property( &plate_birthday_flat, "visible", 0 );
+	set_property( &plate_birthday_flat, "filename", &data_folder + "plate_birthday_f.png" );
+	set_property( &plate_birthday_flat, "x", &base_x );
+	set_property( &plate_birthday_flat, "y", 340 );
+	set_property( &plate_birthday_flat, "width",  256 );
+	set_property( &plate_birthday_flat, "height", 128 );
+
+	// 月入力
+	set_property( &input_month, "name", "input_month" );
+	set_property( &input_month, "visible", 0 );
+	set_property( &input_month, "filename", "inpframe.png" );
+	set_property( &input_month, "font", "ＭＳ Ｐゴシック" );
+	set_property( &input_month, "font_height", &pi_edit_font_height );
+	set_property( &input_month, "x", &base_x + 60 );
+	set_property( &input_month, "y", &base_y + 42 );
+	set_property( &input_month, "width", &base_width );
+	set_property( &input_month, "height", &pi_edit_font_height + 12 );
+	set_property( &input_month, "auto_ime", 0 );
+	set_property( &input_month, "digit", 1 );
+	set_property( &input_month, "limit", 2 );
+
+	// 月確定テキスト
+	set_property( &tbox_month, "name", "text_month" );
+	set_property( &tbox_month, "visible", 0 );
+	set_property( &tbox_month, "font", "" );
+	set_property( &tbox_month, "font_height", 20 );
+	set_property( &tbox_month, "font_color", "0.05 0.05 0.05" );
+	set_property( &tbox_month, "x", &base_x + 45 );
+	set_property( &tbox_month, "y", &base_y + 45 );
+	set_property( &tbox_month, "width", &base_width + 20 );
+	set_property( &tbox_month, "height", 28 );
+	set_property( &tbox_month, "align", "right" );	// 右寄せ
+
+	// 日入力
+	set_property( &input_day, "name", "input_day" );
+	set_property( &input_day, "visible", 0 );
+	set_property( &input_day, "filename", "inpframe.png" );
+	set_property( &input_day, "font", "ＭＳ Ｐゴシック" );
+	set_property( &input_day, "font_height", &pi_edit_font_height );
+	set_property( &input_day, "x", &base_x + 170 );
+	set_property( &input_day, "y", &base_y + 42 );
+	set_property( &input_day, "width", &base_width );
+	set_property( &input_day, "height", &pi_edit_font_height + 12 );
+	set_property( &input_day, "auto_ime", 0 );
+	set_property( &input_day, "digit", 1 );
+	set_property( &input_day, "limit", 2 );
+
+	// 日確定テキスト
+	set_property( &tbox_day, "name", "text_day" );
+	set_property( &tbox_day, "visible", 0 );
+	set_property( &tbox_day, "font", "" );
+	set_property( &tbox_day, "font_height", 20 );
+	set_property( &tbox_day, "font_color", "0.05 0.05 0.05" );
+	set_property( &tbox_day, "x", &base_x + 150 );
+	set_property( &tbox_day, "y", &base_y + 45 );
+	set_property( &tbox_day, "width", &base_width + 20 );
+	set_property( &tbox_day, "height", 28 );
+	set_property( &tbox_day, "align", "right" );	// 右寄せ
+
+	// 年齢入力
+	set_property( &input_age, "name", "input_age" );
+	set_property( &input_age, "visible", 0 );
+	set_property( &input_age, "filename", "inpframe.png" );
+	set_property( &input_age, "font", "ＭＳ Ｐゴシック" );
+	set_property( &input_age, "font_height", &pi_edit_font_height );
+	set_property( &input_age, "x", &base_x + 170 );
+	set_property( &input_age, "y", &base_y + 82 );
+	set_property( &input_age, "width", &base_width );
+	set_property( &input_age, "height", &pi_edit_font_height + 12 );
+	set_property( &input_age, "auto_ime", 0 );
+	set_property( &input_age, "digit", 1 );
+	set_property( &input_age, "limit", 3 );
+
+	// 年齢確定テキスト
+	set_property( &tbox_age, "name", "text_age" );
+	set_property( &tbox_age, "visible", 0 );
+	set_property( &tbox_age, "font", "" );
+	set_property( &tbox_age, "font_height", 20 );
+	set_property( &tbox_age, "font_color", "0.05 0.05 0.05" );
+	set_property( &tbox_age, "x", &base_x + 150 );
+	set_property( &tbox_age, "y", &base_y + 85 );
+	set_property( &tbox_age, "width", &base_width + 20 );
+	set_property( &tbox_age, "height", 28 );
+	set_property( &tbox_age, "align", "right" );	// 右寄せ
+
+	// 性別血液型エリア設定
+	&base_x			= 336;
+	&base_y			= 210;
+	&button_width	= 64;
+	&button_height	= 32;
+	
+	set_property( &plate_sexblood, "name", "plate_sexblood" );
+	set_property( &plate_sexblood, "visible", 0 );
+	set_property( &plate_sexblood, "filename", &data_folder + "plate_sexblood.png" );
+	set_property( &plate_sexblood, "x", &base_x );
+	set_property( &plate_sexblood, "y", &base_y );
+	set_property( &plate_sexblood, "width",  256 );
+	set_property( &plate_sexblood, "height", 128 );
+
+	set_property( &plate_sexblood_flat, "name", "plate_sexblood_flat" );
+	set_property( &plate_sexblood_flat, "visible", 0 );
+	set_property( &plate_sexblood_flat, "filename", &data_folder + "plate_sexblood_f.png" );
+	set_property( &plate_sexblood_flat, "x", &base_x );
+	set_property( &plate_sexblood_flat, "y", &base_y );
+	set_property( &plate_sexblood_flat, "width",  256 );
+	set_property( &plate_sexblood_flat, "height", 128 );
+
+	// 性別メニュー
+	set_property( &menu_sex, "name", "menu_sex" );
+	set_property( &menu_sex, "visible", 0 );
+	set_property( &menu_sex, "focus", 1 );	// デフォルト女性
+
+	set_property( &btn_female, "name", "btn_female" );
+	set_property( &btn_female, "texture_normal", &data_folder + "btn_female_a.png" );
+	set_property( &btn_female, "texture_focus",  &data_folder + "btn_female_b.png" );
+	set_property( &btn_female, "x", &base_x + 90 );
+	set_property( &btn_female, "y", &base_y + 70 );
+	set_property( &btn_female, "width",  &button_width );
+	set_property( &btn_female, "height", &button_height );
+
+	set_property( &btn_male, "name", "btn_male" );
+	set_property( &btn_male, "texture_normal", &data_folder + "btn_male_a.png" );
+	set_property( &btn_male, "texture_focus",  &data_folder + "btn_male_b.png" );
+	set_property( &btn_male, "x", &base_x + 90 );
+	set_property( &btn_male, "y", &base_y + 70 + &button_height );
+	set_property( &btn_male, "width",  &button_width );
+	set_property( &btn_male, "height", &button_height );
+
+	set_property( &spr_male, "name", "spr_male" );
+	set_property( &spr_male, "visible", 0 );
+	set_property( &spr_male, "filename", &data_folder + "label_male.png" );
+	set_property( &spr_male, "x", &base_x + 54 );
+	set_property( &spr_male, "y", &base_y + 45 );
+	set_property( &spr_male, "width", 64 );
+	set_property( &spr_male, "height", 64 );
+
+	set_property( &spr_female, "name", "spr_female" );
+	set_property( &spr_female, "visible", 0 );
+	set_property( &spr_female, "filename", &data_folder + "label_female.png" );
+	set_property( &spr_female, "x", &base_x + 54 );
+	set_property( &spr_female, "y", &base_y + 45 );
+	set_property( &spr_female, "width", 64 );
+	set_property( &spr_female, "height", 64 );
+
+	<血液型メニュー設定>;
+
+	// 決定ボタン
+	&spr = &spr_determine;
+	&name = "determine";
+	&x = 480; &y = 330; &width = 128; &height = 128;
+	<スプライト設定_不可視>;
+
+	// ---------- ヘルプパネル
+	
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "visible", 0 );
+	set_property( &fader, "color", "0 0 0" );	// 白
+	set_property( &fader, "alpha", 50 );		// 50%
+
+	set_property( &help_pokepi, "name", "help_pokepi" );
+	set_property( &help_pokepi, "filename", &data_folder + "help_pokepi.png" );
+	set_property( &help_pokepi, "x", 64 );
+	set_property( &help_pokepi, "y", 208 );
+	set_property( &help_pokepi, "width", 512 );
+	set_property( &help_pokepi, "height", 64 );
+	set_property( &help_pokepi, "visible", 0 );
+	
+	set_property( &help_pokepiname, "name", "help_pokepiname" );
+	set_property( &help_pokepiname, "filename", &data_folder + "help_pokepiname.png" );
+	set_property( &help_pokepiname, "x", 64 );
+	set_property( &help_pokepiname, "y", 208 );
+	set_property( &help_pokepiname, "width", 512 );
+	set_property( &help_pokepiname, "height", 64 );
+	set_property( &help_pokepiname, "visible", 0 );
+	
+	set_property( &help_aboutyou, "name", "help_aboutyou" );
+	set_property( &help_aboutyou, "filename", &data_folder + "help_aboutyou.png" );
+	set_property( &help_aboutyou, "x", 64 );
+	set_property( &help_aboutyou, "y", 208 );
+	set_property( &help_aboutyou, "width", 512 );
+	set_property( &help_aboutyou, "height", 64 );
+	set_property( &help_aboutyou, "visible", 0 );
+}
+
+//------------------------------------------------------------------------------------
+:ポケピ名エリア設定
+{
+	&spr = &mplate_toro;
+	&name = "mplate_toro";
+	<ミニ名札設定>;
+
+	&spr = &mplate_jun;
+	&name = "mplate_jun";
+	<ミニ名札設定>;
+
+	&spr = &mplate_pierre;
+	&name = "mplate_pierre";
+	<ミニ名札設定>;
+
+	&spr = &mplate_ricky;
+	&name = "mplate_ricky";
+	<ミニ名札設定>;
+
+	&spr = &mplate_suzuki;
+	&name = "mplate_suzuki";
+	<ミニ名札設定>;
+
+	set_property( &tbox_pokepiname, "name", "text_pokepiname" );
+	set_property( &tbox_pokepiname, "visible", 0 );
+	set_property( &tbox_pokepiname, "font", "" );
+	set_property( &tbox_pokepiname, "font_height", 20 );
+	set_property( &tbox_pokepiname, "font_color", "0.05 0.05 0.05" );
+	set_property( &tbox_pokepiname, "x", 85 );
+	set_property( &tbox_pokepiname, "y", 95 );
+	set_property( &tbox_pokepiname, "width", 320 );
+	set_property( &tbox_pokepiname, "height", 28 );
+}
+
+:ミニ名札設定
+{
+	&x = 16;
+	&y = 60;
+	&width = 512;
+	&height = 128;
+	<スプライト設定_不可視>;
+}
+
+//------------------------------------------------------------------------------------
+
+:血液型メニュー設定
+{
+	set_property( &menu_blood, "name", "menu_blood" );
+	set_property( &menu_blood, "visible", 0 );
+	set_property( &menu_blood, "focus", 0 );
+
+	&x = &base_x + 200;
+	&y = &base_y + 70;
+	&button_width  = 64;
+	&button_height = 32;
+	&btn = &btn_a;
+	&name = "btn_a";
+	<ボタン設定>;
+	&btn = &btn_b;
+	&name = "btn_b";
+	&y = &y + &button_height;
+	<ボタン設定>;
+	&btn = &btn_o;
+	&name = "btn_o";
+	&y = &y + &button_height;
+	<ボタン設定>;
+	&btn = &btn_ab;
+	&name = "btn_ab";
+	&y = &y + &button_height;
+	<ボタン設定>;
+	&spr = &spr_a;
+	&name = "a";
+	<血液型スプライト設定>;
+	&spr = &spr_b;
+	&name = "b";
+	<血液型スプライト設定>;
+	&spr = &spr_o;
+	&name = "o";
+	<血液型スプライト設定>;
+	&spr = &spr_ab;
+	&name = "ab";
+	<血液型スプライト設定>;
+}
+
+:血液型スプライト設定
+{
+	set_property( &spr, "name", "spr_" + &name );
+	set_property( &spr, "visible", 0 );
+
+	set_property( &spr, "filename", &data_folder + "label_" + &name + ".png" );
+
+	set_property( &spr, "x", &base_x + 173 );
+	set_property( &spr, "y", &base_y + 45 );
+	set_property( &spr, "width", 64 );
+	set_property( &spr, "height", 64 );
+}
+
+//------------------------------------------------------------------------------------
+:スプライト設定
+{
+	set_property( &spr, "name", &name );
+
+	set_property( &spr, "filename", &data_folder + &name + ".png" );
+	
+	set_property( &spr, "x", &x );
+	set_property( &spr, "y", &y );
+	set_property( &spr, "width", &width );
+	set_property( &spr, "height", &height );
+}
+
+:スプライト設定_不可視
+{
+	<スプライト設定>;
+	set_property( &spr, "visible", 0 );
+}
+
+//------------------------------------------------------------------------------------
+:ボタン設定
+{
+	set_property( &btn, "name", &name );
+
+	set_property( &btn, "texture_normal", &data_folder + &name + "_a.png" );
+	set_property( &btn, "texture_focus",  &data_folder + &name + "_b.png" );
+
+	set_property( &btn, "x", &x );
+	set_property( &btn, "y", &y );
+	set_property( &btn, "width",  &button_width );
+	set_property( &btn, "height", &button_height );
+}
+
+//------------------------------------------------------------------------------------
+:エラーダイアログ設定
+{
+	// ダイアログボックス
+	&dlg	 	= create_object( "Sprite" );
+	&dlgtxt		= create_object( "TextBox" );
+
+	add_child( &scene, &dlg );
+	add_child( &scene, &dlgtxt );
+
+
+
+	&w = 256;
+	&h = 128;
+	&x = (640-&w)/2;
+	&y = (480-&h)/2;
+	&button_width  = 64;
+	&button_height = 32;
+	
+	set_property( &dlg, "name", "dlg" );
+	set_property( &dlg, "visible", 0 );
+	set_property( &dlg, "filename", &common_tex_folder + "panel_mini.png" );
+	set_property( &dlg, "x", &x );
+	set_property( &dlg, "y", &y );
+	set_property( &dlg, "width",  &w );
+	set_property( &dlg, "height", &h );
+	
+	set_property( &dlgtxt, "name", "dlgtxt" );
+	set_property( &dlgtxt, "visible", 0 );
+	set_property( &dlgtxt, "font", "" );
+	set_property( &dlgtxt, "font_height", 20 );
+	set_property( &dlgtxt, "font_color", "1.0 0.5 0.5" );
+	set_property( &dlgtxt, "x", &x+16 );
+	set_property( &dlgtxt, "y", &y+16 );
+	set_property( &dlgtxt, "width",  &w-16*2 );
+	set_property( &dlgtxt, "height", &h-24 );
+}

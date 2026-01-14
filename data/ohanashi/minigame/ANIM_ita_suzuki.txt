@@ -1,0 +1,9 @@
+ANIM_アイドル			ita_suzuki_idling	0	/L
+ANIM_おどおど			ita_suzuki_idling	267	/L
+ANIM_普通				ita_suzuki_idling	267	/L
+ANIM_くすくす笑い		ita_suzuki_idling	267	/L
+ANIM_あれれ				ita_suzuki_idling	267	/L
+ANIM_板割り構え			ita_suzuki_kamae	267	ita_suzuki_uti01	0
+ANIM_板割り持ちアイドル	ita_suzuki_uti01	267	/L
+ANIM_板割り持ち成功		ita_suzuki_uti02	267	/S
+ANIM_板割り持ち失敗		ita_suzuki_uti03	267	/S

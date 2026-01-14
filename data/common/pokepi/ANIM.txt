@@ -1,0 +1,85 @@
+ANIM_あせあせ	talk15	267	/L											
+ANIM_あっ	te05	267	te06	0										
+ANIM_あれれ	te04	267	talk12	0	/L									
+ANIM_うっとり	talk04	267	/L											
+ANIM_うっとり2	talk04	267	/L											
+ANIM_えっへん	te22	267	te15	0										
+ANIM_おいといて	te16	267	tati	0										
+ANIM_おどおど	talk06	267	/L											
+ANIM_おろおろ	talk14	267	/L											
+ANIM_おやすみ	te18	267	te18	0	te18	0	te18	0	te20	267	sd_a01	267	sleep01	267
+ANIM_くすくす笑い	te09	267	te10	0	/L									
+ANIM_ご機嫌	talk03	267	/L											
+ANIM_ご機嫌MAX	talk05	267	/L											
+ANIM_じゃあね	te02	267	talk02	267	talk02	0								
+ANIM_じゃあね2	te02	267	talk03	267	talk03	0								
+ANIM_じゃあね中	tati	267	te20	267	tati	267	tati	267						
+ANIM_そうそう	talk03	267	/L											
+ANIM_ビックリ	te07	267												
+ANIM_ワクワク	tati	267	/L											
+ANIM_気分良	te06	267	/L											
+ANIM_疑問	talk12	267	/L											
+ANIM_泣き	talk10	267	/L											
+ANIM_泣き出し	talk09	267	talk09	0	talk09	0	talk09	0	te13	267	talk10	267	talk10	0
+ANIM_激怒	talk17	267	/L											
+ANIM_呼んだ？	te01	267	talk01	267										
+ANIM_呼んだ怒り	te03	267	te19	267	talk07	267								
+ANIM_呼んだ悲しい	te14	267	te14	0	te14	0	te14	0	te14	0	talk09	267	talk09	0
+ANIM_考え中	talk12	267	/L											
+ANIM_困り	talk12	267	/L											
+ANIM_質問	te06	267	/L											
+ANIM_照れ	talk04	267	/L											
+ANIM_大泣き	talk16	267	/L											
+ANIM_大笑い	talk05	267	/L											
+ANIM_怒り	talk08	267	/L											
+ANIM_怒り消え	te12	267	te19	267	te19	0								
+ANIM_頭ガリガリ	te21	267	/L											
+ANIM_頭ブンブン	talk11	267	/L											
+ANIM_得意げ	talk02	267	/L											
+ANIM_得意げ2	te11	267	talk18	267	/L									
+ANIM_悲しい	talk09	267	/L											
+ANIM_悲しみ消え	talk09	267	talk09	0	talk09	0	talk09	0	te18	267	te18	0		
+ANIM_不機嫌	talk07	267	/L											
+ANIM_普通	talk01	267	/L											
+ANIM_眠い	te14	267	/L											
+ANIM_目覚め悪夢	sleep03b	267	sd_a03	267	tati	267						
+ANIM_目覚め普通	sleep03a	267	sd_a03	267	tati	267						
+ANIM_目覚め		sleep03a	267	sd_a03	267						
+ANIM_熟睡普通		sleep02a	0	/L											
+ANIM_うたた寝普通	sleep02a	0	/L										
+ANIM_熟睡普通中		sleep02a	0	/L											
+ANIM_熟睡悪夢		sleep02b	0	/L											
+ANIM_うたた寝悪夢	sleep02b	0	/L										
+ANIM_熟睡悪夢中		sleep02b	0	/L											
+ANIM_アイドル怒り	talk07	267	/L											
+ANIM_アイドル悲しい	te14	267	/L											
+ANIM_アイドル	tati	267	/L											
+ANIM_走り		run		267	/L											
+ANIM_歩き		walk	267	/L											
+ANIM_バイバイ	swing	267	/L											
+ANIM_ダンス		dance	267	/L
+ANIM_ハンマー攻撃成功	hammer_of01	267	hammer_of02	0	tati	267
+ANIM_ハンマー攻撃失敗	hammer_of01	267	hammer_of03	0	tati	267
+ANIM_鍋防御成功			hammer_df01	267	hammer_df02	0	tati	267
+ANIM_鍋防御失敗			hammer_df01	267	hammer_df03	0	tati	267
+ANIM_板割り打ちアイドル	ita_uti01	267	/L
+ANIM_板割り持ちアイドル	ita_uti01	267	/L
+ANIM_板割り打ち成功		ita_uti02	267
+ANIM_板割り持ち成功		ita_uti02	267
+ANIM_板割り打ち失敗		ita_uti03	267
+ANIM_板割り持ち失敗		ita_uti03	267
+ANIM_板割り構え			ita_kamae	267
+ANIM_連想回答			ren	267
+ANIM_雪集めアイドル		yuki_01		267	/L
+ANIM_雪玉投げ			yuki_02		267	tati	267
+ANIM_雪玉避け			yuki_03		267
+ANIM_雪玉当たり			yuki_04		267
+ANIM_カラオケ			karaoke_n	267	/L
+ANIM_カラオケ2			karaoke_s	267	/L
+ANIM_拍手				clap01	267	/L
+ANIM_かしわで			clap01	267	te13	267
+ANIM_ジャンプ			jump01	267	/L
+ANIM_ジャンプ回転		jump02	267	/L
+ANIM_すわる				sd_a01	267	sd_a02	0	/L
+ANIM_たつ				sd_a03	267
+ANIM_温泉				karaoke_s	267	/L

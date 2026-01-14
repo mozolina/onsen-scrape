@@ -1,0 +1,36 @@
+//──────────────────────────────────────────
+//	スタッフロール シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder	= "frontend/staffroll/";
+	&font_folder	= "common/font/";
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+
+	UPDATE_SCENE;
+	
+	PAUSE 3;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// ダミー3D設定
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	// 背景画像
+//	set_property( &scene, "BG", &data_folder + "caution.jpg" );
+	set_property( &scene, "BGM", &data_folder + "57_D_dokodemo.wav" );
+
+	set_property( &scene, "font", &font_folder + "dokoitsu24.tfn" );
+	set_property( &scene, "text", &data_folder + "staff.txt" );
+
+	// ブラックアウト
+	set_property( &scene, "fade_color", "0 0 0" );
+}

@@ -1,0 +1,3483 @@
+:input_word_initialize
+{
+	%bInputRegistedExit = &&;
+	&rUseExampleMsg = 0;
+	&rExAtribute = 0;
+}
+:属性変更_DO
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=1;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_DONE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=2;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_PLACE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=3;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SOUND
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=4;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_LOOK
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=5;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_USE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=6;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SENSE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=7;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_HUMAN
+{
+	;
+	?HUMAN		=1;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	?RARE = 1;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FAMOUS
+{
+	;
+	?HUMAN		=1;
+	?FAMOUS		=1;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	?RARE = 1;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FOOD
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=1;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_DRINK
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=-1;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FORMAN
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=1;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_BODY
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=1;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SICK
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=1;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_CREATURE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=1;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_VEHICLE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=1;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_PHRASE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=1;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_ROBOT
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=1;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+DEFWORD ALL
+{
+	1
+}
+DEFWORD 主人以外
+{
+	!@ != 0
+}
+DEFWORD 主人
+{
+	!@ == 0
+}
+DEFWORD 贈り物
+{
+	(PLUS ?SUBKEY1)
+}
+DEFWORD USER_INPUT
+{
+	(?INPUT) AND (!@ != 0)
+}
+DEFWORD USER_HUMAN
+{
+	?HUMAN AND (?FRIENDNAME OR ?INPUT) AND (!@ != 0)
+}
+DEFWORD 一行以内
+{
+	#WIDTH <= 32
+}
+DEFWORD N文字以上
+{
+	#LENGTH >= &LT
+}
+DEFWORD N文字以内
+{
+	#LENGTH <= &LT
+}
+DEFWORD DEFAULT_WORD
+{
+	NOT ?INPUT
+}
+DEFWORD FORQUIZ
+{
+	(NOT ?ADJECTIVE) AND (!@ != 0)
+}
+DEFWORD NOT_MASTER
+{
+	!@ != 0
+}
+DEFWORD FORMAN
+{
+	?FORMAN
+}
+DEFWORD DO_AND_DONE
+{
+	?DO==1 OR ?DO==2
+}
+DEFWORD DO
+{
+	?DO==1
+}
+DEFWORD DONE
+{
+	?DO==2
+}
+DEFWORD 人にする
+{
+	(?SUBKEY1==0)
+}
+DEFWORD 人にされる
+{
+	(?SUBKEY1==1)
+}
+DEFWORD PLACE
+{
+	?DO==3
+}
+DEFWORD SOUND
+{
+	?DO==4
+}
+DEFWORD LOOK
+{
+	?DO==5
+}
+DEFWORD USE
+{
+	?DO==6
+}
+DEFWORD SENSE
+{
+	?DO==7
+}
+DEFWORD USE_AND_SENSE
+{
+	?DO==6 OR ?DO==7
+}
+DEFWORD HUMAN
+{
+	(?HUMAN OR ?ROBOT) AND (!@ != 0)
+}
+DEFWORD MALE
+{
+	?SEX == 1
+}
+DEFWORD FEMALE
+{
+	?SEX == -1
+}
+DEFWORD CREATURE
+{
+	?CREATURE
+}
+DEFWORD FAMOUS
+{
+	?FAMOUS
+}
+DEFWORD GROUP
+{
+	?RARE==2 OR ?RARE==3
+}
+DEFWORD FOOD
+{
+	?FOOD==1
+}
+DEFWORD DRINK
+{
+	?FOOD==-1
+}
+DEFWORD FOOD_AND_DRINK
+{
+	?FOOD
+}
+DEFWORD VEHICLE
+{
+	?VEHICLE OR ?ROBOT
+}
+DEFWORD ROBOT
+{
+	?ROBOT
+}
+DEFWORD BODY
+{
+	?BODY
+}
+DEFWORD SICK
+{
+	?SICK
+}
+DEFWORD PHRASE
+{
+	?PHRASE
+}
+DEFWORD AD1
+{
+	?ADJECTIVE==1
+}
+DEFWORD AD2
+{
+	?ADJECTIVE==2
+}
+DEFWORD AD3
+{
+	?ADJECTIVE==3
+}
+DEFWORD AD4
+{
+	?ADJECTIVE==4
+}
+DEFWORD AD5
+{
+	?ADJECTIVE==5
+}
+DEFWORD AD2_AND_AD4
+{
+	?ADJECTIVE==2 OR ?ADJECTIVE==4
+}
+DEFWORD AD1_AND_AD3
+{
+	?ADJECTIVE==1 OR ?ADJECTIVE==3
+}
+DEFWORD QUESTION_MAS_LIKE
+{
+	?wantMASTERLIKE AND (!@ != 0)
+}
+DEFWORD QUESTION_COOL
+{
+	(?wantCOOL)
+}
+DEFWORD QUESTION_HAPPY
+{
+	(?wantHAPPY) AND (!@ != 0)
+}
+DEFWORD QUESTION_DELIGHT
+{
+	(?wantDELIGHT) AND (!@ != 0)
+}
+DEFWORD QUESTION_FEELGOOD
+{
+	(?wantFEELGOOD) AND (!@ != 0)
+}
+DEFWORD QUESTION_HEALTHY
+{
+	(?wantHEALTHY) AND (!@ != 0)
+}
+DEFWORD QUESTION_SKILLFULL
+{
+	(?wantSKILLFULL) AND (!@ != 0)
+}
+DEFWORD QUESTION_SETUNAI
+{
+	(?wantSETUNAI) AND (!@ != 0)
+}
+DEFWORD QUESTION_PAIN
+{
+	(?wantPAIN) AND (!@ != 0)
+}
+DEFWORD QUESTION_FEARFUL
+{
+	(?wantFEARFUL) AND (!@ != 0)
+}
+DEFWORD QUESTION_ADULT
+{
+	(?wantADULT)
+}
+DEFWORD QUESTION_TOKIMEKI
+{
+	(?wantTOKIMEKI) AND (!@ != 0)
+}
+DEFWORD QUESTION_ANGER
+{
+	(?wantANGER) AND (!@ != 0)
+}
+DEFWORD QUESTION_PHEROMONE
+{
+	(?wantPHEROMONE) AND (!@ != 0)
+}
+DEFWORD QUESTION_HEARTFUL
+{
+	(?wantHEARTFUL) AND (!@ != 0)
+}
+DEFWORD QUESTION_HABIT
+{
+	(?wantHABIT) AND (!@ != 0)
+}
+DEFWORD QUESTION_HAVE
+{
+	(?wantHAVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_WANT
+{
+	(?wantWANT) AND (!@ != 0)
+}
+DEFWORD QUESTION_BEAUTY
+{
+	(?wantBEAUTY)
+}
+DEFWORD QUESTION_EXPENSIVE
+{
+	(?wantEXPENSIVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_LOVE
+{
+	(?wantLOVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_PLAY
+{
+	(?wantPLAY) AND (!@ != 0)
+}
+DEFWORD QUESTION_TABOO
+{
+	(?wantTABOO) AND (!@ != 0)
+}
+DEFWORD QUESTION_MASTERFREQUENCY
+{
+	(?wantMASTERFREQUENCY) AND (!@ != 0)
+}
+DEFWORD QUESTION_MASTERNEED
+{
+	(?wantMASTERNEED) AND (!@ != 0)
+}
+DEFWORD MAS_LIKEyes
+{
+	PLUS ?MASTERLIKE
+}
+DEFWORD MAS_LIKEno
+{
+	MINS ?MASTERLIKE
+}
+DEFWORD PET_LIKEyes
+{
+	PLUS ?LIKE
+}
+DEFWORD PET_LIKEno
+{
+	MINS ?LIKE
+}
+DEFWORD PET_VERYLIKEyes
+{
+	?LIKE>=5
+}
+DEFWORD MAS_VERYLIKEyes
+{
+	?MASTERLIKE>=5
+}
+DEFWORD PET_VERYLIKEno
+{
+	?LIKE<=-5
+}
+DEFWORD MAS_VERYLIKEno
+{
+	?MASTERLIKE<=-5
+}
+DEFWORD FORMAN_PLUS
+{
+	?FORMAN AND (PLUS ?COOL OR PLUS ?LIKE)
+}
+DEFWORD FORMAN_MINUS
+{
+	?FORMAN AND (MINS ?COOL OR MINS ?LIKE)
+}
+DEFWORD PET_COOLyes
+{
+	PLUS ?COOL
+}
+DEFWORD MAS_COOLyes
+{
+	?COOL==3 OR ?COOL==-3
+}
+DEFWORD PET_COOLno
+{
+	MINS ?COOL
+}
+DEFWORD MAS_COOLno
+{
+	?COOL==2 OR ?COOL==-2
+}
+DEFWORD PET_HAPPYyes
+{
+	PLUS ?HAPPY
+}
+DEFWORD MAS_HAPPYyes
+{
+	?HAPPY==3 OR ?HAPPY==-3
+}
+DEFWORD PET_HAPPYno
+{
+	MINS ?HAPPY
+}
+DEFWORD MAS_HAPPYno
+{
+	?HAPPY==2 OR ?HAPPY==-2
+}
+DEFWORD PET_DELIGHTyes
+{
+	PLUS ?DELIGHT
+}
+DEFWORD PET_DELIGHTno
+{
+	MINS ?DELIGHT
+}
+DEFWORD MAS_DELIGHTno
+{
+	?DELIGHT==2 OR ?DELIGHT==-2
+}
+DEFWORD PET_FEELGOODyes
+{
+	PLUS ?FEELGOOD
+}
+DEFWORD MAS_FEELGOODyes
+{
+	?FEELGOOD==3 OR ?FEELGOOD==-3
+}
+DEFWORD PET_FEELGOODno
+{
+	MINS ?FEELGOOD
+}
+DEFWORD MAS_FEELGOODno
+{
+	?FEELGOOD==2 OR ?FEELGOOD==-2
+}
+DEFWORD PET_GOODyes
+{
+	PLUS ?GOOD
+}
+DEFWORD MAS_GOODyes
+{
+	?GOOD==3 OR ?GOOD==-3
+}
+DEFWORD PET_GOODno
+{
+	MINS ?GOOD
+}
+DEFWORD MAS_GOODno
+{
+	?GOOD==2 OR ?GOOD==-2
+}
+DEFWORD PET_HEALTHYyes
+{
+	PLUS ?HEALTHY
+}
+DEFWORD MAS_HEALTHYyes
+{
+	?HEALTHY==3 OR ?HEALTHY==-3
+}
+DEFWORD PET_HEALTHYno
+{
+	MINS ?HEALTHY
+}
+DEFWORD MAS_HEALTHYno
+{
+	?HEALTHY==2 OR ?HEALTHY==-2
+}
+DEFWORD PET_SKILLFULLyes
+{
+	PLUS ?SKILLFULL
+}
+DEFWORD MAS_SKILLFULLyes
+{
+	?SKILLFULL==3 OR ?SKILLFULL==-3
+}
+DEFWORD PET_SKILLFULLno
+{
+	MINS ?SKILLFULL
+}
+DEFWORD MAS_SKILLFULLno
+{
+	?SKILLFULL==2 OR ?SKILLFULL==-2
+}
+DEFWORD PET_SETUNAIyes
+{
+	PLUS ?SETUNAI
+}
+DEFWORD MAS_SETUNAIyes
+{
+	?SETUNAI==3
+}
+DEFWORD PET_PAINyes
+{
+	PLUS ?PAIN
+}
+DEFWORD MAS_PAINyes
+{
+	?PAIN==3
+}
+DEFWORD PET_FEARFULyes
+{
+	PLUS ?FEARFUL
+}
+DEFWORD MAS_FEARFULyes
+{
+	?FEARFUL==3
+}
+DEFWORD PET_ADULTyes
+{
+	PLUS ?ADULT
+}
+DEFWORD MAS_ADULTyes
+{
+	?ADULT==3 OR ?ADULT==-3
+}
+DEFWORD PET_ADULTno
+{
+	MINS ?ADULT
+}
+DEFWORD MAS_ADULTno
+{
+	?ADULT==2 OR ?ADULT==-2
+}
+DEFWORD PET_TOKIMEKIyes
+{
+	PLUS ?TOKIMEKI
+}
+DEFWORD MAS_TOKIMEKIyes
+{
+	?TOKIMEKI==3
+}
+DEFWORD PET_ANGERyes
+{
+	PLUS ?ANGER
+}
+DEFWORD MAS_ANGERyes
+{
+	?ANGER==3
+}
+DEFWORD PET_PHEROMONEyes
+{
+	PLUS ?PHEROMONE
+}
+DEFWORD MAS_PHEROMONEyes
+{
+	?PHEROMONE==3
+}
+DEFWORD PET_PHEROMONEno
+{
+	MINS ?PHEROMONE
+}
+DEFWORD MAS_PHEROMONEno
+{
+	?PHEROMONE==2 OR ?PHEROMONE==-2
+}
+DEFWORD PET_HEARTFULyes
+{
+	PLUS ?HEARTFUL
+}
+DEFWORD MAS_HEARTFULyes
+{
+	?HEARTFUL==3
+}
+DEFWORD PET_HABITyes
+{
+	PLUS ?HABIT
+}
+DEFWORD MAS_HABITyes
+{
+	?HABIT==3
+}
+DEFWORD PET_HAVEyes
+{
+	PLUS ?HAVE
+}
+DEFWORD MAS_HAVEyes
+{
+	?HAVE==3 OR ?HAVE==-3
+}
+DEFWORD PET_HAVEno
+{
+	MINS ?HAVE
+}
+DEFWORD MAS_HAVEno
+{
+	?HAVE==2 OR ?HAVE==-2
+}
+DEFWORD PET_WANTyes
+{
+	PLUS ?WANT
+}
+DEFWORD MAS_WANTyes
+{
+	?WANT==3
+}
+DEFWORD PET_WANTno
+{
+	MINS ?WANT
+}
+DEFWORD MAS_WANTno
+{
+	?WANT==2 OR ?WANT==-2
+}
+DEFWORD TABOO
+{
+	?TABOO
+}
+DEFWORD MATERIAL
+{
+	?MATERIAL
+}
+DEFWORD LOVE
+{
+	?LOVE
+}
+DEFWORD PLAY
+{
+	?PLAY
+}
+DEFWORD EXPENSIVE
+{
+	?EXPENSIVE
+}
+DEFWORD UNTOUCHABLE
+{
+	?UNTOUCHABLE
+}
+DEFWORD BEAUTY
+{
+	?BEAUTY
+}
+DEFWORD 通信友達
+{
+	?FRIENDNAME
+}
+DEFWORD ペットは日常
+{
+	(?NEED==2)
+}
+DEFWORD 主人は日常
+{
+	(?MASTERNEED==2)
+}
+DEFWORD 経験
+{
+	(?FREQUENCY)
+}
+DEFWORD 主人の経験
+{
+	(?MASTERFREQUENCY)
+}
+DEFWORD 珍しい
+{
+	(?RARE==4)
+}
+DEFWORD 珍しくない
+{
+	(?RARE==5)
+}
+DEFWORD 伝説
+{
+	(?RARE==6)
+}
+DEFWORD 一人
+{
+	?RARE==1
+}
+DEFWORD USER_INPUT_AND_FRIEND
+{
+	(?INPUT OR ?FRIENDNAME) AND (!@ != 0)
+}
+DEFWORD ANOTHER_SECOND
+{
+	1
+}
+DEFWORD ANOTHER_THIRD
+{
+	1
+}
+DEFWORD ANOTHER_FOURTH
+{
+	1
+}
+DEFWORD DF_RANK_OK
+{
+	NOT %WORDFLAGS[!@]
+}
+DEFWORD 日記制限
+{
+	#SIZE <= 10
+}
+DEFWORD NOT_DO_AND_DONE
+{
+	(?DO != 1) AND (?DO != 2)
+}
+DEFWORD あいさつ
+{
+	(?SUBKEY2==3) OR (?SUBKEY2==1) OR (?SUBKEY2==2)
+}
+DEFWORD こんにちは
+{
+	(?SUBKEY2==1) OR (?SUBKEY2==3)
+}
+DEFWORD さようなら
+{
+	(?SUBKEY2==2) OR (?SUBKEY2==3)
+}
+DEFWORD 通信友達以外
+{
+	(?FRIENDNAME==0)
+}
+DEFWORD 恋人
+{
+	(?SUBKEY1==2) OR (?SUBKEY1==3)
+}
+DEFWORD 片思い
+{
+	(?SUBKEY1==-1)
+}
+DEFWORD 主人はマブダチ
+{
+	(?MASTERFRIEND==4)
+}
+DEFWORD HUMAN_AND_FORMAN
+{
+	((?HUMAN) OR (?FORMAN)) AND (!@ != 0)
+}
+DEFWORD CREATURE_AND_FORMAN
+{
+	((?CREATURE) OR (?FORMAN) OR (?HUMAN)) AND (!@ != 0)
+}
+DEFWORD CREATURE_AND_FORMAN_AND_HUMAN
+{
+	((?CREATURE) OR (?FORMAN) OR (?HUMAN)) AND (!@ != 0)
+}
+DEFWORD CREATURE_AND_FOOD
+{
+	((?CREATURE) AND (?SUBKEY1 == 0)) OR (?FOOD==1)
+}
+DEFWORD テレビジャンル用
+{
+	(
+	(?CREATURE)
+	OR (?FORMAN)
+	OR ((?HUMAN) AND (?FRIENDNAME==0))
+	OR ((?DO==3) AND ((?SUBKEY1==1) OR (?SUBKEY4==1)))
+	)
+	AND (!@ != 0)
+}
+DEFWORD 主人は大切
+{
+	(?MASTERNEED==3)
+}
+DEFWORD ペットは大切
+{
+	(?NEED==3)
+}
+DEFWORD 都会
+{
+	(?SUBKEY3==1)
+}
+DEFWORD 田舎
+{
+	(?SUBKEY3==-1)
+}
+DEFWORD 主人の住所
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 最寄駅
+{
+	(?SUBKEY4==1)
+}
+DEFWORD 主人の住所AND最寄駅
+{
+	(?SUBKEY1==1) OR (?SUBKEY4==1)
+}
+DEFWORD 主人の住所最寄駅以外
+{
+	(?SUBKEY1!=1 AND ?SUBKEY4!=1)
+}
+DEFWORD お店以外
+{
+	(?SUBKEY2 <= 0)
+}
+DEFWORD 買い物
+{
+	(?SUBKEY2==2) OR (?SUBKEY2==3) OR (PLUS ?SUBKEY1)
+}
+DEFWORD お店
+{
+	(PLUS ?SUBKEY2)
+}
+DEFWORD 他のお店
+{
+	(?SUBKEY2==3)
+}
+DEFWORD 食べ物屋
+{
+	(?SUBKEY2==1)
+}
+DEFWORD 洋服屋
+{
+	(?SUBKEY2==2)
+}
+DEFWORD 地名
+{
+	(PLUS ?SUBKEY1)
+}
+DEFWORD 国
+{
+	(?SUBKEY2==-2)
+}
+DEFWORD イベント
+{
+	(?SUBKEY2==-1)
+}
+DEFWORD 会社
+{
+	(?SUBKEY2==-3)
+}
+DEFWORD 地名AND国
+{
+	(PLUS ?SUBKEY1) OR (?SUBKEY2==-2)
+}
+DEFWORD 地名ANDお店
+{
+	(PLUS ?SUBKEY1) OR (PLUS ?SUBKEY2)
+}
+DEFWORD 地名ANDイベント
+{
+	(PLUS ?SUBKEY1) OR (?SUBKEY2==-1)
+}
+DEFWORD イベント以外
+{
+	(?SUBKEY2 != -1)
+}
+DEFWORD 国以外
+{
+	(?SUBKEY2 != -2)
+}
+DEFWORD その他の場所以外
+{
+	(?SUBKEY2 != 0)
+}
+DEFWORD 会社以外
+{
+	(?SUBKEY2 != -3)
+}
+DEFWORD 音楽
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 本
+{
+	(MINS ?SUBKEY1)
+}
+DEFWORD 雑誌
+{
+	(?SUBKEY1==-3)
+}
+DEFWORD 主人公関係
+{
+	(?SUBKEY1==3) OR (?SUBKEY1==2) OR (MINS ?SUBKEY1) OR (?SUBKEY1==-1)
+}
+DEFWORD 商品
+{
+	((?DO==6) AND (?SUBKEY1==1))
+	OR (?FOOD)
+	OR (?VEHICLE)
+	OR ((?DO==5) AND (MINS ?SUBKEY1))
+}
+DEFWORD テレビ番組名
+{
+	(?SUBKEY1==2)
+}
+DEFWORD 映画
+{
+	(?SUBKEY1==3)
+}
+DEFWORD 安い
+{
+	(?EXPENSIVE==0)
+}
+DEFWORD 持ち運べる
+{
+	(?DO==6) OR ((?DO==5) AND (MINS ?SUBKEY1)) OR (?FOOD)
+}
+DEFWORD 持ち運べる_AND_CREATURE_AND_FORMAN
+{
+	(?DO==6)
+	OR ((?DO==5) AND (MINS ?SUBKEY1))
+	OR (?FOOD)
+	OR (?CREATURE)
+	OR (?FORMAN)
+}
+DEFWORD 身につける
+{
+	(PLUS ?SUBKEY3)
+}
+DEFWORD 主人の夢
+{
+	(?SUBKEY2==1)
+}
+DEFWORD DO_AND_DONE_一人じゃ出来ない
+{
+	((?DO==1) AND (?SUBKEY1>=2)) OR (?DO==2)
+}
+DEFWORD 技
+{
+	(?SUBKEY4==1)
+}
+DEFWORD PHRASE以外_AND_SENSE以外
+{
+	(?PHRASE) AND (?DO!=7)
+}
+:CFNC_GET_BIRTH_MONTH
+{
+	&i = master_birthday / 256;
+	IF &i > 9 { &i = &i - 6 ;}
+}
+:CFNC_GET_BIRTH_DAY
+{
+	&i = master_birthday & 0xFF;
+	&i = ((&i & 0xF0) / 16) * 10 + (&i & 0x0F);
+}
+:CFNC_彼氏彼女
+{
+	IF MINS master_gender {
+		REFWORD <HUMAN,恋人> "カレシ" => &word;
+	} ELSE {
+		REFWORD <HUMAN,恋人> "カノジョ" => &word;
+	}
+}
+:CFNC_数量比較の例え
+{
+	SWITCH rand(7) {
+	CASE 0;	&word="とうきょうタワー";
+	CASE 1;	&word="エッフェルとう";
+	CASE 2;	&word="ピラミッド";
+	CASE 3;	&word="じゆうのめがみ";
+	CASE 4;	&word="ならの大ぶつ";
+	CASE 5; &word="つうてんかく";
+	CASE 6; &word="レインボーブリッジ";
+	}
+}
+:CFNC_恥ずかしいメニュー
+{
+	SWITCH rand(8) {
+	CASE 0;	&word="シェフのきまぐれ";
+	CASE 1;	&word="もりのキコリの";
+	CASE 2;	&word="はる風がはこんできた";
+	CASE 3;	&word="しお風のかおりただよう";
+	CASE 4;	&word="もりの小人たちの";
+	CASE 5;	&word="ことりのさえずり風";
+	CASE 6;	&word="オトメのジェラシー風";
+	CASE 7;	&word="もりのどうぶつたちの";
+	}
+}
+:CFNC_ポケピ_OR_代替
+{
+	SWITCH rand(4) {
+	CASE 0;	&word="ジュン";
+	CASE 1;	&word="リッキー";
+	CASE 2;	&word="トロ";
+	CASE 3;	&word="スズキ";
+	}
+}
+:CFNC_映画タイトル決定
+{
+	WORD <LOOK,映画> => !Wtemp;
+	IF !Wtemp AND (rand(100) < (30)) {
+		RETURN &!Wtemp;
+	}
+	REFWORD <CREATURE_AND_FORMAN_AND_HUMAN> "のらイヌ" => &Rtemp;
+	SWITCH rand(4) {
+	CASE 0;	RETURN "「７人の_<$&Rtemp>」";
+	CASE 1;	RETURN "「とっこうヤロー_<$&Rtemp>チーム」";
+	CASE 2;	RETURN "「大西部軍団_<$&Rtemp>」";
+	CASE 3;	RETURN "「２００１年うちゅうの_<$&Rtemp>」";
+	}
+}
+:CFNC_誌名決定
+{
+	WORD <LOOK,雑誌> => !Wtemp;
+	IF !Wtemp AND (rand(100) < (30)) {
+		RETURN &!Wtemp;
+	}
+	!wFIRST = !!;
+	REFWORD <テレビジャンル用,ANOTHER_SECOND> "のらイヌ" => &Rtemp;
+	SWITCH rand(4) {
+	CASE 0;	RETURN "「よい子の_<$&Rtemp>」って本";
+	CASE 1;	RETURN "「ためになる_<$&Rtemp>」って本";
+	CASE 2;	RETURN "「少年_<$&Rtemp>_コミック」ってマンガ";
+	CASE 3;	RETURN "「少女_<$&Rtemp>_コミック」ってマンガ";
+	}
+}
+:CFNC_ゴシップ記事作成
+{
+	SWITCH rand(5) {
+	CASE 0;	REFWORD <DO_AND_DONE;TABOO> "ケンカ" => &Rtemp;
+			"ムカシは悪で<$&Rtemp>ばかりしていた！<CR>";
+	CASE 1;	REFWORD <FOOD,PET_LIKEno> "カレーライス" => &Rtemp;
+			"<$&Rtemp>が大好きで３人前ならペロリとたいらげる！<CR>";
+	CASE 2;	REFWORD <FORMAN> "ミュージシャン" => &Rtemp;
+			"<$&Rtemp>との間にかくし子がいる！<CR>";
+	CASE 3;	&Itemp1 = rand(12) + 1;
+			"来年の<&Itemp1>月にヌードしゃしんしゅうを出す！<CR>";
+	CASE 4;	REFWORD <PLACE,国> "ぶどうかん" => &Rtemp;
+			"<$&Rtemp>に国外とうぼう！<CR>";
+	}
+}
+:CFNC_テレビジャンル決定
+{
+	WORD <LOOK,テレビ番組名> => !Wtemp;
+	IF !Wtemp AND (rand(100) < (30)) {
+		RETURN &!Wtemp;
+	}
+	REFWORD <テレビジャンル用> "のらイヌ" => &Rtemp;
+	SWITCH rand(16) {
+	CASE 0;		RETURN "「とびだせ<$&Rtemp>！」";
+	CASE 1;		RETURN "「<$&Rtemp>キキ_１発！」";
+	CASE 2;		RETURN "「おどる<$&Rtemp>！」";
+	CASE 3;		RETURN "「<$&Rtemp>だよ！<CR>ぜんいんしゅうごう！」";
+	CASE 4;		RETURN "「せかいの<$&Rtemp>ダンスショー」";
+	CASE 5;		RETURN "「<$&Rtemp>マジックショー！」";
+	CASE 6;		RETURN "「こちら<$&Rtemp>ニュース」";
+	CASE 7;		RETURN "「わいわい<$&Rtemp>ワイドショー」";
+	CASE 8;		RETURN "「たたかえ<$&Rtemp>！」";
+	CASE 9;		RETURN "「セクシー<$&Rtemp>！」";
+	CASE 10;	RETURN "「<$&Rtemp>チャレンジャー！」";
+	CASE 11;	RETURN "「思いっきり<$&Rtemp>テレビ」";
+	CASE 12;	RETURN "「あばれんぼう<$&Rtemp>ショーグン！」";
+	CASE 13;	RETURN "「<$&Rtemp>さんですよ！」";
+	CASE 14;	RETURN "「イヌでもわかる<$&Rtemp>ニュース」";
+	CASE 15;	RETURN "「<$&Rtemp>のためのワイドショー」";
+	}
+}
+:CFNC_良い感想
+{
+	[良い感想系];
+	IF %% {
+		REFWORD <AD3> "ステキ" => &Rtemp;
+		"<$&Rtemp>ってカンジがする";
+	}
+}
+:CFNC_悪い感想
+{
+	[悪い感想系];
+	IF %% {
+		REFWORD <AD2_AND_AD4> "イヤ～ン" => &Rtemp;
+		"<$&Rtemp>ってカンジがする";
+	}
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?COOL { DISCARD; }
+	"カッコいい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HAPPY { DISCARD; }
+	"しあわせなキモチにしてくれる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?DELIGHT { DISCARD; }
+	"ワクワクさせてくれる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?FEELGOOD { DISCARD; }
+	"キモチいい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?TOKIMEKI { DISCARD; }
+	"ムネがキュンってしちゃう";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?PHEROMONE { DISCARD; }
+	"エッチっぽい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HEARTFUL { DISCARD; }
+	"じ～んとしちゃう";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HEALTHY { DISCARD; }
+	"元気になっちゃう";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?ADULT { DISCARD; }
+	"大人っぽい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HABIT { DISCARD; }
+	"クセになっちゃう";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?GOOD { DISCARD; }
+	"世の中のためになる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?SETUNAI { DISCARD; }
+	"せつなく_なっちゃう";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?COOL { DISCARD; }
+	"カッコわるい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?HAPPY { DISCARD; }
+	"不幸かも_しれない";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?DELIGHT { DISCARD; }
+	"つまんない";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?FEELGOOD { DISCARD; }
+	"キモチわるい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?HEALTHY { DISCARD; }
+	"カラダにわるい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?PAIN { DISCARD; }
+	"ツライ";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?FEARFUL { DISCARD; }
+	"こわい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?ANGER { DISCARD; }
+	"ムカツク";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?ADULT { DISCARD; }
+	"こどもっぽい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS ?MASTERNEED==1 { DISCARD; }
+	"この世からなくなってほしい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?GOOD { DISCARD; }
+	"世の中をダメにする";
+}
+:CFNC_星表示
+{
+	&Itemp1 = &&;
+	WHILE &Itemp1>0 {
+		"☆";
+		&Itemp1 --;
+	}
+	"<CR>";
+}
+:CFNC_ラッキーカラー
+{
+	SWITCH rand(15) {
+		CASE 0;  RETURN "きみどり";
+		CASE 1;  RETURN "パープル";
+		CASE 2;  RETURN "あか";
+		CASE 3;  RETURN "オレンジ";
+		CASE 4;  RETURN "グレー";
+		CASE 5;  RETURN "ブラック";
+		CASE 6;  RETURN "ブラウン";
+		CASE 7;  RETURN "ベージュ";
+		CASE 8;  RETURN "ピンク";
+		CASE 9;  RETURN "ローズピンク";
+		CASE 10; RETURN "イエロー";
+		CASE 11; RETURN "レモンイエロー";
+		CASE 12; RETURN "ゴールド";
+		CASE 13; RETURN "モスグリーン";
+		CASE 14; RETURN "マリンブルー";
+	}
+}
+:SYSTEM_会話中入力を拒否
+{
+	*[ガーン系];
+	PLAYANIM('ANIM_困り);
+	;	*[教えて欲しかった系];
+	;				*[ちぇっ系];
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"あたらしいコトバをおぼえた<$&Gobi>！<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_うっとり);
+	!wFIRST=!!;
+	REFWORD <PLACE,国> "フランス" => &word;
+	"なんとなく～<CR><$&word>のコトバっぽい<$&Gobi2>&heart<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_得意げ);
+	"またひとつかしこくなった<$&Gobi>…<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_あれれ);
+	"むずかしいコトバをおぼえた<$&Gobi>…<CR>";
+	REFWORD <AD5> "すっごく" => &Rtemp;
+	"<$&Rtemp>_つかれた<$&Gobi>…<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_ご機嫌);
+	*[入力感謝系];
+}
+:SYSTEM_性別質問
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って<CR>男の人？<CR>女の人？";;
+	SELECT "男" "女" "？？？";
+	SWITCH && {
+	CASE 1;	?SEX=1;
+	CASE 2;	?SEX=-1;
+	CASE 3;	?SEX=0;
+	}
+	RETURN 1;
+}
+:SYSTEM_好き嫌い質問
+{
+	SELECT "大好き" "好き" "ふつう" "キライ" "大キライ";
+	SWITCH && {
+	CASE 1;	?MASTERLIKE=7; 	?LIKE=7;
+	CASE 2;	?MASTERLIKE=3; 	?LIKE=3;
+	CASE 3;	?MASTERLIKE=0;	?LIKE=1;
+	CASE 4;	?MASTERLIKE=-3; ?LIKE=-3;
+	CASE 5;	?MASTERLIKE=-7; ?LIKE=-7;
+	}
+	RETURN 1;
+}
+:SYSTEM_DO_OR_DONE_質問
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って人にするコトかしら？";;
+	SELECT "人にする" "ちがう";
+	SWITCH && {
+	CASE 1;	<属性変更_DONE>;	?SUBKEY1=0;
+	CASE 2;	<属性変更_DO>;
+	}
+}
+:get_word_atribute
+{
+	IF (!! == &You) { &rAtribute="<$&You>のなまえ"; RETURN -1; }
+	IF (?CREATURE AND ?SUBKEY1==1) { &rAtribute="<$&Me>のコト"; RETURN -3; }
+	IF (?HUMAN AND ?FAMOUS) {	<FNC_ATRIBUTE_FAMOUS>;	RETURN; }
+	IF (?HUMAN) {		<FNC_ATRIBUTE_HUMAN>;	RETURN; }
+	IF (?FORMAN) {	<FNC_ATRIBUTE_FORMAN>;	RETURN; }
+	IF (?CREATURE) {	<FNC_ATRIBUTE_CREATURE>; RETURN;	}
+	IF (?ROBOT) {		<FNC_ATRIBUTE_ROBOT>; RETURN;	}
+	IF (?FOOD==1) {		<FNC_ATRIBUTE_FOOD>; RETURN;	}
+	IF (?FOOD==-1) {		<FNC_ATRIBUTE_DRINK>; RETURN;	}
+	IF (?VEHICLE) {	<FNC_ATRIBUTE_VEHICLE>; RETURN;	}
+	IF (?PHRASE) {	<FNC_ATRIBUTE_PHRASE>; RETURN;	}
+	IF (?BODY) {		<FNC_ATRIBUTE_BODY>; RETURN;	}
+	IF (?SICK) {		<FNC_ATRIBUTE_SICK>; RETURN;	}
+	SWITCH ?DO {
+	CASE 1;		<FNC_ATRIBUTE_WATR_する>; RETURN;
+	CASE 2;	<FNC_ATRIBUTE_WATR_される>; RETURN;
+	CASE 3;		<FNC_ATRIBUTE_WATR_行く>; RETURN;
+	CASE 4;		<FNC_ATRIBUTE_WATR_聞く>; RETURN;
+	CASE 5;		<FNC_ATRIBUTE_WATR_見る>; RETURN;
+	CASE 6;		<FNC_ATRIBUTE_WATR_使う>; RETURN;
+	CASE 7;	<FNC_ATRIBUTE_WATR_センス>; RETURN;
+	}
+	<FNC_ATRIBUTE_OTHER>;
+}
+:get_friend_atribute
+{
+		&rAtribute="<$&Me>のなまえ";	RETURN -2;
+}
+:get_pet_type
+{
+	&PetTypeName = "？？？";
+	SWITCH && {
+	CASE 1;	&PetTypeName = "ネコ";
+	CASE 2;	&PetTypeName = "ロボ";
+	CASE 5;	&PetTypeName = "イヌ";
+	CASE 4;	&PetTypeName = "カエル";
+	CASE 3;	&PetTypeName = "ウサギ";
+	CASE 11;	&PetTypeName = "ネコ";
+	CASE DEFAULT;	IF (&& >= 6) AND (&& <= 10) {
+						&PetTypeName = "アクマ";
+					}
+	}
+}
+:para_init
+{
+	ANALOGY ?MASTERLIKE = 0;
+	ANALOGY ?COOL = 0;
+	ANALOGY ?HAPPY = 0;
+	ANALOGY ?DELIGHT = 0;
+	ANALOGY ?FEELGOOD = 0;
+	ANALOGY ?TOKIMEKI = 0;
+	ANALOGY ?SETUNAI = 0;
+	ANALOGY ?FEARFUL = 0;
+	ANALOGY ?ANGER = 0;
+	ANALOGY ?PHEROMONE = 0;
+	ANALOGY ?HEARTFUL = 0;
+	ANALOGY ?HEALTHY = 0;
+	ANALOGY ?ADULT = 0;
+	ANALOGY ?HABIT = 0;
+	ANALOGY ?HAVE = 0;
+	ANALOGY ?WANT = 0;
+	ANALOGY ?GOOD = 0;
+	ANALOGY ?MASTERFREQUENCY = 0;
+	ANALOGY ?MASTERNEED = 0;
+	ANALOGY ?MASTERFRIEND = 0;
+}
+:単語入力
+{
+	&Itemp1 = &&;
+	REPEAT {
+		INPUT;
+		STRINGWORD => !!;
+		%bInputRegistedWord = 0;
+		%bRegWord = 0;
+		IF !! {
+			%bInputRegistedWord = !!;
+			%bRegWord = 1;
+		} ELSE {
+			IF match_string(&You) {
+				!! = &You;
+				%bInputRegistedWord = 1;
+			} ELSE {
+				IF match_string(&Me) {
+					%bInputRegistedWord = 1;
+				}
+			}
+		}
+		IF %bInputRegistedWord {
+			IF !! {
+				<get_word_atribute>; &Itemp2=&&;
+			} ELSE {
+				<get_friend_atribute>; &Itemp2=&&;
+			}
+			IF (&Itemp2==-1) AND (&rExAtribute & 1) { RETURN -1; }
+			IF (&Itemp2==-2) AND (&rExAtribute & 2) { RETURN -2; }
+			IF (&Itemp2==-3) AND (&rExAtribute & 4) { RETURN -3; }
+			IF (&Itemp1==&Itemp2) OR
+			   (&Itemp1==8 AND &Itemp2==9) OR
+			   (&Itemp1==24 AND &Itemp2==8) OR
+			   (&Itemp1==1 AND &Itemp2==2) OR
+			   (&Itemp1==2 AND &Itemp2==1) OR
+			   ((&Itemp1==25 OR &Itemp1==23 OR &Itemp1==22) AND (&Itemp2==1 OR &Itemp2==2)) OR
+			   (&Itemp1==0) {
+				UNLESS !! AND %bInputRegistedExit {
+					PLAYANIM('ANIM_あれれ);						"<$INPUTSTRING>_はもう知ってるから";						PLAYANIM('ANIM_照れ);						"ちがうのをおしえてほしい<$&Gobi>&heart";;
+					WAIT;
+					CONTINUE;
+				}
+			} ELSE {
+				PLAYANIM('ANIM_おろおろ);						"<$&rAtribute>_じゃなくって～<CR>";						"<$&Me>がおしえてほしいのは<CR>";						"<$&rInputRetryMsg>";;
+				WAIT;
+				CONTINUE;
+			}
+		}
+		PLAYANIM('ANIM_質問);						IF &rUseExampleMsg {								"<$&rUseExampleMsg>";						} ELSE {											"<$INPUTSTRING>_なの<$&Gobi2>";						};
+		SELECT "うん" "やりなおし";
+		IF &&==1 {
+			BREAK;
+		}
+	}
+	IF %bInputRegistedWord { RETURN 2; }
+	REGISTWORD;
+	IF %bRegWord != 1 {
+		<para_init>;
+	}
+	SWITCH &Itemp1 {
+	CASE 1;			<属性変更_HUMAN>;	<SYSTEM_性別質問>;
+	CASE 22;		<属性変更_HUMAN>;	?SEX=1;
+	CASE 23;		<属性変更_HUMAN>;	?SEX=-1;
+	CASE 2;			<属性変更_FAMOUS>;	<SYSTEM_性別質問>;
+	CASE 25;	<属性変更_FAMOUS>;
+	CASE 3;		<属性変更_CREATURE>;
+	CASE 4;			<属性変更_FOOD>;
+	CASE 5;			<属性変更_DRINK>;
+	CASE 6;		<属性変更_VEHICLE>;
+	CASE 7;			<属性変更_PHRASE>;
+	CASE 8;				<SYSTEM_DO_OR_DONE_質問>;
+	CASE 24;			<属性変更_DO>;
+	CASE 9;			<属性変更_DONE>;
+	CASE 10;			<属性変更_PLACE>;
+	CASE 11;			<属性変更_LOOK>;
+	CASE 12;			<属性変更_SOUND>;
+	CASE 13;			<属性変更_USE>;
+	CASE 14;			<属性変更_SENSE>;
+	CASE 15;			<属性変更_BODY>;
+	CASE 16;			<属性変更_SICK>;
+	CASE 17;			<属性変更_FORMAN>;
+	CASE 21;			<属性変更_ROBOT>;
+	}
+	%CFLAG_入力してもらった=1;
+	RETURN 1;
+}
+:新規単語入力
+{
+	&CPARAM_眠り=0;
+	IF #NEWWORDNUM<=1 {
+		PLAYANIM('ANIM_照れ);						"１行いじょうのコトバはおぼえられない<$&Gobi>～";;
+		WAIT;
+	} ELSE {
+	}
+	INPUT;
+	STRINGWORD => !!;
+	%bInputRegistedWord = 0;
+	%bRegWord = 0;
+	IF !! {
+		%bInputRegistedWord = !!;
+		%bRegWord = 1;
+	} ELSE {
+		IF match_string(&You) {
+			!! = &You;
+			%bInputRegistedWord = 1;
+		} ELSE {
+			IF match_string(&Me) {
+				%bInputRegistedWord = 1;
+			}
+		}
+	}
+	IF %bInputRegistedWord {
+		IF !! {
+			<get_word_atribute>; &Itemp2=&&;
+		} ELSE {
+			<get_friend_atribute>; &Itemp2=&&;
+		}
+		PLAYANIM('ANIM_得意げ);							"<$INPUTSTRING>_って知ってる<$&Gobi>♪<CR>";						PLAYANIM('ANIM_気分良);							"<$INPUTSTRING>_って<CR><$&rAtribute>_なのよね&heart<CR>";;
+		IF MINS &Itemp2 { <END_バイバイ>;EXIT;; }
+		IF ?UNERASE {
+			&& = 1;
+		} ELSE {
+			PLAYANIM('ANIM_質問);						"あってるかしら？";;
+			IF ?FRIENDNAME {
+				SELECT "うん" "わすれろ！";
+				IF &&==2 {
+					PLAYANIM('ANIM_あれれ);							"<!!>の_めいしも_なくなる<$&Gobi>？";
+					SELECT "やっぱヤメ" "かまわない";
+					IF &&==1 {  <END_バイバイ>;EXIT;; }
+					&&=3;
+				}
+			} ELSE {
+				SELECT "あってるよ" "ちがうよ" "わすれろ！";
+			}
+		}
+		SWITCH && {
+		CASE 1;	UNLESS (?wantMASTERLIKE) {
+					PLAYANIM('ANIM_ご機嫌);							IF (PLUS ?MASTERLIKE) {								IF (?MASTERLIKE>=5) {								"<$&You>は大好きなのよね&heart";					} ELSE {											"<$&You>は好きなのよね&heart";					}											} ELSE {											IF (MINS ?MASTERLIKE) {								IF (?MASTERLIKE<=-5) {								"<$&You>は大キライなのよね！";					} ELSE {																"<$&You>はキライなのよね！";						}											} ELSE {											"<$&You>は好きでもキライでもないんだ<$&Gobi>！";				}											};
+					SELECT "うん" "ちがうよ";
+					IF &&==1 {
+						PLAYANIM('ANIM_ご機嫌MAX);							"いやっほぅ♪<CR>";								"ほめられちゃった<$&Gobi>&heart<CR>";;
+					} ELSE {
+						PLAYANIM('ANIM_あれれ);						"あれれ？";
+						<SYSTEM_好き嫌い質問>;
+						PLAYANIM('ANIM_考え中);						"そうだったのね…<CR>";
+					}
+				} ELSE {
+					PLAYANIM('ANIM_あれれ);							"<$&You>が好きかキライか知らない<$&Gobi>？";
+					<SYSTEM_好き嫌い質問>;
+					PLAYANIM('ANIM_考え中);						"そうだったのね…<CR>";
+				}
+				<CFNC_パラメータ質問 1>;
+				PLAYANIM('ANIM_うっとり);						"<!!>に_くわしくなっちゃった<$&Gobi2>♪<CR>";
+				<END_バイバイ>;EXIT;;
+		CASE 2;	PLAYANIM('ANIM_あれれ);						"あららん？<CR>";								"ちがうの？<CR>それじゃあ<CR>";;
+		CASE 3;	DELETE !!;
+				PLAYANIM('ANIM_悲しい);						"せっかくおぼえたのに…<CR>";;
+				<END_バイバイ悲しい>;EXIT;;
+		}
+	} ELSE {
+		PLAYANIM('ANIM_質問);
+		REGISTWORD;
+	}
+	IF %bRegWord != 1 {
+		<para_init>;
+	}
+	ANALOGY ?MASTERLIKE = ?MASTERLIKE;
+	"<!!>_ってなにかしら？";;
+	<select_word_atribute>;
+	UNLESS && {
+		UNLESS %bInputRegistedWord {
+			DELETE !!;
+		}
+		PLAYANIM('ANIM_悲しい);							;				*[ちぇっ系];									;	*[教えて欲しかった系];;
+		<END_バイバイ悲しい>;EXIT;;
+	}
+	IF (?wantMASTERLIKE) {
+		PLAYANIM('ANIM_質問);						"<$&You>は<CR>";							"<!!>_って好きかしら？";;
+		<SYSTEM_好き嫌い質問>;
+	}
+	<CFNC_パラメータ質問 1>;
+	*[言葉を覚えた系];
+	%CFLAG_入力してもらった=1;
+	<END_バイバイ得意げ>;EXIT;;
+}
+:select_word_atribute
+{
+	REPEAT {
+		%bInputSelectCancel = 0;
+		&temp_fontheight = get_property( &tbox_wordsel, "font_height" );
+		set_property( &tbox_wordsel, "font_height", 16 );
+		UPDATE_SCENE;
+		SELECT "ゆうめい人" "人のなまえ" "しょくぎょう" "団体名" "するコト" "行くトコロ" "たべもの" "のみもの" "生きもの" "曲名" "見るモノ" "つかうモノ" "身につける" "のりもの" "あいさつ" "ギャグ" "体の一部" "びょうき" "やっぱやめ";
+		set_property( &tbox_wordsel, "font_height", &temp_fontheight );
+		UPDATE_SCENE;
+		SWITCH && {
+		CASE 1;		<FNC_INPUT_属性質問_FAMOUS>;
+		CASE 2;		<FNC_INPUT_属性質問_HUMAN>;
+					UNLESS %bInputSelectCancel { <SYSTEM_性別質問>; }
+		CASE 3;		<属性変更_FORMAN>;
+					UNLESS %bInputSelectCancel { ?SUBKEY1=1; }
+		CASE 4;		<FNC_INPUT_属性質問_PLACE_団体名>;
+		CASE 5;		<FNC_INPUT_属性質問_DO>;
+		CASE 6;		<FNC_INPUT_属性質問_PLACE 1>;
+		CASE 7;		<属性変更_FOOD>;
+		CASE 8;		<属性変更_DRINK>;
+		CASE 9;		<FNC_INPUT_属性質問_CREATURE>;
+		CASE 10;	<属性変更_SOUND>;
+					?SUBKEY1=1;
+		CASE 11;	<FNC_INPUT_属性質問_LOOK>;
+		CASE 12;	<属性変更_USE>;
+		CASE 13;	<属性変更_USE>;
+					UNLESS %bInputSelectCancel { ?SUBKEY3=1; }
+		CASE 14;	<属性変更_VEHICLE>;
+		CASE 15;	<FNC_INPUT_属性質問_PHRASE>;
+		CASE 16;	<属性変更_PHRASE>;
+					?SUBKEY1=-1;
+		CASE 17;	<属性変更_BODY>;
+		CASE 18;	<属性変更_SICK>;
+		CASE 19;	RETURN 0;
+		}
+		UNLESS %bInputSelectCancel { RETURN 1; }
+	}
+}
+:FNC_INPUT_属性質問_DO
+{
+	PLAYANIM('ANIM_質問);					"<!!>_って_どんなのかしら？";
+	SELECT "１人でする" "２人でする" "グループで" "人にする" "スポーツ" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_DO>;	?SUBKEY1=1;
+	CASE 2;	<属性変更_DO>;	?SUBKEY1=2;
+	CASE 3;	<属性変更_DO>;	?SUBKEY1=3;
+	CASE 4;	<属性変更_DONE>;
+			PLAYANIM('ANIM_質問);								"<$&You>_は_<!!>_するほうが好きかしら？<CR>";						"それとも_<!!>_されるほうがいい？";
+			SELECT "する" "される" "どっちも&heart" "どっちもヤ";
+			SWITCH && {
+			CASE 2;			?SUBKEY1=1;
+							?MASTERLIKE=3; 	?LIKE=3;
+			CASE 4;			?SUBKEY1=0;
+							?MASTERLIKE=-3; ?LIKE=-3;
+			CASE DEFAULT;	?SUBKEY1=0;
+							?MASTERLIKE=3; 	?LIKE=3;
+							PLAYANIM('ANIM_質問);							"<!!>_すると_あいてはよろこぶかしら？";
+			}
+	}
+}
+:FNC_INPUT_属性質問_HUMAN
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんな人かしら？";
+	SELECT "恋人" "トモダチ" "かたおもい" "かぞく" "キャラクター" "ロボット" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_HUMAN>;	?SUBKEY1=2;
+	CASE 2;	<属性変更_HUMAN>;	?MASTERFRIEND=3;
+	CASE 3;	<属性変更_HUMAN>;	?SUBKEY1=-1;
+	CASE 4;	<属性変更_HUMAN>;	?SUBKEY1=1;
+	CASE 5;	<属性変更_HUMAN>;
+	CASE 6;	<属性変更_ROBOT>;
+	CASE 7;	<属性変更_HUMAN>;
+	CASE 8;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_FAMOUS
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんな人かしら？";
+	SELECT "アイドル" "かしゅ" "おわらい" "やくしゃ" "スポーツの人" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;			<属性変更_FAMOUS>;	?SUBKEY3=3;
+	CASE 2;			<属性変更_FAMOUS>;	?SUBKEY3=2;
+	CASE 3;			<属性変更_FAMOUS>;	?SUBKEY3=-2;
+	CASE 4;			<属性変更_FAMOUS>;	?SUBKEY3=-3;
+	CASE 7; 		%bInputSelectCancel = 1; EXITSUCCESS;
+	CASE DEFAULT;	<属性変更_FAMOUS>;	?SUBKEY3=0;
+	}
+	IF &&<=3 {
+		PLAYANIM('ANIM_質問);								"<!!>_って_ひとり？<CR>それともたくさん？";
+		SELECT "ひとり" "コンビ" "グループ";
+		?RARE=&&;
+	} ELSE {
+		?RARE=1;
+	}
+	IF ?RARE==1 { <SYSTEM_性別質問>; }
+}
+:FNC_INPUT_属性質問_PLACE
+{
+	&Itemp1=&&;
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんなトコロかしら？";
+	IF &Itemp1 {
+		SELECT "たべもの屋" "ブランド店" "ほかの店" "ちめい" "外国" "イベント" "そのほか" "もどる";
+	} ELSE {
+		SELECT "たべもの屋" "ブランド店" "ほかの店" "ちめい" "外国" "イベント" "そのほか";
+	}
+	SWITCH && {
+	CASE 1;	<属性変更_PLACE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_PLACE>;	?SUBKEY2=2;
+	CASE 3;	<属性変更_PLACE>;	?SUBKEY2=3;
+	CASE 4;	<属性変更_PLACE>;	?SUBKEY1=2;
+	CASE 5;	<属性変更_PLACE>;	?SUBKEY2=-2;
+	CASE 6; <属性変更_PLACE>;	?SUBKEY2=-1;
+	CASE 7;	<属性変更_PLACE>;	?SUBKEY2=0;
+	CASE 8; %bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_LOOK
+{
+	PLAYANIM('ANIM_質問);					"<!!>_って_どんなのかしら？";
+	SELECT "えいが" "ＴＶ" "マンガ" "ザッシ" "ほかの本" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_LOOK>;	?SUBKEY1=3;
+	CASE 2;	<属性変更_LOOK>;	?SUBKEY1=2;
+	CASE 3;	<属性変更_LOOK>;	?SUBKEY1=-1;
+	CASE 4;	<属性変更_LOOK>;	?SUBKEY1=-3;
+	CASE 5;	<属性変更_LOOK>;	?SUBKEY1=-2;
+	CASE 6;	<属性変更_LOOK>;	?SUBKEY1=0;
+	CASE 7; %bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_CREATURE
+{
+	PLAYANIM('ANIM_質問);								"<!!>_って_どんな生きものかしら？";
+	SELECT "どうぶつ" "しょくぶつ" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_CREATURE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_CREATURE>;	?SUBKEY2=-1;
+	CASE 3;	<属性変更_CREATURE>;	?SUBKEY2=0;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_PHRASE
+{
+	PLAYANIM('ANIM_質問);								"<!!>_って_どんなあいさつかしら？";
+	SELECT "はじまりの" "おわりの" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_PHRASE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_PHRASE>;	?SUBKEY2=2;
+	CASE 3;	<属性変更_PHRASE>;	?SUBKEY2=3;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_PLACE_団体名
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんなのかしら？";
+	SELECT "スポーツ" "かいしゃ" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_LOOK>;	?SUBKEY4=1;
+	CASE 2;	<属性変更_PLACE>;	?SUBKEY2=-3;
+	CASE 3;	<属性変更_LOOK>;	?SUBKEY4=2;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_ATRIBUTE_FAMOUS
+{
+	SWITCH ?SUBKEY3 {
+	CASE 3;	&rAtribute="アイドル";
+	CASE 2;		&rAtribute="かしゅ";
+	CASE -2;	&rAtribute="おわらい";
+	CASE -3;		&rAtribute="やくしゃサン";
+	CASE DEFAULT;				IF (?RARE==3) {
+									&rAtribute="グループのなまえ";
+								} ELSE {
+									&rAtribute="ゆうめい人";
+								}
+	}
+	RETURN 2;
+}
+:FNC_ATRIBUTE_HUMAN
+{
+	SWITCH ?SEX {
+	CASE 1;	&rAtribute="男の人";
+	CASE -1;	&rAtribute="女の人";
+	CASE 0;	&rAtribute="人のなまえ";
+	}
+	IF (?MASTERFRIEND==3) OR (?FRIENDNAME) {
+		SWITCH ?SEX {
+		CASE 1;	&rAtribute="<$&You>の男ともだち";
+		CASE -1;	&rAtribute="<$&You>の女ともだち";
+		CASE 0;	&rAtribute="<$&You>のおともだち";
+		}
+	}
+	IF (?MASTERFRIEND==4) { &rAtribute = "<$&You>のマブダチ"; }
+	SWITCH ?SUBKEY1 {
+	CASE 2;	&rAtribute="<$&You>の恋人のなまえ";
+	CASE 1;	&rAtribute="<$&You>のかぞくの人のなまえ";
+	}
+	RETURN 1;
+}
+:FNC_ATRIBUTE_FORMAN
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "しょくぎょう";
+	} ELSE {
+		&rAtribute = "人をあらわすコトバ";
+	}
+	IF (?SUBKEY2==1) {
+		&rAtribute = "<$&You>のユメ";
+	}
+	RETURN 17;
+}
+:FNC_ATRIBUTE_CREATURE
+{
+	SWITCH ?SUBKEY2 {
+	CASE 1;	&rAtribute = "どうぶつ";
+	CASE -1;	&rAtribute = "しょくぶつ";
+	CASE DEFAULT;				&rAtribute = "生きもの";
+	}
+	RETURN 3;
+}
+:FNC_ATRIBUTE_ROBOT
+{
+	&rAtribute = "ロボット";
+	RETURN 21;
+}
+:FNC_ATRIBUTE_FOOD
+{
+	IF (PLUS ?SUBKEY1) {
+		&rAtribute = "<$&You>からプレゼントされた_たべもの";
+	} ELSE {
+		&rAtribute = "たべもの";
+	}
+	RETURN 4;
+}
+:FNC_ATRIBUTE_DRINK
+{
+	IF (PLUS ?SUBKEY1) {
+		&rAtribute = "<$&You>からプレゼントされた_のみもの";
+	} ELSE {
+		&rAtribute = "のみもの";
+	}
+	RETURN 5;
+}
+:FNC_ATRIBUTE_VEHICLE
+{
+	&rAtribute = "のりもの";
+	RETURN 6;
+}
+:FNC_ATRIBUTE_PHRASE
+{
+	&rAtribute = "コトバ";
+	IF (?SUBKEY1==-1) { &rAtribute = "ギャグ"; }
+	IF (PLUS ?SUBKEY2) { &rAtribute = "あいさつのコトバ"; }
+	RETURN 7;
+}
+:FNC_ATRIBUTE_BODY
+{
+	&rAtribute = "体の一部";
+	RETURN 15;
+}
+:FNC_ATRIBUTE_SICK
+{
+	&rAtribute = "びょうき";
+	RETURN 16;
+}
+:FNC_ATRIBUTE_WATR_する
+{
+	IF (?SUBKEY3==1) {
+		SWITCH ?SUBKEY1 {
+		CASE 1;	&rAtribute = "ひとりでするスポーツ";
+		CASE 2;	&rAtribute = "ふたりでするスポーツ";
+		CASE 3;&rAtribute = "グループでするスポーツ";
+		CASE DEFAULT;				&rAtribute = "スポーツ";
+		}
+	} ELSE {
+		SWITCH ?SUBKEY1 {
+		CASE 1;	&rAtribute = "ひとりでするコト";
+		CASE 2;	&rAtribute = "ふたりでするコト";
+		CASE 3;&rAtribute = "グループでするコト";
+		CASE DEFAULT;				&rAtribute = "するコト";
+		}
+	}
+	RETURN 8;
+}
+:FNC_ATRIBUTE_WATR_される
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "人からされるコト";
+	} ELSE {
+		&rAtribute = "人にするコト";
+	}
+	RETURN 9;
+}
+:FNC_ATRIBUTE_WATR_行く
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "<$&You>のすんでいるトコロ";
+	} ELSE {
+		IF (PLUS ?SUBKEY1) {
+			&rAtribute = "ちめい";
+		} ELSE {
+			SWITCH ?SUBKEY2 {
+			CASE 1;	&rAtribute = "たべもの屋さん";
+			CASE 2;		&rAtribute = "ようふく屋さん";
+			CASE 3;	&rAtribute = "お店";
+			CASE -2;			&rAtribute = "外国";
+			CASE -3;		&rAtribute = "かいしゃ";
+			CASE -1;	&rAtribute = "人がいっぱいあつまるトコロ";
+			CASE DEFAULT;				&rAtribute = "行くトコロ";
+			}
+		}
+	}
+	RETURN 10;
+}
+:FNC_ATRIBUTE_WATR_聞く
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "曲名";
+	} ELSE {
+		&rAtribute = "おんがく";
+	}
+	RETURN 12;
+}
+:FNC_ATRIBUTE_WATR_見る
+{
+	SWITCH ?SUBKEY1 {
+	CASE 3;	&rAtribute = "えいが";
+	CASE 2;
+							SWITCH ?SUBKEY3 {
+							CASE 3;		&rAtribute = "スポーツばんぐみ";
+							CASE 2;		&rAtribute = "おんがくばんぐみ";
+							CASE 1;		&rAtribute = "ニュースばんぐみ";
+							CASE -1;		&rAtribute = "アニメ";
+							CASE -2;	&rAtribute = "バラエティーばんぐみ";
+							CASE -3;		&rAtribute = "ドラマ";
+							CASE DEFAULT;				&rAtribute = "テレビばんぐみ";
+							}
+	CASE -1;	&rAtribute = "マンガ";
+	CASE -2;	&rAtribute = "本";
+	CASE -3;	&rAtribute = "ザッシ";
+	CASE DEFAULT;			IF (?SUBKEY4==1) {
+								&rAtribute = "スポーツチーム";
+							} ELSE {
+								IF (?SUBKEY4==2) {
+									&rAtribute = "団体名";
+								} ELSE {
+									&rAtribute = "見るモノ";
+								}
+							}
+	}
+	RETURN 11;
+}
+:FNC_ATRIBUTE_WATR_使う
+{
+	&rAtribute = "つかうモノ";
+	IF (?SUBKEY2==2) { &rAtribute = "電気でうごくモノ"; }
+	IF (?SUBKEY1==1)	{ &rAtribute = "お店でかえるモノ"; }
+	IF (PLUS ?SUBKEY3) { &rAtribute = "身につけるモノ"; }
+	RETURN 13;
+}
+:FNC_ATRIBUTE_WATR_センス
+{
+	&rAtribute = "フシギなモノ";
+	RETURN 14;
+}
+:FNC_ATRIBUTE_OTHER
+{
+	&rAtribute = "よくわからないモノ";
+	RETURN 20;
+}
+:パラメータセットMasYes
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& OR PLUS ?&& { ?&&=3; } ELSE { ?&&=-3; }
+	} ELSE {
+		?&&=1;
+	}
+}
+:パラメータセットMasNo
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& OR MINS ?&& { ?&&=-2; } ELSE { ?&&=2; }
+	} ELSE {
+		?&&=0;
+	}
+}
+:パラメータセットPetYes
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& {
+			?&&=1;
+		} ELSE {
+			IF MINS ?&& { ?&& = -?&&; }
+		}
+	} ELSE {
+		?&&=1;
+	}
+}
+:パラメータセットPetNo
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& {
+			?&&=-1;
+		} ELSE {
+			IF PLUS ?&& { ?&& = -?&&; }
+		}
+	} ELSE {
+	 	?&&=0;
+	}
+}
+:パラメータセットちがうよ
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		?&& = ?&&;
+	} ELSE {
+	 	?&&=0;
+	}
+}
+:パラメータセットINVALID
+{
+	?&&=0;
+}
+:GET_WANT_SENTENSE
+{
+	IF (?PHRASE) OR (?BODY) OR (?SICK) { RETURN 0; }
+	IF (?FRIENDNAME) { 	&Rtemp="また_会いたい"; RETURN 1; }
+	IF (?HUMAN) OR (?CREATURE) { 	&Rtemp="会いたい"; RETURN 1; }
+	IF (?FOOD==1) { 		&Rtemp="たべたい"; RETURN 1; }
+	IF (?FOOD==-1) { 	&Rtemp="のみたい"; RETURN 1; }
+	IF (?VEHICLE) {	&Rtemp="のりたい"; RETURN 1; }
+	IF (?DO) {
+		SWITCH ?DO {
+		CASE 1;		&Rtemp="やりたい";
+		CASE 2;	&Rtemp="してほしい";
+		CASE 3;		&Rtemp="行きたい";
+		CASE 4;		&Rtemp="ききたい";
+		CASE 5;		&Rtemp="見たい";
+		CASE 6;		&Rtemp="ほしい";
+		CASE 7;	&Rtemp="ほしい";
+		}
+		RETURN 1;
+	}
+	IF (?FORMAN) { &Rtemp="なりたい"; RETURN 1; }
+	RETURN 0;
+}
+:CFNC_パラメータ質問
+{
+	%Btemp = &&;
+	IF (MINS ?LIKE) {
+		%Btemp2 = 0;
+		%Btemp1 = 0;
+	} ELSE {
+		%Btemp2 = 1;
+		%Btemp1 = 1;
+	}
+	[質問検索系];
+	IF %% {
+		*[質問検索系_保険用];
+	}
+	IF && {
+		&Itemp2 = &&;
+		UNLESS %Btemp {
+			*[あっそうそう系];
+		}
+		PLAYANIM('ANIM_質問);
+		"<!!>って<$&rParamQuestSentense>？";
+		SELECT &rParamSelectSentense "ちがうよ";
+		IF &&==2 {
+			<パラメータセットちがうよ &Itemp2>;
+		} ELSE {
+			IF %Btemp1 {
+				<パラメータセットMasYes &Itemp2>;
+			} ELSE {
+				<パラメータセットMasNo &Itemp2>;
+			}
+		}
+	}
+	PLAYANIM('ANIM_考え中);	*[イヌ声系];
+	UNLESS %Btemp {
+		"…………<CR>";	*[おいといて系];
+	}
+	EXITSUCCESS;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantMASTERLIKE) { DISCARD; }
+	UNLESS %Btemp { *[あっそうそう系]; }
+	PLAYANIM('ANIM_質問);							"<!!>って好きかしら？<CR>それともキライ？";
+	<SYSTEM_好き嫌い質問>;
+	RETURN 0;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantCOOL) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "カッコいい";
+				&rParamSelectSentense = "カッコいい";
+	} ELSE {	&rParamQuestSentense = "カッコわるい";
+				&rParamSelectSentense = "カッコわる";
+	}
+	RETURN &?COOL;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHAPPY) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "しあわせのコト";
+				&rParamSelectSentense = "しあわせ";
+	} ELSE {	&rParamQuestSentense = "不幸っぽい";
+				&rParamSelectSentense = "不幸";
+	}
+	RETURN &?HAPPY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantDELIGHT) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "ワクワクする";
+				&rParamSelectSentense = "ワクワク";
+	} ELSE {	&rParamQuestSentense = "つまんない";
+				&rParamSelectSentense = "つまんない";
+	}
+	RETURN &?DELIGHT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantFEELGOOD) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "キモチいい";
+				&rParamSelectSentense = "キモチいい";
+	} ELSE {	&rParamQuestSentense = "キモチ悪い";
+				&rParamSelectSentense = "キモチ悪い";
+	}
+	RETURN &?FEELGOOD;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHEALTHY) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "元気のもと";
+				&rParamSelectSentense = "元気のもと";
+	} ELSE {	&rParamQuestSentense = "体にドク";
+				&rParamSelectSentense = "体にドク";
+	}
+	RETURN &?HEALTHY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantADULT) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "大人っぽい";
+				&rParamSelectSentense = "大人っぽい";
+	} ELSE {	&rParamQuestSentense = "コドモっぽい";
+				&rParamSelectSentense = "コドモっぽい";
+	}
+	RETURN &?ADULT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantGOOD) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "世の中のためになると思う";
+				&rParamSelectSentense = "なると思う";
+	} ELSE {	&rParamQuestSentense = "世の中のためにならない";
+				&rParamSelectSentense = "ならない";
+	}
+	RETURN &?GOOD;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantPAIN)) { DISCARD; }
+	&rParamQuestSentense = "ツライ";
+	&rParamSelectSentense = "ツライ";
+	%Btemp1 = 1;
+	RETURN &?PAIN;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantFEARFUL)) { DISCARD; }
+	&rParamQuestSentense = "コワイ";
+	&rParamSelectSentense = "コワイ";
+	%Btemp1 = 1;
+	RETURN &?FEARFUL;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantANGER)) { DISCARD; }
+	&rParamQuestSentense = "ムカツク";
+	&rParamSelectSentense = "ムカツク";
+	%Btemp1 = 1;
+	RETURN &?ANGER;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantTOKIMEKI)) { DISCARD; }
+	&rParamQuestSentense = "ムネきゅん";
+	&rParamSelectSentense = "ムネきゅん";
+	RETURN &?TOKIMEKI;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantHEARTFUL)) { DISCARD; }
+	&rParamQuestSentense = "じ～んとしちゃう";
+	&rParamSelectSentense = "じ～ん";
+	RETURN &?HEARTFUL;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantSETUNAI)) { DISCARD; }
+	&rParamQuestSentense = "せつなくなっちゃう";
+	&rParamSelectSentense = "せつない";
+	RETURN &?SETUNAI;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantWANT)) { DISCARD; }
+	<GET_WANT_SENTENSE>;
+	UNLESS && { DISCARD; }
+	&rParamQuestSentense = &Rtemp;
+	&rParamSelectSentense = "うん";
+	RETURN &?WANT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantPHEROMONE) { DISCARD; }
+	&rParamQuestSentense = "エッチっぽい";
+	&rParamSelectSentense = "エッチ";
+	%Btemp1 = 1;
+	RETURN &?PHEROMONE;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHABIT) { DISCARD; }
+	&rParamQuestSentense = "クセになっちゃう";
+	&rParamSelectSentense = "クセになる";
+	%Btemp1 = 1;
+	RETURN &?HABIT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantBEAUTY) { DISCARD; }
+	&rParamQuestSentense = "キレイ";
+	&rParamSelectSentense = "キレイ";
+	%Btemp1 = 1;
+	RETURN &?BEAUTY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantLOVE) { DISCARD; }
+	&rParamQuestSentense = "恋愛にかんけいある";
+	&rParamSelectSentense = "ある";
+	%Btemp1 = 1;
+	RETURN &?LOVE;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantPLAY) OR NOT ?DO { DISCARD; }
+	&rParamQuestSentense = "あそびのコト";
+	&rParamSelectSentense = "あそび";
+	%Btemp1 = 1;
+	RETURN &?PLAY;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantMATERIAL) { DISCARD; }
+	&rParamQuestSentense = "目に見えない";;
+	&rParamSelectSentense = "見えない";;
+	%Btemp1 = 1;
+	RETURN &?MATERIAL;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantEXPENSIVE) { DISCARD; }
+	IF (?HUMAN) OR (?FORMAN) {
+		&rParamQuestSentense = "おかねもち";;
+		&rParamSelectSentense = "かねもち";;
+	} ELSE {
+		&rParamQuestSentense = "おねだんがたかいモノ";;
+		&rParamSelectSentense = "たかい";;
+	}
+	%Btemp1 = 1;
+	RETURN &?EXPENSIVE;
+}
+TEMPLATE [質問検索系_保険用]
+{
+	REFWORD <AD5> "すごく" => &Rtemp;
+	IF %Btemp2 {
+				REFWORD <AD1_AND_AD3> "ステキ" => &Itemp;
+	} ELSE {
+				REFWORD <AD2_AND_AD4> "イヤ" => &Itemp;
+	}
+	PLAYANIM('ANIM_質問);
+	"<!!>って、<$&Rtemp><$&Itemp>？";
+	SELECT "そうだね" "ちがうよ";
+	RETURN 0;
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"教えてほしかったのに…<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"イジワルなんだ<$&Gobi>…<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"知りたかった<$&Gobi>…<CR>";
+}
+TEMPLATE [ちぇっ系]
+{
+	"ちぇっ…<CR>";
+}
+TEMPLATE [ちぇっ系]
+{
+	"え～<CR>なんで～<CR>";
+}
+TEMPLATE [ちぇっ系]
+{
+	"え～<CR>つまんな～い！<CR>";
+}
+TEMPLATE [そうそう系]
+{
+"そうそう<CR>";
+}
+TEMPLATE [そうそう系]
+{
+"ちょっと思ったんだケド…<CR>";
+}
+TEMPLATE [そうそう系]
+{
+	"ちょっと考えてたんだケド…<CR>";
+}
+TEMPLATE [そうそう系]
+{
+	"今思ってたんだケド…<CR>";
+}
+TEMPLATE [教えて系]
+{
+"ねぇねぇ？<CR>教えてくれるかしら？<CR>";
+}
+TEMPLATE [教えて系]
+{
+"うふふ&heart<CR>気になる<$&Gobi2>！<CR>";
+}
+TEMPLATE [教えて系]
+{
+"教えてほしい<$&Gobi2>！<CR>";
+}
+TEMPLATE [教えて系]
+{
+"ちょっと聞いてもいいかしら～<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"ねぇねぇ！<CR>知ってるかしら？<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"<$&You>はご存知かしら？<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"ステキなコト教えてあげる<$&Gobi>！<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"ちょっとヒミツのコト教えてあげる<$&Gobi>&heart<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"ねぇねぇ！<CR>";
+	"いいコト教えて…<CR>";
+	"あ&heartげ&heartる<CR>";
+}
+TEMPLATE [入力を拒否]
+{
+	PLAYANIM('ANIM_ビックリ);
+	"え～！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_怒り);
+	"教えてくれたっていいじゃないのサ！<CR>";
+	"イジワル～<CR>";
+	<END_バイバイ怒り>;EXIT;;
+}
+TEMPLATE [うふふ系]
+{
+"うふふ&heart<CR>";
+}
+TEMPLATE [うふふ系]
+{
+"くすくすっ&heart<CR>";
+}
+TEMPLATE [えっへん系]
+{
+	PLAYANIM('ANIM_えっへん);
+	"ふふ～ん&heart<CR>";
+	WAITANIM;
+}
+TEMPLATE [あっそうそう系]
+{
+	PLAYANIM('ANIM_あっ);
+	"あっ！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	"そうそう♪<CR>";
+}
+TEMPLATE [おいといて系]
+{
+	PLAYANIM('ANIM_おいといて);
+	"それはおいといて！<CR>";
+	WAITANIM;
+}
+TEMPLATE [パンパカパーン系]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"パンパカパーン&heart<CR>";
+}
+TEMPLATE [ガーン系]
+{
+	PLAYANIM('ANIM_ビックリ);
+	"ガガーン！<CR>";
+	WAITANIM;
+}
+TEMPLATE [そうよね系]
+{
+"そうね？<CR>そうよね！<CR>";
+}
+TEMPLATE [そうよね系]
+{
+"そうよ！<CR>ぜったいそう！<CR>";
+}
+TEMPLATE [そうよね系]
+{
+"そう！<CR>そうだ<$&Gobi>！<CR>";
+}
+TEMPLATE [あれれ系]
+{
+"あら？<CR>ヘンだ<$&Gobi>？<CR>";
+}
+TEMPLATE [あれれ系]
+{
+"あら？<CR>あらら？<CR>";
+}
+TEMPLATE [あれれ系]
+{
+"あらら？<CR>おかしい<$&Gobi>？<CR>";
+}
+TEMPLATE [考え中系]
+{
+"そうね～？<CR>どーかしらね？<CR>";
+}
+TEMPLATE [考え中系]
+{
+"えーっと…<CR>そうね～？<CR>";
+}
+TEMPLATE [考え中系]
+{
+"う～ん？<CR>そうね～？<CR>";
+}
+TEMPLATE [むか系]
+{
+"信じらんない<$&Gobi>！<CR>";
+}
+TEMPLATE [むか系]
+{
+"どーして！<CR>そーゆーコト言うかしら？<CR>";
+}
+TEMPLATE [むか系]
+{
+"<$&You>には<$&Me>のキモチがわかんないんだ<$&Gobi>！<CR>";
+}
+TEMPLATE [むか系]
+{
+"ええっ？<CR>なんですって？<CR>";
+}
+TEMPLATE [照れ系]
+{
+"ヤダ&heart<CR>てれちゃう<$&Gobi>&heart<CR>";
+}
+TEMPLATE [照れ系]
+{
+"クゥ～ン&heart<CR>はずかし&heart<CR>";
+}
+TEMPLATE [照れ系]
+{
+"キャッ&heart<CR>はずかし&heart<CR>";
+}
+TEMPLATE [聞いて系,そうそう系]
+{
+"きいて！<CR>きいて！<CR>";
+}
+TEMPLATE [聞いて系,そうそう系]
+{
+"ねぇ！<CR>ちょっと、ちょっと！<CR>";
+}
+TEMPLATE [聞いて系,そうそう系]
+{
+"ねぇねぇ！<CR>きいてよ～<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"いいわ～！<CR>そーゆーのってすっごくステキ&heart<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"そーゆーのもいいわよね～<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"いいわ～<CR>スゴクいい&heart<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"そーぞーしただけで…<CR>";
+REFWORD <BODY> "しっぽ" => &word;
+"<$&word>がすっごいコトになりそ～<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"いいわ～<CR>そーぞーしただけで…<CR>&heart&heart&heart<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"考えただけで…<CR>クラクラしちゃう<$&Gobi>&heart<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"想像しただけで";
+SWITCH rand(3) {
+CASE 0;	"ナミダ";
+CASE 1;	"はなぢ";
+CASE 2;	"ヨダレ";
+}
+"が出そう&heart<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+REFWORD <AD3> "ステキ" => &Rtemp;
+"目まいしそうなホド<$&Rtemp>&heart<CR>あっ…クラクラ…<CR>";
+}
+TEMPLATE [クラクラ系]
+{
+"まるでユメのようよね～<CR>クラクラきちゃう&heart<CR>";
+}
+TEMPLATE [イライラ系]
+{
+	"ムカツクったらしょーがない！<CR>";
+}
+TEMPLATE [めそめそ系]
+{
+	"かなしい<$&Gobi>…<CR>";
+}
+TEMPLATE [めそめそ系]
+{
+	"せつない<$&Gobi>…<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"うがー！<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"もー！<CR>はらたつ！<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"アタマくる<$&Gobi>！<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"ムカムカ！<CR>";
+}
+TEMPLATE [うんうん系]
+{
+	"そっか～<CR>ふンふン…<CR>";
+}
+TEMPLATE [イヌ声系]
+{
+	"くぅ～ン…<CR>";
+}
+TEMPLATE [イヌ声系,登場声系]
+{
+	"わわン…<CR>";
+}
+TEMPLATE [イヌ声系]
+{
+	"くふン…<CR>";
+}
+TEMPLATE [イヌ声系,登場声系]
+{
+	"わう～ン…<CR>";
+}
+TEMPLATE [登場声系]
+{
+	"じゃじゃーん&heart<CR>";
+}
+TEMPLATE [登場声系]
+{
+	"きゃっほう&heart<CR>";
+}
+TEMPLATE [登場声系]
+{
+	"は～い&heart<CR>";
+}
+TEMPLATE [入力感謝系]
+{
+	"教えてくれて…<CR>";
+	<CFNC_ありがと>;
+}
+:CFNC_ありがと
+{
+	SWITCH rand(12) {
+	CASE 0;	&Rtemp="フランス";		&Itemp="メルスィーボクー";
+	CASE 1;	&Rtemp="イタリア";		&Itemp="グラッツィエ";
+	CASE 2;	&Rtemp="ドイツ";		&Itemp="ダンケ・シェーン";
+	CASE 3;	&Rtemp="かんこく";		&Itemp="カムサハムニダ";
+	CASE 4;	&Rtemp="ロシア";		&Itemp="スパシーバ";
+	CASE 5;	&Rtemp="スペイン";		&Itemp="グラシアス";
+	CASE 6;	&Rtemp="アラビア";		&Itemp="シュックラン";
+	CASE 7;	&Rtemp="タイ";			&Itemp="コープ・クンアーク";
+	CASE 8;	&Rtemp="ハンガリー";	&Itemp="クッスヌム";
+	CASE 9;	&Rtemp="中国";			&Itemp="シェシェ";
+	CASE 10;&Rtemp="ブルガリア";	&Itemp="ブラゴダリャ";
+	CASE 11;&Rtemp="ギリシア";		&Itemp="エフハリスト";
+	}
+	"<$&Itemp>！<CR>";
+	PLAYANIM('ANIM_あっ);
+	"あっ！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_うっとり);
+	"今のは<$&Rtemp>のコトバでありがとうなのよ&heart<CR>";
+}
+TEMPLATE [心理テスト聞かない系]
+{
+	PLAYANIM('ANIM_困り);
+	"そう&heart<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"せっかく、<$&You>の本音を…<CR>";
+	"教えてあげようと思ったのにな&heart<CR>";
+}
+TEMPLATE [心理テスト聞かない系]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"きいといた_ほうが…<CR><$&You>のタメだと思うんだケドな～<CR>";
+}
+TEMPLATE [心理テスト聞かない系]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"べつに～<CR>ムリには、すすめないケド～<CR>";
+	"<$&You>の本音を知りたくないのかな～<CR>";
+}
+TEMPLATE [心理テスト聞かない系]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"そうね&heart<CR>";
+	"<$&You>の本音を言っちゃうのは…<CR>シツレーかもね&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <CREATURE_AND_FORMAN_AND_HUMAN> "さみしがり屋" => &Rtemp;
+	"<$&Rtemp>みたいな人なんだ<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"そっか～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"<$&You>は…<CR><$&Rtemp>に、似ているんだ<$&Gobi2>&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <CREATURE_AND_FORMAN_AND_HUMAN> "イジメっ子" => &Rtemp;
+	"たとえるなら、「<$&Rtemp>タイプ」だ<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"つまり～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"<$&You>は…<CR><$&Rtemp>みたいってコトなのね&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <PLACE,国> "アメリカ" => &Rtemp;
+	"<$&Rtemp>の人に、多いらしい<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"つまり～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&You>は～<CR><$&Rtemp>の人っぽいってコトね&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <USE_AND_SENSE> "やさしさ" => &Rtemp;
+	"<$&Rtemp>をたくさん_もってる人なんだ<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"つまり～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&You>は～<CR>そーゆー人ってコト&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <DONE,PET_LIKEno> "ゲンコツ" => &Rtemp;
+	"心の、おくソコでは、好きな人に…<CR>";
+	"<$&Rtemp>されたいって思ってる人なんだ<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"つまり～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"<$&You>は～<CR>そーゆー風に思ってるのね&heart<CR>";
+}
+TEMPLATE [心理テスト結果系]
+{
+	REFWORD <DO_AND_DONE,PET_LIKEno> "はやおき" => &Rtemp;
+	"いつも、<$&Rtemp>したいって…<CR>本音では思ってる人なんだ<$&Gobi>&heart<CR>";
+	PLAYANIM('ANIM_考え中);
+	"つまり～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"<$&You>は～<CR>そーゆー風に思ってるのね&heart<CR>";
+}
+TEMPLATE [おしまい系]
+{
+	"たのしかった <$&Gobi> &heart<CR>";
+}
+TEMPLATE [おしまい系,退場系]
+{
+	"それじゃ&heart<CR>";
+}
+TEMPLATE [おしまい系]
+{
+	"うふふ&heart<CR>";
+}
+TEMPLATE [おしまい系,退場系]
+{
+	"そうなのよね～&heart<CR>";
+}
+TEMPLATE [おしまい系,退場系]
+{
+	"そうそう！<CR>";
+	"くすくすっ&heart<CR>";
+}
+TEMPLATE [退場系]
+{
+	"んじゃまた&heart<CR>";
+}
+TEMPLATE [めそめそおしまい系]
+{
+	"わン… わわン…<CR>";
+}
+TEMPLATE [めそめそおしまい系]
+{
+	"それじゃ…<CR>もういいです<$&Gobi>…<CR>";
+}
+TEMPLATE [めそめそおしまい系]
+{
+	"なんだかね…<CR>";
+}
+:END_バイバイ
+{
+	IF rand(3) {
+		PAUSE(1);
+		PLAYANIM('ANIM_じゃあね2);
+		IF (rand(100) < (10)) {
+			WORD <PHRASE,さようなら,USER_INPUT> => !Wtemp;
+			IF !Wtemp { "それじゃ&heart<CR><!Wtemp>&heart<CR>"; } ELSE { *[おしまい系]; }
+		} ELSE {
+			*[おしまい系];
+		}
+		WAITANIM;
+	}
+}
+:END_バイバイ得意げ
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_じゃあね);
+	IF (rand(100) < (10)) {
+		WORD <PHRASE,さようなら,USER_INPUT> => !Wtemp;
+		IF !Wtemp { "それじゃ&heart<CR><!Wtemp>&heart<CR>"; } ELSE { *[おしまい系]; }
+	} ELSE {
+		*[おしまい系];
+	}
+	WAITANIM;
+}
+:END_バイバイ悲しい
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_悲しい);
+	*[めそめそ系];
+	PLAYANIM('ANIM_悲しみ消え);
+	*[めそめそおしまい系];
+	WAITANIM;
+}
+:END_バイバイ怒り
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_怒り);
+	*[むかむか系];
+	PLAYANIM('ANIM_怒り消え);
+	*[めそめそおしまい系];
+	WAITANIM;
+}
+:END_退場
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_じゃあね);
+	IF (rand(100) < (10)) {
+		WORD <PHRASE,さようなら,USER_INPUT> => !Wtemp;
+		IF !Wtemp { "それじゃ&heart<CR><!Wtemp>&heart<CR>"; } ELSE { *[退場系]; }
+	} ELSE {
+		*[退場系];
+	}
+	WAITANIM;
+}
+:END_退場怒り
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_怒り消え);
+	*[むかむか系];
+	WAITANIM;
+}
+:END_退場悲しい
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_悲しみ消え);
+	*[イヌ声系];
+	WAITANIM;
+}
+:START_登場
+{
+	IF rand(3) {
+		PLAYANIM('ANIM_呼んだ？);
+		IF (rand(100) < (10)) {
+			WORD <PHRASE,こんにちは,USER_INPUT> => !WSTART登場temp;
+			IF !WSTART登場temp { "<!WSTART登場temp> だ<$&Gobi> ～<CR>"; } ELSE { *[登場声系]; }
+		} ELSE {
+			*[登場声系];
+		}
+		WAITANIM;
+	}
+}
+:START_登場悲しい
+{
+	PLAYANIM('ANIM_呼んだ悲しい);
+	*[イヌ声系];
+	WAITANIM;
+}
+:START_登場怒り
+{
+	PLAYANIM('ANIM_呼んだ怒り);
+	*[むかむか系];
+	WAITANIM;
+}
+:START_登場_起こした直後
+{
+	&CPARAM_眠り = 0;
+}
+:cs_init_hot_start
+{
+	&Me = master_petname;
+	&Gobi  = "わン";
+	&Gobi2 = "わ～ン";
+	&You = master_name;
+	%CFLAG_名前を書き換えた = 0;
+	IF PLUS  master_gender {
+		&性別 = "男";
+		&異性 = "女";
+	} ELSE {
+		&性別 = "女";
+		&異性 = "男";
+	}
+	&SCORE = 0;
+	&PLAYCNT = 0;
+}
+:cs_init_loaded
+{
+	&CPARAM_眠り = 0;
+ 	%CFLAG_DIARY_使用済み_1 = 0;
+	%CFLAG_DIARY_使用済み_2 = 0;
+	%CFLAG_DIARY_使用済み_3 = 0;
+	%CFLAG_DIARY_使用済み_4 = 0;
+	%CFLAG_SPECIAL_DAY_話した = 0;
+	%CFLAG_BIRTHDAY_話した = 0;
+	%CFLAG_会話用_1 = 0;
+	%CFLAG_会話用_2 = 0;
+	%CFLAG_会話用_3 = 0;
+	%CFLAG_会話用_4 = 0;
+	%CFLAG_会話用_5 = 0;
+	%CFLAG_会話用_6 = 0;
+	%CFLAG_もしもシリーズ用 = 0;
+	&CPARAM_秘密用_1 = 0;
+	&CPARAM_秘密用_2 = 0;
+	&CPARAM_秘密用_3 = 0;
+	&CPARAM_秘密用_4 = 0;
+	%CFLAG_名前を書き換えた = 0;
+}
+TEMPLATE TP_ＯＰ_01 [ＯＰ会話]
+{
+	PLAYANIM('ANIM_おろおろ);
+	PAUSE 2;
+	"はぁ…<CR><$&You>ったら<CR>まだかしら…<CR>";
+	WAIT;
+	PAUSE(3);
+	PLAYANIM('ANIM_くすくす笑い);
+	*[うふふ系];
+	"今日はこれから 温泉旅行に";
+	PLAYANIM('ANIM_えっへん);
+	"出かけるんだ<$&Gobi2>&heart<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	PAUSE(1);
+	"とってもステキなところみたいだから…<CR>";
+	"いまからワクワク&heart<CR>";
+	WAIT;
+	PAUSE(2);
+	PLAYANIM('ANIM_おどおど);
+	"それにしても <$&You>ったら 遅い<$&Gobi2><CR>";
+	"何してるのかしら…<CR>";
+	PLAYANIM('ANIM_眠い);
+	WAIT;
+	PAUSE(3);
+	PLAYANIM('ANIM_あっ);
+	"あっ、<$&You>！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_怒り);
+	"もう遅い<$&Gobi2>！<CR>";
+	PAUSE(2);
+	IF get_play_count() > 0 {
+		"この前も 遅かったじゃない！<CR>";
+		SELECT "そうだった？" "ゴメンゴメン";
+		PLAYANIM('ANIM_得意げ);
+		"もう…<CR>";
+		"<$&You>ったら おねぼうさんなんだから…&heart<CR>";
+	}
+	PLAYANIM('ANIM_おどおど);
+	SELECT "待った？" "遅くなってゴメン！";
+	PLAYANIM('ANIM_くすくす笑い);
+	SWITCH && {
+	CASE 1;	"うふふ<CR>";
+		"まぁ、<$&Me>はイヌだから 寒い中待つのは へっちゃらなんだけど～<CR>";
+	CASE 2;	"うふふ<CR>";
+		"まぁ、<$&Me>は よろこび庭かけまわる♪から 待つのはへっちゃらなんだけど～<CR>";
+	}
+	PAUSE(2);
+	PLAYANIM('ANIM_あっ);
+	"あっ、そうそう！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"待ってる間に、旅行先の地図を見てた<$&Gobi2><CR>";
+	PAUSE(1);
+	"観光スポットチェックは ばっちり&heart<CR>";
+	PLAYANIM('ANIM_えっへん);
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+	"ま、旅行慣れしている<CR><$&Me>にかかれば<CR>";
+	"これぐらい おちゃのこサイサイなんだ<$&Gobi>！<CR>";
+	WAIT;
+	PLAYANIM('ANIM_そうそう);
+	"ところで 旅行と言えば<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>は海外旅行派？それとも国内旅行派かしら？<CR>";
+	SELECT "海外" "国内";
+	SWITCH && {
+	CASE 1;	PLAYANIM('ANIM_あっ);
+		"そうよね～<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		PAUSE(1);
+REFWORD <PLACE,国> "イギリス" => &word;
+		"<$&Me>もぜひ、<$&word>に行きたい<$&Gobi2>！<CR>";
+		PLAYANIM('ANIM_うっとり);
+		"海外の奥深い文化にふれる…<CR>";
+		"リッチ＆ゴージャス！<CR>";
+		"ス・テ・キ&heart<CR>";
+	CASE 2;	PLAYANIM('ANIM_あっ);
+		"そうね～<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_うっとり);
+		PAUSE(1);
+		"今回も 海外旅行に負けないような…<CR>";
+		"そんな リッチ＆ゴージャスな 旅行にしましょうね&heart<CR>";
+	}
+	SELECT "そうだね" "そうコーフンしないで・・・";
+	PAUSE(2);
+	PLAYANIM('ANIM_あっ);
+	"あ、ねぇねぇ ところで…<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_疑問);
+	"<$&You>にとって リッチでゴージャスなモノって 何なのかしら…？<CR>";
+	SELECT "おしえる" "なんだろう？";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="リッチでゴージャスなモノなの～"; <input_word_initialize 1>;
+		<単語入力 13>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		&WORD = &!!;
+		PLAYANIM('ANIM_そうそう);
+		"ふんふん…<CR>";
+		"<$&WORD>なのね…<CR>";
+	CASE 2;
+		&WORD = "温泉";
+		PLAYANIM('ANIM_あれれ);
+		"あら？それじゃあ…<CR>";
+		"この旅行で見つかるといいわね！<CR>";
+	}
+	PAUSE(2);
+	PLAYANIM('ANIM_気分良);
+	"<$&Me>もぜひ、リッチでゴージャスなモノを 見つけたい<$&Gobi>！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_大笑い);
+	"でも…<CR>なんだかこの旅で見つかる気がするんだケド&heart<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"うふふ<CR>も～ドッキドキ！<CR>";
+	SELECT "楽しみだね！" "てゆーか、あの・・・？";
+	PLAYANIM('ANIM_あっ);
+	"さぁ、レッツゴー！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	PAUSE(1);
+	"<$&You>と<$&Me>の<CR>";
+	"「リッチ＆ゴージャス、セクシー<$&WORD>旅行」<CR>";
+	"はじまり はじまり～ なんだ<$&Gobi2>&heart<CR>";
+	PAUSE(3);
+}
+TEMPLATE TP_ＥＤ_01 [ＥＤ会話]
+{
+	PLAYANIM('ANIM_あれれ);
+	"あらあら…<CR>";
+	PAUSE(1);
+	IF get_play_count() > 0 {
+		PLAYANIM('ANIM_眠い);
+		"もう最終日なの？今回も長いようで短かったわね…<CR>";
+		PLAYANIM('ANIM_気分良);
+		"でも…とっても楽しかった<$&Gobi2>&heart<CR>";
+	} ELSE {
+		PLAYANIM('ANIM_眠い);
+		"もう最終日なの？<CR>あっという間だった<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"くすん…切ない<$&Gobi2><CR>";
+	}
+	WAIT;
+	PAUSE(1);
+	PLAYANIM('ANIM_あっ);
+	"あっ、そうそう！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+	WALKTO "ANIM_走り", "3", 800;
+	WALKTO "ANIM_走り", "2", 800;
+	WAITANIM;
+	PLAYANIM('ANIM_くすくす笑い);
+	"忘れるとこだった<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_えっへん);
+	"はい、";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&Me>から<CR><$&You>への<CR>プ・レ・ゼ・ン・ト&heart<CR>";
+	SELECT "ありがとう" "開けていい？";
+	SWITCH && {
+	CASE 1;	PLAYANIM('ANIM_くすくす笑い);
+		"どういたしまして&heart<CR>";
+		"<$&Me>からの 感謝のキモチ…<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"遠慮しないで受け取って！<CR>";
+	CASE 2;	PLAYANIM('ANIM_ご機嫌MAX);
+		"きゃっ！ダメよ、ダメ！<CR>";
+		PLAYANIM('ANIM_照れ);
+		"はずかしい<$&Gobi2>！<CR>";
+	}
+	IF &WORD {
+		&word = &WORD;
+	} ELSE {
+		REFWORD <持ち運べる,PET_LIKEyes;MAS_LIKEyes,USER_INPUT> "サウナスーツ" => &word;
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_得意げ);
+	"ま、そんなに リッチで ゴージャスって わけには いかなかったけど…<CR>";
+	"中身は、<$&word>なんだ<$&Gobi2>！<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	PAUSE(1);
+	"この<$&word>を見て、<$&Me>の事を思い出してね<CR>";
+	SELECT "ありがとう！" "きっとね";
+	*[うふふ系];
+	SELECT "ところで・・・" "あ、そういえば？";
+	PLAYANIM('ANIM_あせあせ);
+	"ん？<CR>";
+	PLAYANIM('ANIM_質問);
+	SELECT "リッチなモノは見つかった？" "ゴージャスなモノは見つかった？";
+	PLAYANIM('ANIM_眠い);
+	"うん…あのね…<CR>";
+	"どんなにね…<CR>";
+	"リッチな <$&word>が いっぱいあっても…<CR>";
+	PLAYANIM('ANIM_おどおど);
+	"ゴージャスな <$&word>が たくさんあっても…<CR>";
+	"ひとりぼっちじゃ意味ないのよね……<CR>";
+	PLAYANIM('ANIM_悲しい);
+	WAIT;
+	PLAYANIM('ANIM_うっとり);
+	"<$&You>と ふたりっきりの旅行…<CR>";
+	"<$&Me>のハートに ステキな思い出として 残るんだ<$&Gobi>！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_えっへん);
+	"そうね…そうなのよね！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌);
+	"大事なのは この気持ちなんだ<$&Gobi>！<CR>";
+	"ステキな思い出は お金じゃ買えないんだ<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"そうよ、ぜったい そう！<CR>";
+	WAIT;
+	PLAYANIM('ANIM_えっへん);
+	"メルシィボクー<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_くすくす笑い);
+	"くすくす…<CR>";
+	"あ、今のはフランスのコトバで ありがとうって意味なのよ<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"<$&You>のおかげで<CR>";
+	REFWORD <AD5> "すっごく" => &word;
+	"<$&word>楽しかった…&heart<CR>";
+	IF get_play_count() > 0 {
+		PLAYANIM('ANIM_うっとり);
+		"<$&You>の心の中にも ";
+		"<$&Me>との思い出を…<CR>";
+		"大事にしまっておいてくれたら ";
+		"うれしい<$&Gobi2>&heart<CR>";
+	}
+	PLAYANIM('ANIM_ご機嫌);
+	PAUSE(1);
+	WAIT;
+	PAUSE(1);
+	REFWORD <PHRASE,さようなら,USER_INPUT> "バイバイ" => &word;
+	PLAYANIM('ANIM_あっ);
+	"あっ、時間だわン…<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_大泣き);
+	"お別れね…<CR>";
+	WAIT;
+	PLAYANIM('ANIM_悲しい);
+	"またいつか…<CR>いっしょに旅行でもしましょうね！<CR>";
+	WAIT;
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&You>の好きなトコなら どこでもつきあっちゃうわン！<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"愛しの<$&You>！<CR>";
+	"それじゃあ <$&word>だ<$&Gobi2><CR>";
+	REFWORD <PHRASE,さようなら> "バイバイ" => &word2;
+	SELECT &word &word2;
+}
+:main
+{
+	<cs_init_hot_start>;
+	<cs_init_loaded>;
+	WALKTO "ANIM_走り", "2", 600;
+	WAITANIM;
+	[ＥＤ会話];
+	WALKTO "ANIM_走り", "3", 600;
+	PAUSE 1;
+}
+

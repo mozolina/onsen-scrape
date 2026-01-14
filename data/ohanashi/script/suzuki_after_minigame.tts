@@ -1,0 +1,8305 @@
+:input_word_initialize
+{
+	%bInputRegistedExit = &&;
+	&rUseExampleMsg = 0;
+	&rExAtribute = 0;
+}
+:属性変更_DO
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=1;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_DONE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=2;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_PLACE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=3;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SOUND
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=4;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_LOOK
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=5;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_USE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=6;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SENSE
+{
+	;
+	?HUMAN		=0;
+	?SEX		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=7;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_HUMAN
+{
+	;
+	?HUMAN		=1;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	?RARE = 1;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FAMOUS
+{
+	;
+	?HUMAN		=1;
+	?FAMOUS		=1;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	?RARE = 1;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FOOD
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=1;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_DRINK
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=-1;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_FORMAN
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=1;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_BODY
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=1;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_SICK
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=1;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_CREATURE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=1;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_VEHICLE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=1;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_PHRASE
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=0;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=1;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+:属性変更_ROBOT
+{
+	;
+	?HUMAN		=0;
+	?FAMOUS		=0;
+	?FORMAN		=0;
+	?CREATURE	=0;
+	?FOOD		=0;
+	?VEHICLE	=0;
+	?ROBOT		=1;
+	?BODY		=0;
+	?SICK		=0;
+	?PHRASE		=0;
+	?DO			=0;
+	?ADJECTIVE	=0;
+	?MATERIAL	=0;
+	?FRIENDNAME	=0;
+	ANALOGY ?SUBKEY1 = 0;					ANALOGY ?SUBKEY2 = 0;					ANALOGY ?SUBKEY3 = 0;					ANALOGY ?SUBKEY4 = 0;
+	;
+}
+DEFWORD ALL
+{
+	1
+}
+DEFWORD 主人以外
+{
+	!@ != 0
+}
+DEFWORD 主人
+{
+	!@ == 0
+}
+DEFWORD 贈り物
+{
+	(PLUS ?SUBKEY1)
+}
+DEFWORD USER_INPUT
+{
+	(?INPUT) AND (!@ != 0)
+}
+DEFWORD USER_HUMAN
+{
+	?HUMAN AND (?FRIENDNAME OR ?INPUT) AND (!@ != 0)
+}
+DEFWORD 一行以内
+{
+	#WIDTH <= 32
+}
+DEFWORD N文字以上
+{
+	#LENGTH >= &LT
+}
+DEFWORD N文字以内
+{
+	#LENGTH <= &LT
+}
+DEFWORD DEFAULT_WORD
+{
+	NOT ?INPUT
+}
+DEFWORD FORQUIZ
+{
+	(NOT ?ADJECTIVE) AND (!@ != 0)
+}
+DEFWORD NOT_MASTER
+{
+	!@ != 0
+}
+DEFWORD FORMAN
+{
+	?FORMAN
+}
+DEFWORD DO_AND_DONE
+{
+	?DO==1 OR ?DO==2
+}
+DEFWORD DO
+{
+	?DO==1
+}
+DEFWORD DONE
+{
+	?DO==2
+}
+DEFWORD 人にする
+{
+	(?SUBKEY1==0)
+}
+DEFWORD 人にされる
+{
+	(?SUBKEY1==1)
+}
+DEFWORD PLACE
+{
+	?DO==3
+}
+DEFWORD SOUND
+{
+	?DO==4
+}
+DEFWORD LOOK
+{
+	?DO==5
+}
+DEFWORD USE
+{
+	?DO==6
+}
+DEFWORD SENSE
+{
+	?DO==7
+}
+DEFWORD USE_AND_SENSE
+{
+	?DO==6 OR ?DO==7
+}
+DEFWORD HUMAN
+{
+	?HUMAN AND (!@ != 0)
+}
+DEFWORD MALE
+{
+	?SEX == 1
+}
+DEFWORD FEMALE
+{
+	?SEX == -1
+}
+DEFWORD CREATURE
+{
+	?CREATURE
+}
+DEFWORD FAMOUS
+{
+	?FAMOUS
+}
+DEFWORD GROUP
+{
+	?RARE==2 OR ?RARE==3
+}
+DEFWORD FOOD
+{
+	?FOOD==1
+}
+DEFWORD DRINK
+{
+	?FOOD==-1
+}
+DEFWORD FOOD_AND_DRINK
+{
+	?FOOD
+}
+DEFWORD VEHICLE
+{
+	?VEHICLE
+}
+DEFWORD ROBOT
+{
+	?ROBOT AND (NOT ?SUBKEY1)
+}
+DEFWORD BODY
+{
+	?BODY
+}
+DEFWORD SICK
+{
+	?SICK
+}
+DEFWORD PHRASE
+{
+	?PHRASE
+}
+DEFWORD AD1
+{
+	?ADJECTIVE==1
+}
+DEFWORD AD2
+{
+	?ADJECTIVE==2
+}
+DEFWORD AD3
+{
+	?ADJECTIVE==3
+}
+DEFWORD AD4
+{
+	?ADJECTIVE==4
+}
+DEFWORD AD5
+{
+	?ADJECTIVE==5
+}
+DEFWORD AD2_AND_AD4
+{
+	?ADJECTIVE==2 OR ?ADJECTIVE==4
+}
+DEFWORD AD1_AND_AD3
+{
+	?ADJECTIVE==1 OR ?ADJECTIVE==3
+}
+DEFWORD QUESTION_MAS_LIKE
+{
+	?wantMASTERLIKE AND (!@ != 0)
+}
+DEFWORD QUESTION_COOL
+{
+	(?wantCOOL)
+}
+DEFWORD QUESTION_HAPPY
+{
+	(?wantHAPPY) AND (!@ != 0)
+}
+DEFWORD QUESTION_DELIGHT
+{
+	(?wantDELIGHT) AND (!@ != 0)
+}
+DEFWORD QUESTION_FEELGOOD
+{
+	(?wantFEELGOOD) AND (!@ != 0)
+}
+DEFWORD QUESTION_HEALTHY
+{
+	(?wantHEALTHY) AND (!@ != 0)
+}
+DEFWORD QUESTION_SKILLFULL
+{
+	(?wantSKILLFULL) AND (!@ != 0)
+}
+DEFWORD QUESTION_SETUNAI
+{
+	(?wantSETUNAI) AND (!@ != 0)
+}
+DEFWORD QUESTION_PAIN
+{
+	(?wantPAIN) AND (!@ != 0)
+}
+DEFWORD QUESTION_FEARFUL
+{
+	(?wantFEARFUL) AND (!@ != 0)
+}
+DEFWORD QUESTION_ADULT
+{
+	(?wantADULT)
+}
+DEFWORD QUESTION_TOKIMEKI
+{
+	(?wantTOKIMEKI) AND (!@ != 0)
+}
+DEFWORD QUESTION_ANGER
+{
+	(?wantANGER) AND (!@ != 0)
+}
+DEFWORD QUESTION_PHEROMONE
+{
+	(?wantPHEROMONE) AND (!@ != 0)
+}
+DEFWORD QUESTION_HEARTFUL
+{
+	(?wantHEARTFUL) AND (!@ != 0)
+}
+DEFWORD QUESTION_HABIT
+{
+	(?wantHABIT) AND (!@ != 0)
+}
+DEFWORD QUESTION_HAVE
+{
+	(?wantHAVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_WANT
+{
+	(?wantWANT) AND (!@ != 0)
+}
+DEFWORD QUESTION_BEAUTY
+{
+	(?wantBEAUTY)
+}
+DEFWORD QUESTION_EXPENSIVE
+{
+	(?wantEXPENSIVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_LOVE
+{
+	(?wantLOVE) AND (!@ != 0)
+}
+DEFWORD QUESTION_PLAY
+{
+	(?wantPLAY) AND (!@ != 0)
+}
+DEFWORD QUESTION_TABOO
+{
+	(?wantTABOO) AND (!@ != 0)
+}
+DEFWORD QUESTION_MASTERFREQUENCY
+{
+	(?wantMASTERFREQUENCY) AND (!@ != 0)
+}
+DEFWORD QUESTION_MASTERNEED
+{
+	(?wantMASTERNEED) AND (!@ != 0)
+}
+DEFWORD MAS_LIKEyes
+{
+	PLUS ?MASTERLIKE
+}
+DEFWORD MAS_LIKEno
+{
+	MINS ?MASTERLIKE
+}
+DEFWORD PET_LIKEyes
+{
+	PLUS ?LIKE
+}
+DEFWORD PET_LIKEno
+{
+	MINS ?LIKE
+}
+DEFWORD PET_VERYLIKEyes
+{
+	?LIKE>=5
+}
+DEFWORD MAS_VERYLIKEyes
+{
+	?MASTERLIKE>=5
+}
+DEFWORD PET_VERYLIKEno
+{
+	?LIKE<=-5
+}
+DEFWORD MAS_VERYLIKEno
+{
+	?MASTERLIKE<=-5
+}
+DEFWORD FORMAN_PLUS
+{
+	?FORMAN AND (PLUS ?COOL OR PLUS ?LIKE)
+}
+DEFWORD FORMAN_MINUS
+{
+	?FORMAN AND (MINS ?COOL OR MINS ?LIKE)
+}
+DEFWORD PET_COOLyes
+{
+	PLUS ?COOL
+}
+DEFWORD MAS_COOLyes
+{
+	?COOL==3 OR ?COOL==-3
+}
+DEFWORD PET_COOLno
+{
+	MINS ?COOL
+}
+DEFWORD MAS_COOLno
+{
+	?COOL==2 OR ?COOL==-2
+}
+DEFWORD PET_HAPPYyes
+{
+	PLUS ?HAPPY
+}
+DEFWORD MAS_HAPPYyes
+{
+	?HAPPY==3 OR ?HAPPY==-3
+}
+DEFWORD PET_HAPPYno
+{
+	MINS ?HAPPY
+}
+DEFWORD MAS_HAPPYno
+{
+	?HAPPY==2 OR ?HAPPY==-2
+}
+DEFWORD PET_DELIGHTyes
+{
+	PLUS ?DELIGHT
+}
+DEFWORD PET_DELIGHTno
+{
+	MINS ?DELIGHT
+}
+DEFWORD MAS_DELIGHTno
+{
+	?DELIGHT==2 OR ?DELIGHT==-2
+}
+DEFWORD PET_FEELGOODyes
+{
+	PLUS ?FEELGOOD
+}
+DEFWORD MAS_FEELGOODyes
+{
+	?FEELGOOD==3 OR ?FEELGOOD==-3
+}
+DEFWORD PET_FEELGOODno
+{
+	MINS ?FEELGOOD
+}
+DEFWORD MAS_FEELGOODno
+{
+	?FEELGOOD==2 OR ?FEELGOOD==-2
+}
+DEFWORD PET_GOODyes
+{
+	PLUS ?GOOD
+}
+DEFWORD MAS_GOODyes
+{
+	?GOOD==3 OR ?GOOD==-3
+}
+DEFWORD PET_GOODno
+{
+	MINS ?GOOD
+}
+DEFWORD MAS_GOODno
+{
+	?GOOD==2 OR ?GOOD==-2
+}
+DEFWORD PET_HEALTHYyes
+{
+	PLUS ?HEALTHY
+}
+DEFWORD MAS_HEALTHYyes
+{
+	?HEALTHY==3 OR ?HEALTHY==-3
+}
+DEFWORD PET_HEALTHYno
+{
+	MINS ?HEALTHY
+}
+DEFWORD MAS_HEALTHYno
+{
+	?HEALTHY==2 OR ?HEALTHY==-2
+}
+DEFWORD PET_SKILLFULLyes
+{
+	PLUS ?SKILLFULL
+}
+DEFWORD MAS_SKILLFULLyes
+{
+	?SKILLFULL==3 OR ?SKILLFULL==-3
+}
+DEFWORD PET_SKILLFULLno
+{
+	MINS ?SKILLFULL
+}
+DEFWORD MAS_SKILLFULLno
+{
+	?SKILLFULL==2 OR ?SKILLFULL==-2
+}
+DEFWORD PET_SETUNAIyes
+{
+	PLUS ?SETUNAI
+}
+DEFWORD MAS_SETUNAIyes
+{
+	?SETUNAI==3
+}
+DEFWORD PET_PAINyes
+{
+	PLUS ?PAIN
+}
+DEFWORD MAS_PAINyes
+{
+	?PAIN==3
+}
+DEFWORD PET_FEARFULyes
+{
+	PLUS ?FEARFUL
+}
+DEFWORD MAS_FEARFULyes
+{
+	?FEARFUL==3
+}
+DEFWORD PET_ADULTyes
+{
+	PLUS ?ADULT
+}
+DEFWORD MAS_ADULTyes
+{
+	?ADULT==3 OR ?ADULT==-3
+}
+DEFWORD PET_ADULTno
+{
+	MINS ?ADULT
+}
+DEFWORD MAS_ADULTno
+{
+	?ADULT==2 OR ?ADULT==-2
+}
+DEFWORD PET_TOKIMEKIyes
+{
+	PLUS ?TOKIMEKI
+}
+DEFWORD MAS_TOKIMEKIyes
+{
+	?TOKIMEKI==3
+}
+DEFWORD PET_ANGERyes
+{
+	PLUS ?ANGER
+}
+DEFWORD MAS_ANGERyes
+{
+	?ANGER==3
+}
+DEFWORD PET_PHEROMONEyes
+{
+	PLUS ?PHEROMONE
+}
+DEFWORD MAS_PHEROMONEyes
+{
+	?PHEROMONE==3
+}
+DEFWORD PET_PHEROMONEno
+{
+	MINS ?PHEROMONE
+}
+DEFWORD MAS_PHEROMONEno
+{
+	?PHEROMONE==2 OR ?PHEROMONE==-2
+}
+DEFWORD PET_HEARTFULyes
+{
+	PLUS ?HEARTFUL
+}
+DEFWORD MAS_HEARTFULyes
+{
+	?HEARTFUL==3
+}
+DEFWORD PET_HABITyes
+{
+	PLUS ?HABIT
+}
+DEFWORD MAS_HABITyes
+{
+	?HABIT==3
+}
+DEFWORD PET_HAVEyes
+{
+	PLUS ?HAVE
+}
+DEFWORD MAS_HAVEyes
+{
+	?HAVE==3 OR ?HAVE==-3
+}
+DEFWORD PET_HAVEno
+{
+	MINS ?HAVE
+}
+DEFWORD MAS_HAVEno
+{
+	?HAVE==2 OR ?HAVE==-2
+}
+DEFWORD PET_WANTyes
+{
+	PLUS ?WANT
+}
+DEFWORD MAS_WANTyes
+{
+	?WANT==3
+}
+DEFWORD PET_WANTno
+{
+	MINS ?WANT
+}
+DEFWORD MAS_WANTno
+{
+	?WANT==2 OR ?WANT==-2
+}
+DEFWORD TABOO
+{
+	?TABOO
+}
+DEFWORD MATERIAL
+{
+	?MATERIAL
+}
+DEFWORD LOVE
+{
+	?LOVE
+}
+DEFWORD PLAY
+{
+	?PLAY
+}
+DEFWORD EXPENSIVE
+{
+	?EXPENSIVE
+}
+DEFWORD UNTOUCHABLE
+{
+	?UNTOUCHABLE
+}
+DEFWORD BEAUTY
+{
+	?BEAUTY
+}
+DEFWORD 通信友達
+{
+	?FRIENDNAME
+}
+DEFWORD ペットは日常
+{
+	(?NEED==2)
+}
+DEFWORD 主人は日常
+{
+	(?MASTERNEED==2)
+}
+DEFWORD 経験
+{
+	(?FREQUENCY)
+}
+DEFWORD 主人の経験
+{
+	(?MASTERFREQUENCY)
+}
+DEFWORD 珍しい
+{
+	(?RARE==4)
+}
+DEFWORD 珍しくない
+{
+	(?RARE==5)
+}
+DEFWORD 伝説
+{
+	(?RARE==6)
+}
+DEFWORD 一人
+{
+	?RARE==1
+}
+DEFWORD USER_INPUT_AND_FRIEND
+{
+	(?INPUT OR ?FRIENDNAME) AND (!@ != 0)
+}
+DEFWORD ANOTHER_SECOND
+{
+	1
+}
+DEFWORD ANOTHER_THIRD
+{
+	1
+}
+DEFWORD ANOTHER_FOURTH
+{
+	1
+}
+DEFWORD DF_RANK_OK
+{
+	NOT %WORDFLAGS[!@]
+}
+DEFWORD 日記制限
+{
+	#SIZE <= 10
+}
+DEFWORD ALL_OBJ
+{
+	?DO==6
+	OR ?FOOD
+	OR ?VEHICLE
+	OR ?ROBOT
+	OR ?CREATURE
+}
+DEFWORD TT2_OBJ1
+{
+	?DO==1
+	OR ?DO==2
+	OR ?CREATURE
+}
+DEFWORD TT2_OBJ2
+{
+	?FAMOUS
+	OR ?ROBOT
+	OR ?CREATURE
+}
+DEFWORD TT2_OBJ3
+{
+	?DO==6
+	OR ?FORMAN
+	OR ?CREATURE
+}
+DEFWORD TT2_OBJ4
+{
+	?FORMAN
+	OR ?CREATURE
+}
+DEFWORD TT2_OBJ5
+{
+	?FOOD==-1
+	OR ?DO==6
+	OR ?CREATURE
+	OR ?ROBOT
+	OR ?FORMAN
+}
+DEFWORD 必要
+{
+	(?NEED==3) OR (?MASTERNEED==3)
+}
+DEFWORD 必要ない
+{
+	(?NEED==1) OR (?MASTERNEED==1)
+}
+DEFWORD ペットは持ってない
+{
+	(MINS ?HAVE)
+}
+DEFWORD 主人は経験
+{
+	(?MASTERFREQUENCY)
+}
+DEFWORD ペットは経験
+{
+	(?FREQUENCY)
+}
+DEFWORD 恋人
+{
+	(?SUBKEY1==2)
+}
+DEFWORD 片思い
+{
+	(?SUBKEY1==-1)
+}
+DEFWORD 芸能人
+{
+	(?SUBKEY3==3)
+	OR (?SUBKEY3==2)
+	OR (?SUBKEY3==-2)
+	OR (?SUBKEY3==-3)
+}
+DEFWORD アイドルANDミュージシャン
+{
+	(?SUBKEY3==3)
+	OR (?SUBKEY3==2)
+}
+DEFWORD お笑い
+{
+	(?SUBKEY3==-2)
+}
+DEFWORD アイドル
+{
+	(?SUBKEY3==3)
+}
+DEFWORD 役者
+{
+	(?SUBKEY3==-3)
+}
+DEFWORD ミュージシャン
+{
+	(?SUBKEY3==2)
+}
+DEFWORD グループ
+{
+	(?RARE==3)
+}
+DEFWORD 主人の住所
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 主人の住所以外
+{
+	NOT (?SUBKEY1==1)
+}
+DEFWORD 主人の最寄り駅
+{
+	(?SUBKEY4==1)
+}
+DEFWORD 食べ物屋
+{
+	(?SUBKEY2==1)
+}
+DEFWORD 地名AND食べ物屋
+{
+	(PLUS ?SUBKEY1) OR (?SUBKEY2==1)
+}
+DEFWORD ブランド店
+{
+	(?SUBKEY2==2)
+}
+DEFWORD お店
+{
+	(PLUS ?SUBKEY2)
+}
+DEFWORD ブランド店以外の店
+{
+	(PLUS ?SUBKEY2)
+	AND NOT (?SUBKEY2==2)
+}
+DEFWORD 他のお店
+{
+	(?SUBKEY2==3)
+}
+DEFWORD 地名
+{
+	(PLUS ?SUBKEY1)
+}
+DEFWORD 地名以外
+{
+	NOT (PLUS ?SUBKEY1)
+}
+DEFWORD 国
+{
+	(?SUBKEY2==-2)
+}
+DEFWORD 国以外
+{
+	NOT (?SUBKEY2==-2)
+}
+DEFWORD 地名AND国
+{
+	(PLUS ?SUBKEY1) OR (?SUBKEY2==-2)
+}
+DEFWORD 地名AND国AND団体名
+{
+	(PLUS ?SUBKEY1)
+	OR (?SUBKEY2==-2)
+	OR (?SUBKEY2==-3)
+}
+DEFWORD 地名AND国以外
+{
+	NOT (PLUS ?SUBKEY1) AND NOT (?SUBKEY2==-2)
+}
+DEFWORD 地名ANDお店
+{
+	(PLUS ?SUBKEY1) OR (PLUS ?SUBKEY2)
+}
+DEFWORD 団体名
+{
+	(?SUBKEY2==-3)
+}
+DEFWORD 団体名以外
+{
+	NOT (?SUBKEY2==-3)
+}
+DEFWORD イベント
+{
+	(?SUBKEY2==-1)
+}
+DEFWORD イベント以外
+{
+	NOT (?SUBKEY2==-1)
+}
+DEFWORD その他
+{
+	(?SUBKEY2==0)
+}
+DEFWORD その他以外
+{
+	NOT (?SUBKEY2==0)
+}
+DEFWORD 音楽
+{
+	(?SUBKEY1==1)
+}
+DEFWORD テレビ番組名
+{
+	(?SUBKEY1==2)
+}
+DEFWORD 音楽番組
+{
+	(?SUBKEY3==2)
+}
+DEFWORD スポーツ
+{
+	(?SUBKEY3==3)
+}
+DEFWORD 映画
+{
+	(?SUBKEY1==3)
+}
+DEFWORD ドラマ
+{
+	(?SUBKEY3==-3)
+}
+DEFWORD マンガ
+{
+	(?SUBKEY1==-1)
+}
+DEFWORD 雑誌
+{
+	(?SUBKEY1==-3)
+}
+DEFWORD 本
+{
+	(MINS ?SUBKEY1)
+}
+DEFWORD 映画ANDマンガ
+{
+	(?SUBKEY1==3) OR (?SUBKEY1==-1)
+}
+DEFWORD 映画ANDドラマ
+{
+	(?SUBKEY1==3) OR (?SUBKEY3==-3)
+}
+DEFWORD メディア
+{
+	(?SUBKEY1==3)
+ OR	(?SUBKEY1==2)
+ OR (MINS ?SUBKEY1)
+ OR (?SUBKEY1==-3)
+}
+DEFWORD 日曜日
+{
+	(?SUBKEY2=-3)
+}
+DEFWORD 月曜日
+{
+	(?SUBKEY2=-2)
+}
+DEFWORD 火曜日
+{
+	(?SUBKEY2=-1)
+}
+DEFWORD 水曜日
+{
+	(?SUBKEY2=0)
+}
+DEFWORD 木曜日
+{
+	(?SUBKEY2=1)
+}
+DEFWORD 金曜日
+{
+	(?SUBKEY2=2)
+}
+DEFWORD 土曜日
+{
+	(?SUBKEY2=3)
+}
+DEFWORD FAMOUS_AND_ROBOT
+{
+	((?HUMAN AND ?FAMOUS) OR (?ROBOT AND (NOT ?SUBKEY1))) AND (!@ != 0)
+}
+DEFWORD FORMAN_AND_ROBOT
+{
+	?FORMAN OR (?ROBOT AND (NOT ?SUBKEY1))
+}
+DEFWORD HUMAN_AND_ROBOT
+{
+	(?HUMAN OR (?ROBOT AND (NOT ?SUBKEY1))) AND (!@ != 0)
+}
+DEFWORD ROBOT_AND_VEHICLE
+{
+	(?ROBOT AND (NOT ?SUBKEY1)) OR ?VEHICLE
+}
+DEFWORD FAMOUS_AND_FORMAN_AND_ROBOT
+{
+	((?HUMAN AND ?FAMOUS) OR ?FORMAN OR (?ROBOT AND (NOT ?SUBKEY1))) AND (!@ != 0)
+}
+DEFWORD 職業
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 職業以外
+{
+	NOT (?SUBKEY1==1)
+}
+DEFWORD あればある程よい
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 過不足ダメ
+{
+	(?SUBKEY1==-1)
+}
+DEFWORD SENSEに近い
+{
+	(?SUBKEY2==1)
+}
+DEFWORD １人でする
+{
+	(?SUBKEY1==1)
+}
+DEFWORD １人でしない
+{
+	(?SUBKEY1>=2)
+}
+DEFWORD あいさつ
+{
+	(?SUBKEY2==1)
+}
+DEFWORD こんにちは
+{
+	(?SUBKEY2==1)
+}
+DEFWORD さようなら
+{
+	(?SUBKEY2==2)
+}
+DEFWORD ギャグ
+{
+	(?SUBKEY1==-1)
+}
+DEFWORD ことわざ
+{
+	(?SUBKEY1==1)
+}
+DEFWORD ことわざ以外
+{
+	NOT (?SUBKEY1==1)
+}
+DEFWORD お店で買える
+{
+	(?SUBKEY1==1)
+}
+DEFWORD 電気で動く
+{
+	(?SUBKEY2==2)
+}
+DEFWORD 手で動かす
+{
+	(?SUBKEY2==1)
+}
+DEFWORD 形容詞系以外
+{
+	NOT ?ADJECTIVE
+}
+DEFWORD MAS_LIKE
+{
+	?MASTERLIKE==&LT
+}
+DEFWORD 芸能人以外
+{
+	NOT ?SUBKEY3
+}
+:CFNC_ポケピ_OR_代替
+{
+	SWITCH rand(4) {
+	CASE 0;	&word="ジュン";
+	CASE 1;	&word="リッキー";
+	CASE 2;	&word="ピエール";
+	CASE 3;	&word="トロ";
+	}
+}
+:CFNC_GET_季節
+{
+	&Itemp1 = (#MMDD / 256);
+	SWITCH &Itemp1 {
+	CASE 1;	&r = "ふゆ";
+	CASE 2;	&r = "ふゆ";
+	CASE 3;	&r = "はる";
+	CASE 4;	&r = "はる";
+	CASE 5;	&r = "はる";
+	CASE 6;	&r = "なつ";
+	CASE 7;	&r = "なつ";
+	CASE 8;	&r = "なつ";
+	CASE 9;	&r = "あき";
+	CASE 10;&r = "あき";
+	CASE 11;&r = "あき";
+	CASE 12;&r = "ふゆ";
+	}
+}
+:CFNC_良い感想
+{
+	[良い感想系];
+	IF %% {
+		REFWORD <AD1_AND_AD3> "気分がいい" => &Rtemp;
+		"<$&Rtemp>って感じがする";
+	}
+}
+:CFNC_悪い感想
+{
+	[悪い感想系];
+	IF %% {
+		REFWORD <AD2_AND_AD4> "気分が悪い" => &Rtemp;
+		"<$&Rtemp>って感じがする";
+	}
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?COOL { DISCARD; }
+	"カッコいい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HAPPY { DISCARD; }
+	"しあわせな気もちになる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?DELIGHT { DISCARD; }
+	"ワクワクする";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?FEELGOOD { DISCARD; }
+	"気もちが_いい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?TOKIMEKI { DISCARD; }
+	"心ときめく";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?PHEROMONE { DISCARD; }
+	"エッチっぽい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HEARTFUL { DISCARD; }
+	"心に_しみる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HEALTHY { DISCARD; }
+	"けんこうに_いい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?ADULT { DISCARD; }
+	"大人っぽい";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?HABIT { DISCARD; }
+	"クセに_なる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?GOOD { DISCARD; }
+	"世の中の_ためになる";
+}
+TEMPLATE [良い感想系,ヒント2]
+{
+	UNLESS PLUS ?SETUNAI { DISCARD; }
+	"切なくなる";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?COOL { DISCARD; }
+	"カッコ悪い";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?HAPPY { DISCARD; }
+	"不幸かも_しれない";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?DELIGHT { DISCARD; }
+	"つまらない";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?FEELGOOD { DISCARD; }
+	"気もち悪い";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?HEALTHY { DISCARD; }
+	"けんこうに悪い";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?PAIN { DISCARD; }
+	"つらい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?FEARFUL { DISCARD; }
+	"こわい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS PLUS ?ANGER { DISCARD; }
+	"アタマに_くる";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?ADULT { DISCARD; }
+	"子どもっぽい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS ?MASTERNEED==1 { DISCARD; }
+	"この世から_なくなって_ほしい";
+}
+TEMPLATE [悪い感想系,ヒント2]
+{
+	UNLESS MINS ?GOOD { DISCARD; }
+	"世の中の_ために_ならない";
+}
+:CFNC_テレビジャンル決定
+{
+	WORD <LOOK,テレビ番組名> => !Wtemp;
+	IF !Wtemp AND (rand(100) < (30)) {
+		RETURN "「<!Wtemp>」";
+	}
+	SWITCH rand(3) {
+	CASE 0;	REFWORD <FORMAN> "科学者" => &Rtemp;
+	CASE 1;	REFWORD <FAMOUS_AND_ROBOT> "合体ロボ" => &Rtemp;
+	CASE 2;	REFWORD <PLACE,地名AND国> "せいしゅん" => &Rtemp;
+	}
+	SWITCH rand(18) {
+	CASE 0;		RETURN "「<$&Rtemp>_しゅみ_こうざ」";
+	CASE 1;		RETURN "「<$&Rtemp>の６０分！」";
+	CASE 2;		RETURN "「おどれ_<$&Rtemp>さん！」";
+	CASE 3;		RETURN "「<$&Rtemp>だよ！<CR>ぜんいんしゅうごう！」";
+	CASE 4;		RETURN "「世界の_<$&Rtemp>」";
+	CASE 5;		RETURN "「<$&Rtemp>！_大ほうそう！」";
+	CASE 6;		RETURN "「こちら_<$&Rtemp>ニュース」";
+	CASE 7;		RETURN "「おれたち_<$&Rtemp>！」";
+	CASE 8;		RETURN "「とつげき_<$&Rtemp>！」";
+	CASE 9;		RETURN "「たたかえ_<$&Rtemp>！」";
+	CASE 10;	RETURN "「<$&Rtemp>の_れき史」";
+	CASE 11;	RETURN "「<$&Rtemp>_ＴＶチャレンジ」";
+	CASE 12;	RETURN "「思いっきり_<$&Rtemp>テレビ」";
+	CASE 13;	RETURN "「あばれ<$&Rtemp>ショーグン！」";
+	CASE 14;	RETURN "「<$&Rtemp>さん_ですよ！」";
+	CASE 15;	RETURN "「<$&Rtemp>の時間」";
+	CASE 16;	RETURN "「<$&Rtemp>_ワイドショー」";
+	CASE 17;	RETURN "「<$&Rtemp>の_ひろば」";
+	}
+}
+:CFNC_GET_理系単語
+{
+	SWITCH rand(5) {
+	CASE 0;	RETURN "科学";
+	CASE 1;	RETURN "数学";
+	CASE 2;	RETURN "工学";
+	CASE 3;	RETURN "論理";
+	CASE 4;	RETURN "合理";
+	}
+}
+:SYSTEM_会話中入力を拒否
+{
+	PLAYANIM('ANIM_不機嫌);
+	*[ちぇっ系];
+	*[教えて欲しかった系];
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"あたらしいコトバを_おぼえた<$&Gobi>！<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_おろおろ);
+	"うむむ_メモリ能力をこえそうなのだ～<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_得意げ);
+	"また_ひとつ_かしこくなった<$&Gobi>…<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_うっとり);
+REFWORD <AD1_AND_AD3> "イキ" => &Rtemp;
+	"なんとなく_<$&Rtemp><$&Gobi>…<CR>";
+}
+TEMPLATE [言葉を覚えた系]
+{
+	PLAYANIM('ANIM_照れ);
+	"また_おしえてくれ<$&Gobi><CR>";
+}
+:SYSTEM_性別質問
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って<CR>男性なのか？<CR>それとも女性なのか？";;
+	SELECT "男" "女" "？？？";
+	SWITCH && {
+	CASE 1;	?SEX=1;
+	CASE 2;	?SEX=-1;
+	CASE 3;	?SEX=0;
+	}
+	RETURN 1;
+}
+:SYSTEM_好き嫌い質問
+{
+	SELECT "大好き" "好き" "ふつう" "キライ" "大キライ";
+	SWITCH && {
+	CASE 1;	?MASTERLIKE=7; 	?LIKE=7;
+	CASE 2;	?MASTERLIKE=3; 	?LIKE=3;
+	CASE 3;	?MASTERLIKE=0;	?LIKE=1;
+	CASE 4;	?MASTERLIKE=-3; ?LIKE=-3;
+	CASE 5;	?MASTERLIKE=-7; ?LIKE=-7;
+	}
+	RETURN 1;
+}
+:SYSTEM_DO_OR_DONE_質問
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って人にするコトなのか？";;
+	SELECT "人にする" "ちがう";
+	SWITCH && {
+	CASE 1;	<属性変更_DONE>;	?SUBKEY1=0;
+	CASE 2;	<属性変更_DO>;
+	}
+}
+:get_word_atribute
+{
+	IF (!! == &You) { &rAtribute="<$&You>のなまえ"; RETURN -1; }
+	IF (?ROBOT AND ?SUBKEY1==1) { &rAtribute="<$&Me>のコト"; RETURN -3; }
+	IF (?HUMAN AND ?FAMOUS) {	<FNC_ATRIBUTE_FAMOUS>;	RETURN; }
+	IF (?HUMAN) {		<FNC_ATRIBUTE_HUMAN>;	RETURN; }
+	IF (?FORMAN) {	<FNC_ATRIBUTE_FORMAN>;	RETURN; }
+	IF (?CREATURE) {	<FNC_ATRIBUTE_CREATURE>; RETURN;	}
+	IF (?ROBOT) {		<FNC_ATRIBUTE_ROBOT>; RETURN;	}
+	IF (?FOOD==1) {		<FNC_ATRIBUTE_FOOD>; RETURN;	}
+	IF (?FOOD==-1) {		<FNC_ATRIBUTE_DRINK>; RETURN;	}
+	IF (?VEHICLE) {	<FNC_ATRIBUTE_VEHICLE>; RETURN;	}
+	IF (?PHRASE) {	<FNC_ATRIBUTE_PHRASE>; RETURN;	}
+	IF (?BODY) {		<FNC_ATRIBUTE_BODY>; RETURN;	}
+	IF (?SICK) {		<FNC_ATRIBUTE_SICK>; RETURN;	}
+	SWITCH ?DO {
+	CASE 1;		<FNC_ATRIBUTE_WATR_する>; RETURN;
+	CASE 2;	<FNC_ATRIBUTE_WATR_される>; RETURN;
+	CASE 3;		<FNC_ATRIBUTE_WATR_行く>; RETURN;
+	CASE 4;		<FNC_ATRIBUTE_WATR_聞く>; RETURN;
+	CASE 5;		<FNC_ATRIBUTE_WATR_見る>; RETURN;
+	CASE 6;		<FNC_ATRIBUTE_WATR_使う>; RETURN;
+	CASE 7;	<FNC_ATRIBUTE_WATR_センス>; RETURN;
+	}
+	<FNC_ATRIBUTE_OTHER>;
+}
+:get_friend_atribute
+{
+		&rAtribute="<$&Me>のなまえ";	RETURN -2;
+}
+:get_pet_type
+{
+	&PetTypeName = "？？？";
+	SWITCH && {
+	CASE 1;	&PetTypeName = "ネコ";
+	CASE 2;	&PetTypeName = "ロボ";
+	CASE 5;	&PetTypeName = "イヌ";
+	CASE 4;	&PetTypeName = "カエル";
+	CASE 3;	&PetTypeName = "ウサギ";
+	CASE 11;	&PetTypeName = "ネコ";
+	CASE DEFAULT;	IF (&& >= 6) AND (&& <= 10) {
+						&PetTypeName = "アクマ";
+					}
+	}
+}
+:para_init
+{
+	ANALOGY ?MASTERLIKE = 0;
+	ANALOGY ?COOL = 0;
+	ANALOGY ?HAPPY = 0;
+	ANALOGY ?DELIGHT = 0;
+	ANALOGY ?FEELGOOD = 0;
+	ANALOGY ?TOKIMEKI = 0;
+	ANALOGY ?SETUNAI = 0;
+	ANALOGY ?FEARFUL = 0;
+	ANALOGY ?ANGER = 0;
+	ANALOGY ?PHEROMONE = 0;
+	ANALOGY ?HEARTFUL = 0;
+	ANALOGY ?HEALTHY = 0;
+	ANALOGY ?ADULT = 0;
+	ANALOGY ?HABIT = 0;
+	ANALOGY ?HAVE = 0;
+	ANALOGY ?WANT = 0;
+	ANALOGY ?GOOD = 0;
+	ANALOGY ?MASTERFREQUENCY = 0;
+	ANALOGY ?MASTERNEED = 0;
+	ANALOGY ?MASTERFRIEND = 0;
+}
+:単語入力
+{
+	&Itemp1 = &&;
+	REPEAT {
+		INPUT;
+		STRINGWORD => !!;
+		%bInputRegistedWord = 0;
+		%bRegWord = 0;
+		IF !! {
+			%bInputRegistedWord = !!;
+			%bRegWord = 1;
+		} ELSE {
+			IF match_string(&You) {
+				!! = &You;
+				%bInputRegistedWord = 1;
+			} ELSE {
+				IF match_string(&Me) {
+					%bInputRegistedWord = 1;
+				}
+			}
+		}
+		IF %bInputRegistedWord {
+			IF !! {
+				<get_word_atribute>; &Itemp2=&&;
+			} ELSE {
+				<get_friend_atribute>; &Itemp2=&&;
+			}
+			IF (&Itemp2==-1) AND (&rExAtribute & 1) { RETURN -1; }
+			IF (&Itemp2==-2) AND (&rExAtribute & 2) { RETURN -2; }
+			IF (&Itemp2==-3) AND (&rExAtribute & 4) { RETURN -3; }
+			IF (&Itemp1==&Itemp2) OR
+			   (&Itemp1==8 AND &Itemp2==9) OR
+			   (&Itemp1==24 AND &Itemp2==8) OR
+			   (&Itemp1==1 AND &Itemp2==2) OR
+			   (&Itemp1==2 AND &Itemp2==1) OR
+			   ((&Itemp1==25 OR &Itemp1==23 OR &Itemp1==22) AND (&Itemp2==1 OR &Itemp2==2)) OR
+			   (&Itemp1==0) {
+				UNLESS !! AND %bInputRegistedExit {
+					PLAYANIM('ANIM_照れ);						"<$INPUTSTRING>_は_もう知ってるから";						"ほかのを_おしえてほしい<$&Gobi>";;
+					WAIT;
+					CONTINUE;
+				}
+			} ELSE {
+				PLAYANIM('ANIM_普通);							"ちがう<$&Gobi>～<CR>";						"<$INPUTSTRING>_は_<$&rAtribute>_なのだ！<CR>";							PLAYANIM('ANIM_気分良);							"<$&Me>が_おしえてほしいのは<CR>";										"<$&rInputRetryMsg>";;
+				WAIT;
+				CONTINUE;
+			}
+		}
+		PLAYANIM('ANIM_質問);						IF &rUseExampleMsg {								"<$&rUseExampleMsg>";						} ELSE {											"<$INPUTSTRING>_なんだ<$&Gobi>？";						};
+		SELECT "うん" "やりなおし";
+		IF &&==1 {
+			BREAK;
+		}
+	}
+	IF %bInputRegistedWord { RETURN 2; }
+	REGISTWORD;
+	IF %bRegWord != 1 {
+		<para_init>;
+	}
+	SWITCH &Itemp1 {
+	CASE 1;			<属性変更_HUMAN>;	<SYSTEM_性別質問>;
+	CASE 22;		<属性変更_HUMAN>;	?SEX=1;
+	CASE 23;		<属性変更_HUMAN>;	?SEX=-1;
+	CASE 2;			<属性変更_FAMOUS>;	<SYSTEM_性別質問>;
+	CASE 25;	<属性変更_FAMOUS>;
+	CASE 3;		<属性変更_CREATURE>;
+	CASE 4;			<属性変更_FOOD>;
+	CASE 5;			<属性変更_DRINK>;
+	CASE 6;		<属性変更_VEHICLE>;
+	CASE 7;			<属性変更_PHRASE>;
+	CASE 8;				<SYSTEM_DO_OR_DONE_質問>;
+	CASE 24;			<属性変更_DO>;
+	CASE 9;			<属性変更_DONE>;
+	CASE 10;			<属性変更_PLACE>;
+	CASE 11;			<属性変更_LOOK>;
+	CASE 12;			<属性変更_SOUND>;
+	CASE 13;			<属性変更_USE>;
+	CASE 14;			<属性変更_SENSE>;
+	CASE 15;			<属性変更_BODY>;
+	CASE 16;			<属性変更_SICK>;
+	CASE 17;			<属性変更_FORMAN>;
+	CASE 21;			<属性変更_ROBOT>;
+	}
+	%CFLAG_入力してもらった=1;
+	RETURN 1;
+}
+:新規単語入力
+{
+	&CPARAM_眠り=0;
+	IF #NEWWORDNUM<=1 {
+		PLAYANIM('ANIM_照れ);						"１行いじょうのコトバは_おぼえられない<$&Gobi>～";;
+		WAIT;
+	} ELSE {
+	}
+	INPUT;
+	STRINGWORD => !!;
+	%bInputRegistedWord = 0;
+	%bRegWord = 0;
+	IF !! {
+		%bInputRegistedWord = !!;
+		%bRegWord = 1;
+	} ELSE {
+		IF match_string(&You) {
+			!! = &You;
+			%bInputRegistedWord = 1;
+		} ELSE {
+			IF match_string(&Me) {
+				%bInputRegistedWord = 1;
+			}
+		}
+	}
+	IF %bInputRegistedWord {
+		IF !! {
+			<get_word_atribute>; &Itemp2=&&;
+		} ELSE {
+			<get_friend_atribute>; &Itemp2=&&;
+		}
+		PLAYANIM('ANIM_あれれ);							"<$INPUTSTRING>_知ってる<$&Gobi>…<CR>";						PLAYANIM('ANIM_気分良);							"<$INPUTSTRING>_は<CR><$&rAtribute>_なのだ♪<CR>";;
+		IF MINS &Itemp2 { <END_バイバイ>;EXIT;; }
+		IF ?UNERASE {
+			&& = 1;
+		} ELSE {
+			PLAYANIM('ANIM_質問);						"あってる<$&Gobi>？";;
+			IF ?FRIENDNAME {
+				SELECT "うん" "わすれろ！";
+				IF &&==2 {
+					PLAYANIM('ANIM_あれれ);							"<!!>の_めいしも_なくなる<$&Gobi>？";
+					SELECT "やっぱヤメ" "かまわない";
+					IF &&==1 {  <END_バイバイ>;EXIT;; }
+					&&=3;
+				}
+			} ELSE {
+				SELECT "あってるよ" "ちがうよ" "わすれろ！";
+			}
+		}
+		SWITCH && {
+		CASE 1;	UNLESS (?wantMASTERLIKE) {
+					PLAYANIM('ANIM_ご機嫌);							IF (PLUS ?MASTERLIKE) {								IF (?MASTERLIKE>=5) {								"<$&You>は_大好きなのだ！";				} ELSE {											"<$&You>は_好きなのだ！";					}											} ELSE {											IF (MINS ?MASTERLIKE) {								IF (?MASTERLIKE<=-5) {								"<$&You>は_大キライなのだ！";						} ELSE {													"<$&You>は_キライなのだ！";						}											} ELSE {											"<$&You>は_好きでもキライでもないのだ！";				}											};
+					SELECT "うん" "ちがうよ";
+					IF &&==1 {
+						PLAYANIM('ANIM_ご機嫌);							"だてに_なが生きはしてない<$&Gobi>♪<CR>";;
+					} ELSE {
+						PLAYANIM('ANIM_あれれ);						"あれま？";
+						<SYSTEM_好き嫌い質問>;
+						PLAYANIM('ANIM_照れ);						"そうだったんだ<$&Gobi>…<CR>";
+					}
+				} ELSE {
+					PLAYANIM('ANIM_あれれ);							"<$&You>が_好きかキライか_知らない<$&Gobi>？";
+					<SYSTEM_好き嫌い質問>;
+					PLAYANIM('ANIM_照れ);						"そうだったんだ<$&Gobi>…<CR>";
+				}
+				<CFNC_パラメータ質問 1>;
+				PLAYANIM('ANIM_得意げ);						"<!!>に_くわしくなった<$&Gobi>！<CR>";
+				<END_バイバイ>;EXIT;;
+		CASE 2;	PLAYANIM('ANIM_あれれ);						*[考え中系];								"ちがう<$&Gobi>？<CR>それじゃあ<CR>";;
+		CASE 3;	DELETE !!;
+				PLAYANIM('ANIM_悲しい);						"せっかく_おぼえたのだけど…<CR>";;
+				<END_バイバイ悲しい>;EXIT;;
+		}
+	} ELSE {
+		PLAYANIM('ANIM_質問);
+		REGISTWORD;
+	}
+	IF %bRegWord != 1 {
+		<para_init>;
+	}
+	ANALOGY ?MASTERLIKE = ?MASTERLIKE;
+	"<!!>_って_なんだ<$&Gobi>？";;
+	<select_word_atribute>;
+	UNLESS && {
+		UNLESS %bInputRegistedWord {
+			DELETE !!;
+		}
+		PLAYANIM('ANIM_悲しい);							*[ちぇっ系];									*[教えて欲しかった系];;
+		<END_バイバイ悲しい>;EXIT;;
+	}
+	IF (?wantMASTERLIKE) {
+		PLAYANIM('ANIM_質問);						"<$&You>は<CR>";							"<!!>_って好き<$&Gobi>？";;
+		<SYSTEM_好き嫌い質問>;
+	}
+	<CFNC_パラメータ質問 1>;
+	*[言葉を覚えた系];
+	%CFLAG_入力してもらった=1;
+	<END_バイバイ得意げ>;EXIT;;
+}
+:select_word_atribute
+{
+	REPEAT {
+		%bInputSelectCancel = 0;
+		&temp_fontheight = get_property( &tbox_wordsel, "font_height" );
+		set_property( &tbox_wordsel, "font_height", 16 );
+		UPDATE_SCENE;
+		SELECT "ゆうめい人" "人のなまえ" "しょくぎょう" "団体名" "するコト" "行くトコロ" "たべもの" "のみもの" "生きもの" "曲名" "見るモノ" "つかうモノ" "身につける" "のりもの" "あいさつ" "ギャグ" "体の一部" "びょうき" "やっぱやめ";
+		set_property( &tbox_wordsel, "font_height", &temp_fontheight );
+		UPDATE_SCENE;
+		SWITCH && {
+		CASE 1;		<FNC_INPUT_属性質問_FAMOUS>;
+		CASE 2;		<FNC_INPUT_属性質問_HUMAN>;
+					UNLESS %bInputSelectCancel { <SYSTEM_性別質問>; }
+		CASE 3;		<属性変更_FORMAN>;
+					UNLESS %bInputSelectCancel { ?SUBKEY1=1; }
+		CASE 4;		<FNC_INPUT_属性質問_PLACE_団体名>;
+		CASE 5;		<FNC_INPUT_属性質問_DO>;
+		CASE 6;		<FNC_INPUT_属性質問_PLACE 1>;
+		CASE 7;		<属性変更_FOOD>;
+		CASE 8;		<属性変更_DRINK>;
+		CASE 9;		<FNC_INPUT_属性質問_CREATURE>;
+		CASE 10;	<属性変更_SOUND>;
+					?SUBKEY1=1;
+		CASE 11;	<FNC_INPUT_属性質問_LOOK>;
+		CASE 12;	<属性変更_USE>;
+		CASE 13;	<属性変更_USE>;
+					UNLESS %bInputSelectCancel { ?SUBKEY3=1; }
+		CASE 14;	<属性変更_VEHICLE>;
+		CASE 15;	<FNC_INPUT_属性質問_PHRASE>;
+		CASE 16;	<属性変更_PHRASE>;
+					?SUBKEY1=-1;
+		CASE 17;	<属性変更_BODY>;
+		CASE 18;	<属性変更_SICK>;
+		CASE 19;	RETURN 0;
+		}
+		UNLESS %bInputSelectCancel { RETURN 1; }
+	}
+}
+:FNC_INPUT_属性質問_DO
+{
+	PLAYANIM('ANIM_質問);					"<!!>_って_なんだ<$&Gobi>？";
+	SELECT "１人でする" "２人でする" "グループで" "人にする" "スポーツ" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_DO>;	?SUBKEY1=1;
+	CASE 2;	<属性変更_DO>;	?SUBKEY1=2;
+	CASE 3;	<属性変更_DO>;	?SUBKEY1=3;
+	CASE 4;	<属性変更_DONE>;
+			PLAYANIM('ANIM_質問);								"<$&You>_は_<!!>_するほうが好き<$&Gobi>？<CR>";						"それとも_<!!>_されるほうが好き<$&Gobi>？";
+			SELECT "する" "される" "どっちも&heart" "どっちもヤ";
+			SWITCH && {
+			CASE 2;			?SUBKEY1=1;
+							?MASTERLIKE=3; 	?LIKE=3;
+			CASE 4;			?SUBKEY1=0;
+							?MASTERLIKE=-3; ?LIKE=-3;
+			CASE DEFAULT;	?SUBKEY1=0;
+							?MASTERLIKE=3; 	?LIKE=3;
+							PLAYANIM('ANIM_質問);							"<!!>_すると_あいてはよろこぶ<$&Gobi>？";
+			}
+	}
+}
+:FNC_INPUT_属性質問_HUMAN
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんな人なのだ？";
+	SELECT "恋人" "トモダチ" "かたおもい" "かぞく" "キャラクター" "ロボット" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_HUMAN>;	?SUBKEY1=2;
+	CASE 2;	<属性変更_HUMAN>;	?MASTERFRIEND=3;
+	CASE 3;	<属性変更_HUMAN>;	?SUBKEY1=-1;
+	CASE 4;	<属性変更_HUMAN>;	?SUBKEY1=1;
+	CASE 5;	<属性変更_HUMAN>;
+	CASE 6;	<属性変更_ROBOT>;
+	CASE 7;	<属性変更_HUMAN>;
+	CASE 8;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_FAMOUS
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんな人<$&Gobi>？";
+	SELECT "アイドル" "かしゅ" "おわらい" "やくしゃ" "スポーツの人" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;			<属性変更_FAMOUS>;	?SUBKEY3=3;
+	CASE 2;			<属性変更_FAMOUS>;	?SUBKEY3=2;
+	CASE 3;			<属性変更_FAMOUS>;	?SUBKEY3=-2;
+	CASE 4;			<属性変更_FAMOUS>;	?SUBKEY3=-3;
+	CASE 7; 		%bInputSelectCancel = 1; EXITSUCCESS;
+	CASE DEFAULT;	<属性変更_FAMOUS>;	?SUBKEY3=0;
+	}
+	IF &&<=3 {
+		PLAYANIM('ANIM_質問);								"<!!>_って_ひとりなのか？<CR>それとも_たくさんいる<$&Gobi>？";
+		SELECT "ひとり" "コンビ" "グループ";
+		?RARE=&&;
+	} ELSE {
+		?RARE=1;
+	}
+	IF ?RARE==1 { <SYSTEM_性別質問>; }
+}
+:FNC_INPUT_属性質問_PLACE
+{
+	&Itemp1=&&;
+	PLAYANIM('ANIM_質問);						"<!!>_って_どんなトコロなのだ？";
+	IF &Itemp1 {
+		SELECT "たべもの屋" "ブランド店" "ほかの店" "ちめい" "外国" "イベント" "そのほか" "もどる";
+	} ELSE {
+		SELECT "たべもの屋" "ブランド店" "ほかの店" "ちめい" "外国" "イベント" "そのほか";
+	}
+	SWITCH && {
+	CASE 1;	<属性変更_PLACE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_PLACE>;	?SUBKEY2=2;
+	CASE 3;	<属性変更_PLACE>;	?SUBKEY2=3;
+	CASE 4;	<属性変更_PLACE>;	?SUBKEY1=2;
+	CASE 5;	<属性変更_PLACE>;	?SUBKEY2=-2;
+	CASE 6; <属性変更_PLACE>;	?SUBKEY2=-1;
+	CASE 7;	<属性変更_PLACE>;	?SUBKEY2=0;
+	CASE 8; %bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_LOOK
+{
+	PLAYANIM('ANIM_質問);					"<!!>_って_なんだ<$&Gobi>？";
+	SELECT "えいが" "ＴＶ" "マンガ" "ザッシ" "ほかの本" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_LOOK>;	?SUBKEY1=3;
+	CASE 2;	<属性変更_LOOK>;	?SUBKEY1=2;
+	CASE 3;	<属性変更_LOOK>;	?SUBKEY1=-1;
+	CASE 4;	<属性変更_LOOK>;	?SUBKEY1=-3;
+	CASE 5;	<属性変更_LOOK>;	?SUBKEY1=-2;
+	CASE 6;	<属性変更_LOOK>;	?SUBKEY1=0;
+	CASE 7; %bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_CREATURE
+{
+	PLAYANIM('ANIM_質問);								"<!!>_って_どんな生きもの<$&Gobi>？";
+	SELECT "どうぶつ" "しょくぶつ" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_CREATURE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_CREATURE>;	?SUBKEY2=-1;
+	CASE 3;	<属性変更_CREATURE>;	?SUBKEY2=0;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_PHRASE
+{
+	PLAYANIM('ANIM_質問);								"<!!>_って_どんな_あいさつなのだ？";
+	SELECT "はじまりの" "おわりの" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_PHRASE>;	?SUBKEY2=1;
+	CASE 2;	<属性変更_PHRASE>;	?SUBKEY2=2;
+	CASE 3;	<属性変更_PHRASE>;	?SUBKEY2=3;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_INPUT_属性質問_PLACE_団体名
+{
+	PLAYANIM('ANIM_質問);						"<!!>_って_どれだ<$&Gobi>？";
+	SELECT "スポーツ" "かいしゃ" "そのほか" "もどる";
+	SWITCH && {
+	CASE 1;	<属性変更_LOOK>;	?SUBKEY4=1;
+	CASE 2;	<属性変更_PLACE>;	?SUBKEY2=-3;
+	CASE 3;	<属性変更_LOOK>;	?SUBKEY4=2;
+	CASE 4;	%bInputSelectCancel = 1;
+	}
+}
+:FNC_ATRIBUTE_FAMOUS
+{
+	SWITCH ?SUBKEY3 {
+	CASE 3;	&rAtribute="アイドル";
+	CASE 2;		&rAtribute="かしゅ";
+	CASE -2;	&rAtribute="おわらい";
+	CASE -3;		&rAtribute="やくしゃサン";
+	CASE DEFAULT;				IF (?RARE==3) {
+									&rAtribute="グループのなまえ";
+								} ELSE {
+									&rAtribute="ゆうめい人";
+								}
+	}
+	RETURN 2;
+}
+:FNC_ATRIBUTE_HUMAN
+{
+	SWITCH ?SEX {
+	CASE 1;	&rAtribute="男の人";
+	CASE -1;	&rAtribute="女の人";
+	CASE 0;	&rAtribute="人のなまえ";
+	}
+	IF (?MASTERFRIEND==3) OR (?FRIENDNAME) {
+		SWITCH ?SEX {
+		CASE 1;	&rAtribute="<$&You>の男ともだち";
+		CASE -1;	&rAtribute="<$&You>の女ともだち";
+		CASE 0;	&rAtribute="<$&You>のおともだち";
+		}
+	}
+	IF (?MASTERFRIEND==4) { &rAtribute = "<$&You>のマブダチ"; }
+	SWITCH ?SUBKEY1 {
+	CASE 2;	&rAtribute="<$&You>の恋人のなまえ";
+	CASE 1;	&rAtribute="<$&You>のかぞくの人のなまえ";
+	}
+	RETURN 1;
+}
+:FNC_ATRIBUTE_FORMAN
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "しょくぎょう";
+	} ELSE {
+		&rAtribute = "人をあらわすコトバ";
+	}
+	IF (?SUBKEY2==1) {
+		&rAtribute = "<$&You>のユメ";
+	}
+	RETURN 17;
+}
+:FNC_ATRIBUTE_CREATURE
+{
+	SWITCH ?SUBKEY2 {
+	CASE 1;	&rAtribute = "どうぶつ";
+	CASE -1;	&rAtribute = "しょくぶつ";
+	CASE DEFAULT;				&rAtribute = "生きもの";
+	}
+	RETURN 3;
+}
+:FNC_ATRIBUTE_ROBOT
+{
+	&rAtribute = "ロボット";
+	RETURN 21;
+}
+:FNC_ATRIBUTE_FOOD
+{
+	IF (PLUS ?SUBKEY1) {
+		&rAtribute = "<$&You>からプレゼントされた_たべもの";
+	} ELSE {
+		&rAtribute = "たべもの";
+	}
+	RETURN 4;
+}
+:FNC_ATRIBUTE_DRINK
+{
+	IF (PLUS ?SUBKEY1) {
+		&rAtribute = "<$&You>からプレゼントされた_のみもの";
+	} ELSE {
+		&rAtribute = "のみもの";
+	}
+	RETURN 5;
+}
+:FNC_ATRIBUTE_VEHICLE
+{
+	&rAtribute = "のりもの";
+	RETURN 6;
+}
+:FNC_ATRIBUTE_PHRASE
+{
+	&rAtribute = "コトバ";
+	IF (?SUBKEY1==-1) { &rAtribute = "ギャグ"; }
+	IF (PLUS ?SUBKEY2) { &rAtribute = "あいさつのコトバ"; }
+	RETURN 7;
+}
+:FNC_ATRIBUTE_BODY
+{
+	&rAtribute = "体の一部";
+	RETURN 15;
+}
+:FNC_ATRIBUTE_SICK
+{
+	&rAtribute = "びょうき";
+	RETURN 16;
+}
+:FNC_ATRIBUTE_WATR_する
+{
+	IF (?SUBKEY3==1) {
+		SWITCH ?SUBKEY1 {
+		CASE 1;	&rAtribute = "ひとりでするスポーツ";
+		CASE 2;	&rAtribute = "ふたりでするスポーツ";
+		CASE 3;&rAtribute = "グループでするスポーツ";
+		CASE DEFAULT;				&rAtribute = "スポーツ";
+		}
+	} ELSE {
+		SWITCH ?SUBKEY1 {
+		CASE 1;	&rAtribute = "ひとりでするコト";
+		CASE 2;	&rAtribute = "ふたりでするコト";
+		CASE 3;&rAtribute = "グループでするコト";
+		CASE DEFAULT;				&rAtribute = "するコト";
+		}
+	}
+	RETURN 8;
+}
+:FNC_ATRIBUTE_WATR_される
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "人からされるコト";
+	} ELSE {
+		&rAtribute = "人にするコト";
+	}
+	RETURN 9;
+}
+:FNC_ATRIBUTE_WATR_行く
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "<$&You>のすんでいるトコロ";
+	} ELSE {
+		IF (PLUS ?SUBKEY1) {
+			&rAtribute = "ちめい";
+		} ELSE {
+			SWITCH ?SUBKEY2 {
+			CASE 1;	&rAtribute = "たべもの屋さん";
+			CASE 2;		&rAtribute = "ようふく屋さん";
+			CASE 3;	&rAtribute = "お店";
+			CASE -2;			&rAtribute = "外国";
+			CASE -3;		&rAtribute = "かいしゃ";
+			CASE -1;	&rAtribute = "人がいっぱいあつまるトコロ";
+			CASE DEFAULT;				&rAtribute = "行くトコロ";
+			}
+		}
+	}
+	RETURN 10;
+}
+:FNC_ATRIBUTE_WATR_聞く
+{
+	IF (?SUBKEY1==1) {
+		&rAtribute = "曲名";
+	} ELSE {
+		&rAtribute = "おんがく";
+	}
+	RETURN 12;
+}
+:FNC_ATRIBUTE_WATR_見る
+{
+	SWITCH ?SUBKEY1 {
+	CASE 3;	&rAtribute = "えいが";
+	CASE 2;
+							SWITCH ?SUBKEY3 {
+							CASE 3;		&rAtribute = "スポーツばんぐみ";
+							CASE 2;		&rAtribute = "おんがくばんぐみ";
+							CASE 1;		&rAtribute = "ニュースばんぐみ";
+							CASE -1;		&rAtribute = "アニメ";
+							CASE -2;	&rAtribute = "バラエティーばんぐみ";
+							CASE -3;		&rAtribute = "ドラマ";
+							CASE DEFAULT;				&rAtribute = "テレビばんぐみ";
+							}
+	CASE -1;	&rAtribute = "マンガ";
+	CASE -2;	&rAtribute = "本";
+	CASE -3;	&rAtribute = "ザッシ";
+	CASE DEFAULT;			IF (?SUBKEY4==1) {
+								&rAtribute = "スポーツチーム";
+							} ELSE {
+								IF (?SUBKEY4==2) {
+									&rAtribute = "団体名";
+								} ELSE {
+									&rAtribute = "見るモノ";
+								}
+							}
+	}
+	RETURN 11;
+}
+:FNC_ATRIBUTE_WATR_使う
+{
+	&rAtribute = "つかうモノ";
+	IF (?SUBKEY2==2) { &rAtribute = "電気でうごくモノ"; }
+	IF (?SUBKEY1==1)	{ &rAtribute = "お店でかえるモノ"; }
+	IF (PLUS ?SUBKEY3) { &rAtribute = "身につけるモノ"; }
+	RETURN 13;
+}
+:FNC_ATRIBUTE_WATR_センス
+{
+	&rAtribute = "フシギなモノ";
+	RETURN 14;
+}
+:FNC_ATRIBUTE_OTHER
+{
+	&rAtribute = "よくわからないモノ";
+	RETURN 20;
+}
+:パラメータセットMasYes
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& OR PLUS ?&& { ?&&=3; } ELSE { ?&&=-3; }
+	} ELSE {
+		?&&=1;
+	}
+}
+:パラメータセットMasNo
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& OR MINS ?&& { ?&&=-2; } ELSE { ?&&=2; }
+	} ELSE {
+		?&&=0;
+	}
+}
+:パラメータセットPetYes
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& {
+			?&&=1;
+		} ELSE {
+			IF MINS ?&& { ?&& = -?&&; }
+		}
+	} ELSE {
+		?&&=1;
+	}
+}
+:パラメータセットPetNo
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		IF ?want&& {
+			?&&=-1;
+		} ELSE {
+			IF PLUS ?&& { ?&& = -?&&; }
+		}
+	} ELSE {
+	 	?&&=0;
+	}
+}
+:パラメータセットちがうよ
+{
+	IF && == "COOL"	OR
+	   && == "HAPPY"	OR
+	   && == "DELIGHT"	OR
+	   && == "FEELGOOD"	OR
+	   && == "TOKIMEKI"	OR
+	   && == "SETUNAI"	OR
+	   && == "PAIN"	OR
+	   && == "FEARFUL"	OR
+	   && == "ANGER"	OR
+	   && == "PHEROMONE"	OR
+	   && == "HEARTFUL"	OR
+	   && == "HEALTHY"	OR
+	   && == "SKILLFULL"	OR
+	   && == "ADULT"	OR
+	   && == "HABIT"	OR
+	   && == "HAVE"	OR
+	   && == "WANT"	OR
+	   && == "GOOD"
+	{
+		?&& = ?&&;
+	} ELSE {
+	 	?&&=0;
+	}
+}
+:パラメータセットINVALID
+{
+	?&&=0;
+}
+:GET_WANT_SENTENSE
+{
+	IF (?PHRASE) OR (?BODY) OR (?SICK) { RETURN 0; }
+	IF (?FRIENDNAME) { 	&Rtemp="また_会いたい"; RETURN 1; }
+	IF (?HUMAN) OR (?CREATURE) { 	&Rtemp="会いたい"; RETURN 1; }
+	IF (?FOOD==1) { 		&Rtemp="たべたい"; RETURN 1; }
+	IF (?FOOD==-1) { 	&Rtemp="のみたい"; RETURN 1; }
+	IF (?VEHICLE) {	&Rtemp="のりたい"; RETURN 1; }
+	IF (?DO) {
+		SWITCH ?DO {
+		CASE 1;		&Rtemp="やりたい";
+		CASE 2;	&Rtemp="してほしい";
+		CASE 3;		&Rtemp="行きたい";
+		CASE 4;		&Rtemp="ききたい";
+		CASE 5;		&Rtemp="見たい";
+		CASE 6;		&Rtemp="ほしい";
+		CASE 7;	&Rtemp="ほしい";
+		}
+		RETURN 1;
+	}
+	IF (?FORMAN) { &Rtemp="なりたい"; RETURN 1; }
+	RETURN 0;
+}
+:CFNC_パラメータ質問
+{
+	%Btemp = &&;
+	IF (MINS ?LIKE) {
+		%Btemp2 = 0;
+		%Btemp1 = 0;
+	} ELSE {
+		%Btemp2 = 1;
+		%Btemp1 = 1;
+	}
+	[質問検索系];
+	IF %% {
+		*[質問検索系_保険用];
+	}
+	IF && {
+		&Itemp2 = &&;
+		UNLESS %Btemp {
+			*[あっそうそう系];
+		}
+		PLAYANIM('ANIM_質問);
+		"<!!>って<$&rParamQuestSentense>？";
+		SELECT &rParamSelectSentense "ちがうよ";
+		IF &&==2 {
+			<パラメータセットちがうよ &Itemp2>;
+		} ELSE {
+			IF %Btemp1 {
+				<パラメータセットMasYes &Itemp2>;
+			} ELSE {
+				<パラメータセットMasNo &Itemp2>;
+			}
+		}
+	}
+	PLAYANIM('ANIM_考え中);	"ふむふむ…<CR>";
+	UNLESS %Btemp {
+		"…………<CR>";	*[おいといて系];
+	}
+	EXITSUCCESS;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantMASTERLIKE) { DISCARD; }
+	UNLESS %Btemp { *[あっそうそう系]; }
+	PLAYANIM('ANIM_質問);							"<!!>って好きか？<CR>キライか？";
+	<SYSTEM_好き嫌い質問>;
+	RETURN 0;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantCOOL) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "かっこイイのか";
+				&rParamSelectSentense = "かっこイイ";
+	} ELSE {	&rParamQuestSentense = "かっこ悪いのか";
+				&rParamSelectSentense = "かっこ悪い";
+	}
+	RETURN &?COOL;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHAPPY) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "幸せのコトなのか";
+				&rParamSelectSentense = "幸せ";
+	} ELSE {	&rParamQuestSentense = "不幸のコトなのか";
+				&rParamSelectSentense = "不幸";
+	}
+	RETURN &?HAPPY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantDELIGHT) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "心がおどるのか";
+				&rParamSelectSentense = "ワクワク";
+	} ELSE {	&rParamQuestSentense = "つまらないコトなのか";
+				&rParamSelectSentense = "つまらない";
+	}
+	RETURN &?DELIGHT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantFEELGOOD) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "きもちイイのか";
+				&rParamSelectSentense = "きもちイイ";
+	} ELSE {	&rParamQuestSentense = "きもち悪いのか";
+				&rParamSelectSentense = "きもち悪い";
+	}
+	RETURN &?FEELGOOD;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHEALTHY) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "元気になるのか";
+				&rParamSelectSentense = "元気のもと";
+	} ELSE {	&rParamQuestSentense = "体にドクなのか";
+				&rParamSelectSentense = "体にドク";
+	}
+	RETURN &?HEALTHY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantADULT) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "大人っぽいか";
+				&rParamSelectSentense = "大人";
+	} ELSE {	&rParamQuestSentense = "子どもっぽいか";
+				&rParamSelectSentense = "子ども";
+	}
+	RETURN &?ADULT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantGOOD) { DISCARD; }
+	IF %Btemp2 {
+				&rParamQuestSentense = "世の中のためになると思うか";
+				&rParamSelectSentense = "なると思う";
+	} ELSE {	&rParamQuestSentense = "世の中のためにならないのか";
+				&rParamSelectSentense = "ならない";
+	}
+	RETURN &?GOOD;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantPAIN)) { DISCARD; }
+	&rParamQuestSentense = "ツライのか";
+	&rParamSelectSentense = "つらい";
+	%Btemp1 = 1;
+	RETURN &?PAIN;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantFEARFUL)) { DISCARD; }
+	&rParamQuestSentense = "コワイのか";
+	&rParamSelectSentense = "こわい";
+	%Btemp1 = 1;
+	RETURN &?FEARFUL;
+}
+TEMPLATE [質問検索系]
+{
+	IF %Btemp2 OR (NOT (?wantANGER)) { DISCARD; }
+	&rParamQuestSentense = "あたまにくるか";
+	&rParamSelectSentense = "ムカツク";
+	%Btemp1 = 1;
+	RETURN &?ANGER;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantTOKIMEKI)) { DISCARD; }
+	&rParamQuestSentense = "心がときめくのか";
+	&rParamSelectSentense = "心ときめく";
+	RETURN &?TOKIMEKI;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantHEARTFUL)) { DISCARD; }
+	&rParamQuestSentense = "心にしみるコトなのか";
+	&rParamSelectSentense = "心にしみる";
+	RETURN &?HEARTFUL;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantSETUNAI)) { DISCARD; }
+	&rParamQuestSentense = "せつなくなるのか";
+	&rParamSelectSentense = "せつない";
+	RETURN &?SETUNAI;
+}
+TEMPLATE [質問検索系]
+{
+	IF (NOT %Btemp2) OR (NOT (?wantWANT)) { DISCARD; }
+	<GET_WANT_SENTENSE>;
+	UNLESS && { DISCARD; }
+	&rParamQuestSentense = &Rtemp;
+	&rParamSelectSentense = "うん";
+	RETURN &?WANT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantPHEROMONE) { DISCARD; }
+	&rParamQuestSentense = "エッチっぽいのか";
+	&rParamSelectSentense = "エッチ";
+	%Btemp1 = 1;
+	RETURN &?PHEROMONE;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantHABIT) { DISCARD; }
+	&rParamQuestSentense = "クセになるのか";
+	&rParamSelectSentense = "クセになる";
+	%Btemp1 = 1;
+	RETURN &?HABIT;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantBEAUTY) { DISCARD; }
+	&rParamQuestSentense = "キレイなのか";
+	&rParamSelectSentense = "きれい";
+	%Btemp1 = 1;
+	RETURN &?BEAUTY;
+}
+TEMPLATE [質問検索系]
+{
+	UNLESS (?wantLOVE) { DISCARD; }
+	&rParamQuestSentense = "恋愛にかんけいあるのか";
+	&rParamSelectSentense = "ある";
+	%Btemp1 = 1;
+	RETURN &?LOVE;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantPLAY) OR NOT ?DO { DISCARD; }
+	&rParamQuestSentense = "あそびのコトなのか";
+	&rParamSelectSentense = "あそび";
+	%Btemp1 = 1;
+	RETURN &?PLAY;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantMATERIAL) { DISCARD; }
+	&rParamQuestSentense = "目に見えない";;
+	&rParamSelectSentense = "見えない";;
+	%Btemp1 = 1;
+	RETURN &?MATERIAL;
+}
+TEMPLATE [質問検索系]
+{
+	IF NOT (?wantEXPENSIVE) { DISCARD; }
+	IF (?HUMAN) OR (?FORMAN) {
+		&rParamQuestSentense = "おかねもちなのか";;
+		&rParamSelectSentense = "かねもち";;
+	} ELSE {
+		&rParamQuestSentense = "ねだんがたかいモノなのか";;
+		&rParamSelectSentense = "たかい";;
+	}
+	%Btemp1 = 1;
+	RETURN &?EXPENSIVE;
+}
+TEMPLATE [質問検索系_保険用]
+{
+	REFWORD <AD5> "すごく" => &Rtemp;
+	IF %Btemp2 {
+				REFWORD <AD1_AND_AD3> "ステキ" => &Itemp;
+	} ELSE {
+				REFWORD <AD2_AND_AD4> "イヤ" => &Itemp;
+	}
+	PLAYANIM('ANIM_質問);
+	"<!!>って、<$&Rtemp><$&Itemp>？";
+	SELECT "そうだね" "ちがうよ";
+	RETURN 0;
+}
+TEMPLATE [学系]
+{
+	SWITCH rand(7) {
+	CASE 0; "科学";
+	CASE 1; "化学";
+	CASE 2; "物理学";
+	CASE 3; "論理学";
+	CASE 4; "数学";
+	CASE 5; "工学";
+	CASE 6; "経済学";
+	}
+}
+TEMPLATE [理系]
+{
+	SWITCH rand(5) {
+	CASE 0; "不可知論";
+	CASE 1; "論理";
+	CASE 2; "理論";
+	CASE 3; "相対論";
+	CASE 4; "量子論";
+	}
+}
+TEMPLATE [なるほど系]
+{
+	"なるほど";
+}
+TEMPLATE [教えてもらった系]
+{
+	"おしえてくれて_ありがとうなのだ♪<CR>";
+}
+TEMPLATE [教えてもらった系]
+{
+	"なるほど…<CR>勉強に_なった<$&Gobi>～<CR>";
+}
+TEMPLATE [教えてもらった系]
+{
+	"ふむふむ…<CR>また少し_かしこくなった<$&Gobi>～<CR>";
+}
+TEMPLATE [あいさつ系]
+{
+"やぁやぁ！<CR>";
+}
+TEMPLATE [あいさつ系]
+{
+"やぁやぁ♪<CR>";
+}
+TEMPLATE [あいさつ系]
+{
+"やぁやぁ～<CR>";
+}
+TEMPLATE [ちぇっ系]
+{
+	"ちっ…<CR>";
+}
+TEMPLATE [ちぇっ系]
+{
+	"むむ～<CR>";
+}
+TEMPLATE [前にも聞いたけど系]
+{
+	"前にも_きいたけど<CR>";
+}
+TEMPLATE [前にも聞いたけど系]
+{
+	"前にも_きいたかも…<CR>";
+}
+TEMPLATE [前にも聞いたけど系]
+{
+	"前にも_きいたかな？<CR>";
+}
+TEMPLATE [考え中系]
+{
+	"ただ今計算中<$&Gobi>～<CR>";
+	"かなり_むずかしい_問題<$&Gobi>～<CR>";
+}
+TEMPLATE [考え中系]
+{
+	"計算中～<CR>";
+	"カシャ_カシャ_カシャ<CR>";
+	"計算中～<CR>";
+}
+TEMPLATE [科学年表前置き系]
+{
+	*[学系];
+	SWITCH rand(4) {
+	CASE 0; "の_歴史を_べんきょうする<$&Gobi>♪<CR>";
+	CASE 1; "の_歴史を_おしえる<$&Gobi>♪<CR>";
+	CASE 2; "は_一日にして_ならずなのだ<CR>";
+	CASE 3; "に_歴史あり_なのだ<CR>";
+	}
+}
+TEMPLATE [そうそう系]
+{
+	"そぅそぅ あのな…<CR>";
+}
+TEMPLATE [そうそう系]
+{
+	"そぅそぅ そう言えば<CR>";
+}
+TEMPLATE [あっそうそう系]
+{
+	PLAYANIM('ANIM_あっ);
+	"あっ！";
+	WAITANIM;
+	PLAYANIM('ANIM_そうそう);
+	"_そぅそぅ～<CR>";
+}
+TEMPLATE [あっそうそう系]
+{
+	PLAYANIM('ANIM_あっ);
+	"そぅそぅ！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_そうそう);
+	"そう言えば…<CR>";
+}
+TEMPLATE [教えて系]
+{
+	"う～む気になる<$&Gobi>～<CR>";
+}
+TEMPLATE [教えて系]
+{
+	"おしえてほしい<$&Gobi>～<CR>";
+}
+TEMPLATE [教えて系]
+{
+	"<$&Me>は_色々勉強中<$&Gobi>～<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"<$&You>、こういうの知ってるか？<CR>";
+}
+TEMPLATE [知ったかぶり系]
+{
+	"ここだけの_はなしだ<CR>";
+}
+TEMPLATE [泣き声系]
+{
+	"しくしく…<CR>";
+}
+TEMPLATE [泣き声系]
+{
+	"ぐすぐす…<CR>";
+}
+TEMPLATE [泣き声系]
+{
+	"ピー_ピー…<CR>";
+}
+TEMPLATE [たいへん系]
+{
+	"たいへん<$&Gobi>！<CR>";
+}
+TEMPLATE [たいへん系]
+{
+	"たいへんなのだ！<CR>";
+}
+TEMPLATE [たいへん系]
+{
+	"えらいことだ！<CR>";
+}
+TEMPLATE [教わった系]
+{
+	USE <HUMAN> => !Wtemp;
+	&Rtemp=master_petname;
+	"<$&Rtemp>に_おしえてもらった<$&Gobi>♪<CR>";
+}
+TEMPLATE [おいといて系]
+{
+	PLAYANIM('ANIM_おいといて);
+	"それは_";
+	IF rand(2) {
+		"おいといて<CR>";
+	} ELSE {
+		"さておき<CR>";
+	}
+	WAITANIM;
+}
+TEMPLATE [ガーン系]
+{
+	PLAYANIM('ANIM_ビックリ);
+	IF rand(2) {
+		"ガーン！<CR>";
+	} ELSE {
+		"ガガーン！<CR>";
+	}
+	WAITANIM;
+}
+TEMPLATE [日時時間系]
+{
+"このあいだ_";
+}
+TEMPLATE [日時時間系]
+{
+"さっき_";
+}
+TEMPLATE [日時時間系]
+{
+"きのう_";
+}
+TEMPLATE [ウワサ切り出し系]
+{
+REFWORD <AD1> "イイ" => &Rtemp;
+	"<$&Rtemp>話を_きいてしまった！<CR>";
+}
+TEMPLATE [ウワサ切り出し系]
+{
+IF rand(2) {
+	USE <HUMAN> => !Wtemp;
+} ELSE {
+	USE <HUMAN_AND_ROBOT> => !Wtemp;
+}
+	"なぁなぁ！<CR>";
+	"<!Wtemp>から_きいたのだが～<CR>";
+}
+TEMPLATE [ウワサ切り出し系]
+{
+	"これはナイショの話なのだ～<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"おしえて_ほしかった<$&Gobi>…<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"おしえて_くれないのか…<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"知りたかったのだ…<CR>";
+}
+TEMPLATE [教えて欲しかった系]
+{
+	"おしえてくれても_いいんじゃないのか～<CR>";
+}
+TEMPLATE [研究する系]
+{
+	"これは…<CR>";
+REFWORD <AD5> "すごく" => &Rtemp;
+	"<$&Rtemp>むずかしい_もんだい<$&Gobi>～<CR>";
+	"すぐに_研究";
+	IF rand(2) {
+		"<$&Gobi>！<CR>";
+	} ELSE {
+		"しなくては～<CR>";
+	}
+}
+TEMPLATE [研究する系]
+{
+	"これは～<CR>考えるに_あたいする問題<$&Gobi>～<CR>";
+	"さっそく_研究<$&Gobi>！<CR>";
+}
+TEMPLATE [おしまい系]
+{
+	"うむ～<CR>";
+}
+TEMPLATE [おしまい系]
+{
+	"そんな感じだ<$&Gobi>～<CR>";
+}
+TEMPLATE [おしまい系]
+{
+	"フフフ…<CR>";
+}
+TEMPLATE [めそめそ系]
+{
+	"しくしく…<CR>";
+}
+TEMPLATE [めそめそ系]
+{
+	"ぐしぐし…<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"おこった<$&Gobi>！<CR>";
+}
+TEMPLATE [むかむか系]
+{
+	"ムカムカ！！<CR>";
+}
+TEMPLATE [めそめそおしまい系]
+{
+	"さよなら<$&Gobi>…<CR>";
+}
+TEMPLATE [めそめそおしまい系]
+{
+	"バイバイ<$&Gobi>…<CR>";
+}
+TEMPLATE [研究するおしまい系]
+{
+	"いそがしく_なってきた<$&Gobi>～<CR>";
+}
+TEMPLATE [研究するおしまい系]
+{
+	"いそがしいから、しばらく話かけないで_くれたまえ～<CR>";
+}
+:END_バイバイ
+{
+	IF rand(3) {
+		PAUSE(1);
+		PLAYANIM('ANIM_じゃあね2);
+		IF (rand(100) < (10)) {
+			WORD <PHRASE,さようなら,USER_INPUT> => !Wtemp;
+			IF !Wtemp { "<!Wtemp>！<CR>"; } ELSE { *[おしまい系]; }
+		} ELSE {
+			*[おしまい系];
+		}
+		WAITANIM;
+	}
+}
+:END_バイバイ得意げ
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_じゃあね);
+	IF (rand(100) < (50)) {
+		WORD <PHRASE,さようなら,USER_INPUT> => !Wtemp;
+		IF (rand(100) < (10)) { WORD <PHRASE,ギャグ> => !Wtemp; }
+		IF !Wtemp { "<!Wtemp>♪<CR>"; } ELSE { *[おしまい系]; }
+	} ELSE {
+		*[おしまい系];
+	}
+	WAITANIM;
+}
+:END_バイバイ悲しい
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_悲しみ消え);
+	*[めそめそ系];
+	WAITANIM;
+}
+:END_バイバイ怒り
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_怒り);
+	*[むかむか系];
+	PLAYANIM('ANIM_怒り消え);
+	WAITANIM;
+}
+:END_バイバイ研究
+{
+	PAUSE(1);
+	PLAYANIM('ANIM_考え中);
+	[研究する系];
+}
+:START_登場
+{
+	IF rand(3) {
+		PLAYANIM('ANIM_呼んだ？);
+		IF (rand(100) < (10)) {
+			WORD <PHRASE,こんにちは,USER_INPUT> => !WSTART登場temp;
+			IF !WSTART登場temp { "<!WSTART登場temp> ♪<CR>"; } ELSE { *[あいさつ系]; }
+		} ELSE {
+			*[あいさつ系];
+		}
+		WAITANIM;
+	}
+}
+:START_登場悲しい
+{
+		PLAYANIM('ANIM_呼んだ悲しい);
+		SWITCH rand(4) {
+		CASE 0; "何か用？…<CR>";
+		CASE 1; "何か用<$&Gobi>？…<CR>" ;
+		CASE 2; "何だ<$&Gobi>…<CR>";
+		CASE 3; "何？…<CR>";
+		}
+		WAITANIM;
+}
+:START_登場怒り
+{
+		PLAYANIM('ANIM_呼んだ怒り);
+		SWITCH rand(3) {
+		CASE 0; "ムカムカ！<CR>";
+		CASE 1; "何か用か！<CR>" ;
+		CASE 2; "何だ！<CR>";
+		}
+		WAITANIM;
+}
+:START_登場研究中
+{
+		PLAYANIM('ANIM_呼んだ？);
+		SWITCH rand(4) {
+		CASE 0; "<$&Me>に何か用か？<CR>";
+		CASE 1; "何か用かな？<CR>" ;
+		CASE 2; "う～む…<CR>";
+		CASE 3; "ふむふむ…<CR>" ;
+		}
+		WAITANIM;
+}
+:START_登場大変
+{
+		PLAYANIM('ANIM_おろおろ);
+		*[たいへん系];
+}
+:START_登場_起こした直後
+{
+	&CPARAM_眠り = 0;
+}
+:END_バイバイ台詞セット
+{
+	PLAYANIM('ANIM_じゃあね2);
+	"<$&Rtemp>";
+	WAITANIM;
+}
+:END_バイバイ悲しい台詞セット
+{
+	PLAYANIM('ANIM_悲しみ消え);
+	"<$&Rtemp>";
+	WAITANIM;
+}
+:END_バイバイ怒り台詞セット
+{
+	PLAYANIM('ANIM_怒り消え);
+	"<$&Rtemp>";
+	WAITANIM;
+}
+:END_バイバイ得意げ台詞セット
+{
+ 	PLAYANIM('ANIM_じゃあね);
+ 	"<$&Rtemp>";
+	WAITANIM;
+}
+:START_登場台詞セット
+{
+	IF &CPARAM_眠り == -1 {
+		<START_登場_起こした直後>;
+	} ELSE {
+		PLAYANIM('ANIM_呼んだ？);
+		"<$&Rtemp>";
+		WAITANIM;
+	}
+}
+:cs_init_hot_start
+{
+	&Me = master_petname;
+	&Gobi = "ロボ";
+	&You = master_name;
+	IF PLUS  master_gender {
+		&性別 = "男";
+		&異性 = "女";
+	} ELSE {
+		&性別 = "女";
+		&異性 = "男";
+	}
+	&PLAYCNT = 0;
+}
+:cs_init_loaded
+{
+	&CPARAM_眠り = 0;
+ 	%CFLAG_DIARY_使用済み_1 = 0;
+	%CFLAG_DIARY_使用済み_2 = 0;
+	%CFLAG_DIARY_使用済み_3 = 0;
+	%CFLAG_DIARY_使用済み_4 = 0;
+	%CFLAG_SPECIAL_DAY_話した = 0;
+	%CFLAG_BIRTHDAY_話した = 0;
+	%CFLAG_入力用_1 = 0;
+	%CFLAG_入力用_2 = 0;
+	%CFLAG_入力用_3 = 0;
+	%CFLAG_入力用_4 = 0;
+	%CFLAG_入力用_5 = 0;
+	%CFLAG_入力用_6 = 0;
+	%CFLAG_入力用_7 = 0;
+	%CFLAG_入力用_8 = 0;
+	%CFLAG_会話科学年表用_1 = 0;
+	%CFLAG_会話テーマ用_1 = 0;
+	%CFLAG_会話日常用_1 = 0;
+	%CFLAG_会話秘密用_1 = 0;
+	%CFLAG_会話入力後用_1 = 0;
+	%CFLAG_会話入力後用_2 = 0;
+	%CFLAG_会話入力後用_3 = 0;
+	%CFLAG_会話入力後用_4 = 0;
+	%CFLAG_会話入力後用_5 = 0;
+	%CFLAG_会話入力後用_6 = 0;
+	%CFLAG_会話時間帯用_1 = 0;
+	%CFLAG_会話時間帯用_2 = 0;
+	%CFLAG_会話科学用_1 = 0;
+	%CFLAG_会話科学用_2 = 0;
+	%CFLAG_会話科学用_3 = 0;
+	%CFLAG_会話哲学用_1 = 0;
+	%CFLAG_会話哲学用_2 = 0;
+	%CFLAG_会話名言用_1 = 0;
+	%CFLAG_会話名言用_2 = 0;
+	%CFLAG_会話名言用_3 = 0;
+	%CFLAG_会話名言用_4 = 0;
+	%CFLAG_会話名言用_5 = 0;
+	%CFLAG_会話名言用_6 = 0;
+	%CFLAG_会話名言用_7 = 0;
+	%CFLAG_会話名言用_8 = 0;
+	%CFLAG_会話名言用_9 = 0;
+	%CFLAG_会話名言用_10 = 0;
+	%CFLAG_会話名言用_11 = 0;
+	%CFLAG_会話名言用_12 = 0;
+}
+TEMPLATE TP_雪野原_00 [導入会話,雪野原]
+{
+	PLAYANIM('ANIM_気分良);
+	"一面の銀世界…<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"きれいだ<$&Gobi>～<CR>";
+	SELECT "きれいだね～" "真っ白だね～";
+	PLAYANIM('ANIM_ご機嫌);
+	"これだけ 雪が目の前に広がっていると…<CR>";
+	PLAYANIM('ANIM_照れ);
+	"なにかこう…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_気分良);
+	"むしょうに科学雪実験がしたくなってこないか？<CR>";
+	"<$&You>？<CR>";
+	SELECT "なるなる！" "なんないよー";
+	PLAYANIM('ANIM_そうそう);
+	"そうか～<CR>";
+	PLAYANIM('ANIM_えっへん);
+	"うむうむ～<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	"では 今日は雪についていろいろ話をする<$&Gobi>～<CR>";
+}
+TEMPLATE TP_雪野原_01 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は 雪が降るしくみを知っているか？<CR>";
+	SELECT "うん、知ってるよー" "わかんないなぁー？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ビックリ);
+		"おお～！！スゴイ<$&Gobi>～！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_うっとり);
+		"知っているのか<$&Gobi>～！<CR>";
+REFWORD <FORMAN;USER_INPUT> "予報士" => &word;
+		PLAYANIM('ANIM_疑問);
+		"<$&You>…もしや気象<$&word>！？<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_えっへん);
+		"そうか それなら教えてあげる<$&Gobi>～<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_得意げ);
+		"雪は 大気中の小さなチリがこおって 氷の結晶となり ";
+		PLAYANIM('ANIM_うっとり);
+		"それに 水蒸気がこおってくっついて成長し 雪の結晶となる<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"そして 大きくなって重くなった結晶が 落ちていくのが雪なのだ～<CR>";
+		SELECT "へぇ～、そうなんだ！" "うーん、本当か？";
+		SWITCH && {
+			CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"うむうむ～<CR>";
+			PLAYANIM('ANIM_くすくす笑い);
+			"<$&You>も 太ってころげ落ちないよう気を付けるんだ<$&Gobi>～<CR>";
+			CASE 2;
+			PLAYANIM('ANIM_困り);
+			"本当だ<$&Gobi>！！<CR>";
+			PLAYANIM('ANIM_得意げ);
+			"<$&You>も いっぺんこおって空から落ちてみるとよくわかる～<CR>";
+			PLAYANIM('ANIM_うっとり);
+			"「モノは試し」なのだ<$&Gobi>～<CR>";
+		}
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_雪野原_02 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_疑問);
+	*[教えて系];
+	"雪はなぜ白いのだ<$&Gobi>？<CR>";
+	SELECT "なんでだろうね" "そういうものだ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"<$&Me>が思うに 光の屈折が関係しているものと思われるのだが…<CR>";
+		PLAYANIM('ANIM_普通);
+		"ほかになにか 理由があるのかもしれない<$&Gobi><CR>";
+		PLAYANIM('ANIM_質問);
+		"<$&You>はどう思う？<CR>";
+		SELECT "どーでもいいよ" "う、うーん";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_不機嫌);
+			"<$&You>にはもっと 人生に対して積極的になってほしい<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>にはむずかしい話だったか～<CR>";
+	}
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"そういうものなのか<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_疑問);
+		"そういえば 夏に食べていたかき氷も白かったのだが ";
+		PLAYANIM('ANIM_質問);
+		"あれもじつは雪だったのか？<CR>";
+		SELECT "え？違う違う" "うん、実はその通り";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_あれれ);
+			"ちがうのか<$&Gobi>？<CR>";
+			PLAYANIM('ANIM_疑問);
+			"雪にしか見えなかったのだが…<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_ビックリ);
+			"そうだったか！<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_考え中);
+			"氷というのに 白いのでヘンだと思っていたのだが…<CR>";
+			PLAYANIM('ANIM_普通);
+			"氷と言ってるのに雪なのか<$&Gobi>…<CR>";
+		}
+		PLAYANIM('ANIM_考え中);
+		"むずかしい<$&Gobi>～<CR>";
+		<END_バイバイ研究>;EXIT;;
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_雪野原_03 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"「雪がたくさんふって困る」という話を聞いたので ";
+	PLAYANIM('ANIM_得意げ);
+	"すべての雪をとかす装置を開発している～<$&Gobi><CR>";
+	SELECT "そんな事しちゃダメだよ！" "そんな事できるの！？";
+	SWITCH && {
+	CASE 1;
+REFWORD <AD1> "困っている" => &word;
+		PLAYANIM('ANIM_疑問);
+		"なぜだ<$&Gobi>？「<$&word>人がいたら助けろ」と<$&You>言っていたではないか<$&Gobi>～<CR>";
+		SELECT "そりゃ言ったけど" "そんなコト言ってナイ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_得意げ);
+			"そうだろうそうだろう～<CR>";
+			PLAYANIM('ANIM_ご機嫌);
+			"だから助ける<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あれれ);
+			"そうなのか？<CR>";
+			PLAYANIM('ANIM_あせあせ);
+			"<$&Me>の勘ちがいというヤツか？<CR>";
+			PLAYANIM('ANIM_考え中);
+			"でもまあ 助けたいではないか<$&Gobi>～<CR>";
+		}
+	CASE 2;
+		PLAYANIM('ANIM_得意げ);
+		"フフフ…<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"<$&Me>に不可能はない<$&Gobi>～<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_気分良);
+	"そう！<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"雪とは氷！<CR>";
+	"すなわち水！<CR>";
+	PLAYANIM('ANIM_大笑い);
+	"大気を０度以上に上げればいいのだ<$&Gobi>～！<CR>";
+	SELECT "どうやって？" "そんなコトできるの？";
+	PLAYANIM('ANIM_考え中);
+	"そこは今研究中なのだ<$&Gobi><CR>";
+	SELECT "あっそ・・・""ギャフン！";
+	PLAYANIM('ANIM_気分良);
+	"フフフ…<CR>";
+	"待っているがいい<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&Me>が助けてやる<$&Gobi>～<CR>";
+	<END_バイバイ得意げ>;EXIT;;
+}
+TEMPLATE TP_雪野原_04 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"中谷宇吉郎が言った～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"「雪は天から送られた手紙である」<CR>";
+	SELECT "なんかポエムだね" "そうなの？";
+	PLAYANIM('ANIM_気分良);
+	"中谷宇吉郎は 「雪氷学」をかくりつした世界的科学者<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_普通);
+	"雪の結晶を人工的につくりだすことに 成功した人物<$&Gobi><CR>";
+	PLAYANIM('ANIM_気分良);
+	"人工雪をふらすコトができたのは ";
+	PLAYANIM('ANIM_照れ);
+	"この人のおかげ<$&Gobi>～<CR>";
+	SELECT "へぇ～偉い人なんだ" "ふーん・・・";
+	PLAYANIM('ANIM_そうそう);
+	"うむうむ～<CR>";
+	PLAYANIM('ANIM_考え中);
+	"そこで さっきから天からの手紙である雪を ";
+	PLAYANIM('ANIM_疑問);
+	"読もうと努力しているのだが ";
+	PLAYANIM('ANIM_おどおど);
+	"さっぱり読めない<$&Gobi>…<CR>";
+	SELECT "それは意味が違うんじゃ・・・" "ガンバレば読めるかもネ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_頭ブンブン);
+		"イヤ！<CR>";
+		"この人のいうことに間違いはない<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"きっと読めるはず！<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_疑問);
+		"言語体系がちがうのか ";
+		PLAYANIM('ANIM_考え中);
+		"<$&Me>の頭脳コンピュータが処理しきれないのか ";
+		PLAYANIM('ANIM_普通);
+		"わからないのだが ";
+		PLAYANIM('ANIM_得意げ);
+		"解読してみせる<$&Gobi>！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_得意げ);
+		"そうだろうそうだろう～<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"内容が気になる<$&Gobi>～<CR>";
+	}
+	SELECT "ガンバってねー" "ムダだと思うんだケド・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌);
+		"うむ！<CR>";
+		"まかせておけ<$&Gobi>！！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_不機嫌);
+		"そんなことはない！<CR>";
+		PLAYANIM('ANIM_あせあせ);
+		"解読してみせる<$&Gobi>！！<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_悲しい);
+	"…むむー！！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_泣き);
+	"どうしても読む前に溶けてしまう<$&Gobi>～！！<CR>";
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_雪野原_05 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_考え中);
+	"ここに来てから思っていたのだが…<CR>";
+	PLAYANIM('ANIM_疑問);
+	"聞こえる音が いつもに比べて静かだとは思わないか<$&Gobi>？<CR>";
+	SELECT "田舎だからあたりまえ" "いや？別に？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あっ);
+		"いや！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_不機嫌);
+		"田舎だからという理由ではなく<$&Gobi>！！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あっ);
+		"いや！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_不機嫌);
+		"静かなのだ<$&Gobi>！！<CR>";
+	}
+	PLAYANIM('ANIM_考え中);
+	"…そこで調査した結果 おどろくべきコトがわかったのだ<$&Gobi>～<CR>";
+	SELECT "え？なになに！？" "驚くようなコトなの？";
+	PLAYANIM('ANIM_得意げ);
+	"まあ 落ち着く<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌);
+	"じつは…雪が音を吸収していたのだ<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_気分良);
+	"かたい地面などでは 音ははねかえり遠くまで届くのだが ";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"やわらかい雪は音を吸収してしまうのだ<$&Gobi>！<CR>";
+	SELECT "へー" "ふーん";
+	PLAYANIM('ANIM_そうそう);
+	"そこで！<CR>";
+	PLAYANIM('ANIM_普通);
+	"<$&Me>の体に雪をつけて 音を吸収しようと実験した<$&Gobi>…<CR>";
+	SELECT "え？大丈夫だったの？" "実験は成功した？";
+	PLAYANIM('ANIM_悲しい);
+	"…こおって動けなくなった<$&Gobi>…<CR>";
+	SELECT "バカだねー" "それは災難だったね";
+	PLAYANIM('ANIM_泣き);
+	"あぶなかった…<CR>";
+	PLAYANIM('ANIM_大泣き);
+	"あやうく冬眠するところだった<$&Gobi>…<CR>";
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_雪野原_06 [新通常会話,雪野原]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は １日で雪が一番多くつもった記録をしっているか？<CR>";
+	SELECT "いや、知らない" "知ってるよー";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_得意げ);
+		"そうか～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_質問);
+		"では どれぐらいふったと思う<$&Gobi>？<CR>";
+		SELECT "１ｃｍ" "１ｍ" "１１ｍ" "１１１ｍ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_怒り);
+			"そんな少ないわけない<$&Gobi>！<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_怒り);
+			"そんなものではない<$&Gobi><CR>";
+		CASE 3;
+			PLAYANIM('ANIM_ビックリ);
+			"さすが<$&You>！！<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_気分良);
+			"正解<$&Gobi>！！<CR>";
+		CASE 4;
+			PLAYANIM('ANIM_悲しい);
+			"さすがにそこまでは降らない<$&Gobi>…<CR>";
+		}
+	CASE 2;
+		PLAYANIM('ANIM_ビックリ);
+		"さすが<$&You><CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_気分良);
+		"物事をよく知っている<$&Gobi><CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_気分良);
+	"１日で 一番多くつもった雪の深さは ";
+	PLAYANIM('ANIM_普通);
+	"１９２７年２月１４日に 彦根地方気象台伊吹山測候所で ";
+	"観測された１１．８２ｍだ<$&Gobi><CR>";
+	PLAYANIM('ANIM_得意げ);
+	"ギネスブックにも記録されている<$&Gobi>～<CR>";
+	SELECT "ギネスに載ってるんだ" "１１．８２ｍかー";
+	PLAYANIM('ANIM_疑問);
+	"１日に１１．８２ｍというコトは…<CR>";
+	PLAYANIM('ANIM_考え中);
+	"１時間に４９．２５ｃｍ<CR>";
+	PLAYANIM('ANIM_気分良);
+	"１分に８．２ｍｍ<CR>";
+	PLAYANIM('ANIM_ビックリ);
+	"つもる計算だ<$&Gobi>！！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_うっとり);
+	"驚異的～<CR>";
+	PAUSE(1);
+REFWORD <DO;USER_INPUT> "昼寝" => &word;
+	PLAYANIM('ANIM_普通);
+	"<$&You>も気を付けないと<$&word>してる間に雪にうまってしまう<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_雪野原_07 [新通常会話,雪野原]
+{
+	;
+	<START_登場>;
+	*[教えて系];
+	PLAYANIM('ANIM_疑問);
+	"雪国でしてみたいコトってなんだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="雪国でしてみたいコトなのだ"; <input_word_initialize 1>;
+		<単語入力 8>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?WANT>;
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		<パラメータセットPetYes &?WANT>;
+		<パラメータセットPetYes &?TOKIMEKI>;
+		PLAYANIM('ANIM_気分良);
+		"<!!>をしてみたいのか～<CR>";
+		PLAYANIM('ANIM_考え中);
+		"それは";
+		<CFNC_良い感想>;
+		"のか～？<CR>";
+		"ふむふむ～<CR>";
+		PLAYANIM('ANIM_くすくす笑い);
+		"<$&Me>も<!!>してみたいものだ<$&Gobi><CR>";
+		PLAYANIM('ANIM_質問);
+		"<$&You> <$&Me>と一緒にしてくれるか？<CR>";
+		SELECT "よしやろう！" "えーやだよー";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_照れ);
+			"おお！<CR>";
+		REFWORD <AD1_AND_AD3> "暖かい" => &word;
+			"<$&You>は太陽のように<$&word><$&Gobi>～<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+		REFWORD <AD2_AND_AD4> "冷たい" => &word;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>は雪のように<$&word><$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_雪野原_08 [新通常会話,雪野原]
+{
+	;
+	<START_登場>;
+	PLAYANIM('ANIM_普通);
+	*[教えて系];
+	"ここはイイ雪国だと思うのだが ";
+	PLAYANIM('ANIM_質問);
+	"<$&You>が 他に行ってみたい雪国ってドコだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="雪国で行ってみたいトコなのだ"; <input_word_initialize 1>;
+		<単語入力 10>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?WANT>;
+		<パラメータセットMasYes &?TOKIMEKI>;
+		PLAYANIM('ANIM_ご機嫌);
+		"<!!>に行ってみたいのか<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_質問);
+		"<!!>はここよりもっと寒いのか<$&Gobi>？<CR>";
+		SELECT "めちゃめちゃ寒い" "あんま変わらない";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ビックリ);
+			"そうなのか～<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_悲しい);
+			"もっと寒いと<$&Me>は動けなくなってしまう<$&Gobi>…<CR>";
+REFWORD <BODY> "おなか" => &word;
+			PLAYANIM('ANIM_考え中);
+			"<$&word>の駆動部に もっといいオイルをつけなければ…<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_気分良);
+			"そうなのか～<CR>";
+			PLAYANIM('ANIM_得意げ);
+			"それなら<$&Me>は大丈夫だ<$&Gobi>～<CR>";
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"<$&You>～<CR>";
+		PLAYANIM('ANIM_質問);
+		"いつか<$&Me>を<!!>に連れて行ってくれるか<$&Gobi>？<CR>";
+		SELECT "いいよー" "いやだー";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌);
+			"そうか～<CR>";
+			"<$&Me>と一緒に 耐寒テストを行う<$&Gobi>～<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+		REFWORD <AD2_AND_AD4> "冷たい" => &word;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>はケチで<$&word><$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_雪野原_11 [終了会話,雪野原]
+{
+	PLAYANIM('ANIM_そうそう);
+	"<$&You>～<CR>";
+	PLAYANIM('ANIM_普通);
+	"気温が下がってきたし ";
+	PLAYANIM('ANIM_質問);
+	"そろそろ戻るか～？<CR>";
+	SELECT "まだ平気だけど・・・いいよ！" "寒いねー、戻ろうっか";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_普通);
+		"うむうむ～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"<$&You>は 雪が降ったら庭を駆け回るタイプだな…<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"うむうむ～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"<$&You>は 雪が降ったらこたつで丸くなるタイプだな…<CR>";
+	}
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"それでは、帰る<$&Gobi>～<CR>";
+}
+TEMPLATE TP_スキー場_00 [導入会話,スキー場]
+{
+	PLAYANIM('ANIM_ビックリ);
+	"むむ～！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"素晴らしいリフトだ<$&Gobi>！<CR>";
+	"<$&Me>は スキー場に来ると 最初にリフトをチェックするのだ<$&Gobi>～<CR>";
+	SELECT "リフト好きなんだ～" "リフト？スキー場じゃなくて？";
+	PLAYANIM('ANIM_そうそう);
+	"リフトは科学技術の<CR>カタマリなのだ～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"リフトのよしあしで<CR>スキー場のよさが判ると言っても過言ではない<$&Gobi>～<CR>";
+	SELECT "へぇ～説得力あるねぇ" "ここのリフトはどうなの？";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_うっとり);
+	"ここのスキー場のリフトは <$&r1><$&r2><$&Gobi> ～&heart<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"きっと 名のあるリフト職人が作ったに違いない～<CR>";
+	SELECT "そうなの？" "リフト職人って？";
+	PLAYANIM('ANIM_普通);
+	"うむ～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"では さっそく乗ってみるとする<$&Gobi>～<CR>";
+}
+TEMPLATE TP_スキー場_01 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は レルヒ少佐の事を知っているか<$&Gobi>？<CR>";
+	SELECT "誰それ？軍人さん？" "なんか聞いたことがあるよーな？";
+	PLAYANIM('ANIM_普通);
+	"テオドール・フォン・レルヒ少佐<CR>";
+	PLAYANIM('ANIM_そうそう);
+	"日本陸軍の研究に来たオーストリアの軍人だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"日本でスキーの技術を広めた人<$&Gobi>！<CR>";
+	SELECT "ふーん、すごいね" "どうしてそんな人が？";
+	PLAYANIM('ANIM_普通);
+	"うむ～<CR>";
+	"１９１１年<CR>";
+	PLAYANIM('ANIM_そうそう);
+	"日露戦争で 大国ロシアを打ち負かした 日本陸軍の研究の為に ";
+	"日本に来たのだが ";
+	PLAYANIM('ANIM_普通);
+	"彼のスキー技術をみた日本陸軍から ";
+	"スキーを教えるよう依頼されたんだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"そこから またたく間にスキーは広がっていったんだ<$&Gobi>～<CR>";
+	SELECT "そうなんだ" "知らなかった！";
+	PLAYANIM('ANIM_あっ);
+	"…は！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_考え中);
+	"という事は日露戦争で日本が負けていれば ";
+	PLAYANIM('ANIM_あれれ);
+	"今 スキーしてる人はいないという事<$&Gobi>！？<CR>";
+	SELECT "ハハハ、そうかもね" "そんなことはないだろう";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"うむ～<CR>";
+		"感慨ぶかい<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_考え中);
+		"いやきっとそう<$&Gobi>！<CR>";
+		"間違いない<$&Gobi>！<CR>";
+	}
+REFWORD <DO> "寒中水泳" => &word;
+	PLAYANIM('ANIM_あれれ);
+	"という事は ここにはスキー場ではなく ";
+	"<$&word>場ができていたかもしれない<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_気分良);
+	"戦争は歴史を変える<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_スキー場_02 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>はスキー滑れるのか？<CR>";
+	SELECT "滑れるよー" "実は滑れない";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ビックリ);
+		"そうか すごいなー<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_困り);
+		"<$&Me>は まだうまく滑れないのだ<$&Gobi><CR>";
+	CASE 2;
+		PLAYANIM('ANIM_困り);
+		"そうか <$&Me>もそうなのだ<CR>";
+	}
+	PLAYANIM('ANIM_悲しい);
+	"滑っても すぐ転んでしまう<$&Gobi><CR>";
+	PLAYANIM('ANIM_泣き);
+	"なぜなのだ<$&Gobi>～<CR>";
+	SELECT "やーい、ヘタクソ～" "練習不足？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_不機嫌);
+		"…<$&Me>は そんな挑発にはのらない<$&Gobi><CR>";
+	CASE 2;
+		PLAYANIM('ANIM_おろおろ);
+		"<$&Me>のスキー理論は完璧なはずなのだが…<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_困り);
+	"うむ～<CR>";
+	"うまくいかない<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_考え中);
+	"姿勢制御するために ";
+REFWORD <USE> "輪ゴム" => &word;
+	"高性能<$&word>を組み込むしかないのか<$&Gobi>…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_あせあせ);
+	"しかし <$&Me>が思うに ";
+	PLAYANIM('ANIM_疑問);
+	"雪と接するからすべるんだ<$&Gobi><CR>";
+	PLAYANIM('ANIM_そうそう);
+	"ようは雪に接しないようにすればいい<$&Gobi><CR>";
+	SELECT "どうやって？" "それはスキーではないのでは？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"それは……<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_気分良);
+		"うむ、ひらめいた<$&Gobi>！！<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"スキー板を熱し高温状態にして つねに足下の雪を溶かせばいい<$&Gobi>！！<CR>";
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"つねに雪のしたの地表に接していれば 滑らずにすむ<$&Gobi>！！<CR>";
+		SELECT "でも、滑らないと動けないんじゃ？" "雪の中に埋もれるんじゃない？";
+		PLAYANIM('ANIM_あれれ);
+		"…いいところに気が付いたな<$&You><CR>";
+	CASE 2;
+		PLAYANIM('ANIM_おどおど);
+		"そ、そうなのか？<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"どうしても滑らなければいけないのか？<CR>";
+	}
+	PLAYANIM('ANIM_困り);
+	"うむ～<CR>";
+REFWORD <AD2_AND_AD4> "せつない" => &word;
+	PLAYANIM('ANIM_考え中);
+	"まだまだ、雪との<$&word>戦いは続く<$&Gobi>…<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_スキー場_03 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>はリフトについて詳しく知っているか？<CR>";
+	SELECT "乗ったことはあるけど・・・" "リフトはリフトでしょ";
+	PLAYANIM('ANIM_そうそう);
+	"それでは説明する<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"リフトといっても様々なタイプがある<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"普通索道と呼ばれる ";
+	"ゴンドラリフトやロープウェイのような ";
+	"人が乗りこむタイプ～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"特殊索道と呼ばれる ";
+	"チェアリフトや滑走式リフトのような ";
+	"人がむきだしのタイプ～<CR>";
+REFWORD <USE> "ぶらんこ" => &word;
+	PLAYANIM('ANIM_普通);
+	"他にも<$&word>を使った<$&word>式リフト～<CR>";
+REFWORD <CREATURE> "いのしし" => &word;
+	PLAYANIM('ANIM_気分良);
+	"<$&word>が動力の<$&word>駆動リフト～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"いろいろたくさんある<$&Gobi>～<CR>";
+	SELECT "うわー詳しいね！" "ほんまかいな～";
+	PLAYANIM('ANIM_そうそう);
+	"うむうむ～<CR>";
+	"リフト場の係りのオヤジに聞いた<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"ゆういぎな情報だった<$&Gobi><CR>";
+	SELECT "よかったね" "受け売りかい！";
+	PLAYANIM('ANIM_そうそう);
+	"うむうむ～<CR>";
+	"なかでも <$&Me>は ";
+	PLAYANIM('ANIM_考え中);
+	"自動循環式のデタッチャブルリフトに感心した<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_おろおろ);
+	"リフトのスピードが ";
+	"乗り降りするときは遅く ";
+	PLAYANIM('ANIM_あせあせ);
+	"移動時は速いという可変速機構だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_考え中);
+	"これはスゴイ発明だ<$&Gobi>～<CR>";
+	SELECT "言われてみればたしかに" "うん、スゴイね！";
+	PLAYANIM('ANIM_得意げ);
+	"そこで <$&Me>はリフトを作りたくなった<$&Gobi><CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"名付けて<$&Me>式リフト！！<CR>";
+	SELECT "へぇ～" "どんなの？";
+REFWORD <BODY> "顔" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"<$&Me>の<$&word>の回転を動力にして リフトを動かす<$&Gobi>！！<CR>";
+	PLAYANIM('ANIM_気分良);
+	"びみょうな速度コントロールも可能<$&Gobi>！！<CR>";
+	SELECT "それって大丈夫なの？" "一日中回してるの？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_普通);
+		"そんなことはない<$&Gobi>！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"うむ～<CR>";
+		"回す<$&Gobi>～<CR>";
+		SELECT "ムリじゃない？" "大丈夫？";
+		PLAYANIM('ANIM_困り);
+		"うむ…<CR>";
+		"言われてみればたしかに……<CR>";
+		PLAYANIM('ANIM_気分良);
+		"…いや<$&Me>の<$&word>は ";
+		"がんじょうに作られているから大丈夫<$&Gobi>！<CR>";
+	}
+	PLAYANIM('ANIM_ご機嫌);
+	"よし いまから耐久試験<$&Gobi>！<CR>";
+	"回す<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_スキー場_04 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"世の中 スノーボードの流行が落ちぎみというので ";
+	PLAYANIM('ANIM_気分良);
+	"あらたなタイプの滑り方を考えてみた<$&Gobi>！！<CR>";
+	SELECT "どんなの？" "聞かせて聞かせて！";
+REFWORD <USE> "歯ブラシ" => &word;
+	PLAYANIM('ANIM_えっへん);
+	"名付けてスノー<$&word>！！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"<$&word>を使って滑る<$&Gobi>！！<CR>";
+REFWORD <AD4> "泣きそう" => &word;
+	PLAYANIM('ANIM_そうそう);
+	"テクニックがないとすぐに<$&word>になる<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"大ブレイク間違いない<$&Gobi>～<CR>";
+	SELECT "う、うーん" "いいじゃん！！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_困り);
+		"どうした？<CR>";
+		"反応が悪い<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_おどおど);
+		"ダメなのか…<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"それでは…<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_うっとり);
+		"そうだろう そうだろう～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"まだあるぞ…<CR>";
+	}
+REFWORD <DO> "昼寝" => &word;
+	PLAYANIM('ANIM_えっへん);
+	"題してスノー<$&word>！！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"<$&word>しながらゲレンデを滑走する<$&Gobi>！！<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"その様は見るモノ達を圧倒するはずだ<$&Gobi>！！<CR>";
+	SELECT "ダメだこりゃ" "それはイイ！！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_困り);
+		"うむむ…<CR>";
+		"ダメなのか<$&Gobi>？…<CR>";
+		PLAYANIM('ANIM_あっ);
+		"…む！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_あれれ);
+		"<$&You> もしや<$&Me>の発明を横取りして ";
+		PLAYANIM('ANIM_あせあせ);
+		"先に特許を取ろうとしているのではあるまいな？<CR>";
+		SELECT "そんなことしないって" "実はそうだよ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"そうだな！<CR>";
+			"<$&You>にかぎってそんなことないか～<CR>";
+			SELECT "・・・わかんないけど" "フフフ・・・";
+			PLAYANIM('ANIM_あれれ);
+			"…ム？<CR>";
+			"なにか言ったか<$&Gobi>？<CR>";
+			SELECT "いや、なんにも～" "ハハハ";
+			PLAYANIM('ANIM_気分良);
+			"うむうむ～おかしな<$&You>だ<$&Gobi>！！<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+			PLAYANIM('ANIM_ビックリ);
+			"なんて事だ<$&Gobi>！！<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>の事信じていたのに～<CR>";
+			PLAYANIM('ANIM_怒り);
+			"…でも <$&Me>はまだ負けたわけではない<$&Gobi>！！<CR>";
+			PLAYANIM('ANIM_不機嫌);
+			"特許局にさきについた方が勝ちだ<$&Gobi>！！<CR>";
+			PLAYANIM('ANIM_頭ブンブン);
+			"競争だ<$&Gobi>～！！<CR>";
+			<END_バイバイ怒り>;EXIT;;
+		}
+	CASE 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"うむうむ～<CR>";
+		"<$&You>ならきっとそう言ってくれると思っていた<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"さっそく特許局に特許をとりに行く<$&Gobi>～<CR>";
+		<END_バイバイ得意げ>;EXIT;;
+	}
+}
+TEMPLATE TP_スキー場_05 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>はスノーモービルに乗った事はあるか？<CR>";
+	SELECT "乗ったことあるよー" "乗ったことないなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"そうか！<CR>";
+		"いいな<$&Gobi>！！<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"<$&Me>は乗った事がない<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"ないのか！<CR>";
+		PLAYANIM('ANIM_考え中);
+		"まああまり乗る機会はないか～<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"<$&Me>も乗った事がない<$&Gobi><CR>";
+	}
+REFWORD <VEHICLE> "耕耘機" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"でも <$&Me>はスノー<$&word>には乗った<$&Gobi>～<CR>";
+	SELECT "なんだそりゃ！？" "いいなぁ！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"本当<$&Gobi>～<CR>";
+		"カッコイイ<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_気分良);
+		"うむうむ～<CR>";
+		"うらやましいか～<CR>";
+	}
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&Me>はスノー<$&word>が好きだ<$&Gobi><CR>";
+	PLAYANIM('ANIM_気分良);
+	"スノー<$&word>が雪上をうなりをあげて走っていく姿は ";
+REFWORD <CREATURE> "白くま" => &word;
+	"まるで<$&word>のようで ";
+	"感動的ですらある～<CR>";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_うっとり);
+	"<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"今度 <$&You>を乗せて運転してあげる<$&Gobi>～<CR>";
+	SELECT "それは是非！" "遠慮させていただきます";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うむうむ～<CR>";
+		"楽しみに待っていてくれ～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"遠慮することない<$&Gobi>～<CR>";
+		"楽しい<$&Gobi>～<CR>";
+	}
+	<END_バイバイ得意げ>;EXIT;;
+}
+TEMPLATE TP_スキー場_06 [新通常会話,スキー場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	*[教えて系];
+	"<$&You>はスキーとスノーボードどっちが好きだ<$&Gobi>？<CR>";
+	SELECT "やっぱ、スキー！" "スノボだね！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"そうか スキーが好きなのか！<CR>";
+		PLAYANIM('ANIM_考え中);
+		"ということは <$&You>は横ではなく縦がすきなのか～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_そうそう);
+		"そうかスノーボードか！<CR>";
+		PLAYANIM('ANIM_考え中);
+		"<$&You>は縦ではなく横がイイのだな～<CR>";
+	}
+	SELECT "縦？" "横？";
+	PLAYANIM('ANIM_そうそう);
+	"うむ～<CR>";
+	PLAYANIM('ANIM_普通);
+	"スキーは体を縦に スノーボードは体を横にして滑るではないか～<CR>";
+	SELECT "なるほどね" "まあ、そうだね";
+	PLAYANIM('ANIM_疑問);
+	"<$&Me>の計算では 体を縦にして滑るスキーの方が ";
+	"移動効率的に あっとう的に優位なはず<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_あれれ);
+	"なのに なぜ体を横にして滑りたがる人がいるのか不思議だ<$&Gobi>～<CR>";
+	SELECT "面白いからだよ" "そーいうもんだ";
+	PLAYANIM('ANIM_ビックリ);
+	"そうなのか？<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_疑問);
+	"スピードを出すのが楽しいのではないのか？<CR>";
+	SELECT "楽しめればいいんだよ" "滑れればいいんだよ";
+	PLAYANIM('ANIM_考え中);
+	"そうか～<CR>";
+	"では ";
+REFWORD <DO> "漫才" => &word;
+	PLAYANIM('ANIM_普通);
+	"<$&word>しながら滑ったり ";
+REFWORD <USE> "フライパン" => &word;
+	PLAYANIM('ANIM_照れ);
+	"スノー<$&word>に乗って滑ってもいいのか<$&Gobi>～<CR>";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_ご機嫌);
+	"それは<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	SELECT "そうだね！" "それはどうかと・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"よし！<CR>";
+		"それでは<$&You>！<$&Me>と一緒に ";
+REFWORD <DO> "チュー" => &word;
+		"<$&word>しながら滑る<$&Gobi>～<CR>";
+		<END_バイバイ得意げ>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_あれれ);
+		"ダメなのか？<CR>";
+		PLAYANIM('ANIM_考え中);
+		"うむ～<CR>";
+		"人間の感性というものはおくが深い<$&Gobi>～<CR>";
+		<END_バイバイ悲しい>;EXIT;;
+	}
+}
+TEMPLATE TP_スキー場_07 [新通常会話,スキー場]
+{
+	PLAYANIM('ANIM_困り);
+	"うむむ…<CR>";
+	"ヒドイ目にあった<$&Gobi>…<CR>";
+	SELECT "どうしたの？" "ヒドイ目って？";
+REFWORD <BODY> "光ファイバー" => &word2;
+REFWORD <SICK> "バイオハザード" => &word;
+	PLAYANIM('ANIM_大泣き);
+	"すべって転んで<$&word2>が壊れて <$&word>してしまった<$&Gobi>…<CR>";
+	SELECT "そりゃ災難だったね" "え！大丈夫だったの？";
+	PLAYANIM('ANIM_悲しい);
+	"うむ～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_普通);
+	"なんとか修復したところだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_質問);
+	"ところで <$&You>はどこかにケガをしたコトはあるか？<CR>";
+	SELECT "あるある" "うーん、ないなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_普通);
+		"それは体のドコだ<$&Gobi>？<CR>";
+		*[教えて系];
+		SELECT "おしえる" "おしえない";
+		SWITCH && {
+		CASE 1;
+			&rInputRetryMsg="ケガした場所なのだ"; <input_word_initialize 1>;
+			<単語入力 15>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+			PLAYANIM('ANIM_ビックリ);
+			"<!!>をケガしたのか<$&Gobi>～<CR>";
+			WAITANIM;
+		REFWORD <AD5> "すごく" => &r1;
+		REFWORD <AD2_AND_AD4> "気持ち悪い" => &r2;
+			PLAYANIM('ANIM_あせあせ);
+			"それは<$&r1><$&r2><$&Gobi>～<CR>";
+			PLAYANIM('ANIM_考え中);
+			"ふむふむ～<CR>";
+			"<$&Me>も <!!>だけは壊さないようにしなければ…<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_質問);
+			"…痛かった<$&Gobi>？<CR>";
+			SELECT "メチャメチャ痛かった！" "そうでもなかった";
+			SWITCH && {
+			CASE 1;
+				PLAYANIM('ANIM_考え中);
+				"そうか～<CR>";
+			REFWORD <CREATURE> "タマちゃん" => &word;
+				"まあ狂<$&word>にかまれたと思ってはやく忘れる<$&Gobi>！<CR>";
+			CASE 2;
+				PLAYANIM('ANIM_ビックリ);
+				"おお！<CR>";
+				WAITANIM;
+			REFWORD <AD5> "あからさまに" => &word;
+			REFWORD <AD1_AND_AD3> "賢い" => &word1;
+				PLAYANIM('ANIM_気分良);
+				"<$&You>は<$&word>がまん強い<$&word1>人間だ<$&Gobi>～<CR>";
+			}
+			<END_バイバイ>;EXIT;;
+		CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+		}
+	CASE 2;
+		PLAYANIM('ANIM_ビックリ);
+		"ないのか？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_くすくす笑い);
+		"すごい<$&Gobi>～<CR>";
+REFWORD <AD5> "あからさまに" => &word;
+REFWORD <AD1_AND_AD3> "生暖かい" => &word1;
+		"<$&You>は<$&word><$&word1>星の元に生まれたのだ<$&Gobi>～<CR>";
+		<END_バイバイ>;EXIT;;
+	}
+}
+TEMPLATE TP_スキー場_08 [新通常会話,スキー場]
+{
+	PLAYANIM('ANIM_困り);
+	"むむ…<CR>";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD2_AND_AD4> "気持ち悪い" => &r2;
+	"さっき<$&r1><$&r2>コトがあった<$&Gobi>！<CR>";
+	SELECT "どうしたの？" "なにがあったの？";
+	PLAYANIM('ANIM_普通);
+	"お腹がへったので ";
+REFWORD <CREATURE;USER_INPUT> "皇帝ペンギン" => &word;
+	"レストランに行って <$&word>カレーを注文したのだが…<CR>";
+	PLAYANIM('ANIM_不機嫌);
+	"値段が1500円もした上に ";
+REFWORD <AD2_AND_AD4> "気持ち悪い" => &r2;
+	PLAYANIM('ANIM_怒り);
+	"それはもう<$&r2>味だった<$&Gobi>！<CR>";
+	SELECT "ハハハ、スキー場だからね～" "うえー、そうなんだ";
+REFWORD <AD1_AND_AD3> "心ときめく" => &word;
+	PLAYANIM('ANIM_不機嫌);
+	"うむ～<CR>";
+	"くちなおしに <$&word>食べ物が食べたい<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_疑問);
+	"ところで <$&You>は今なにか食べたいものがあるか？<CR>";
+	PLAYANIM('ANIM_質問);
+	"教えて欲しい<$&Gobi>～<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="今食べたいモノなのだ"; <input_word_initialize 1>;
+		<単語入力 4>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?WANT>;
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		<パラメータセットPetYes &?WANT>;
+		<パラメータセットPetYes &?TOKIMEKI>;
+		PLAYANIM('ANIM_そうそう);
+		"そうか～ <!!>を食べたいか～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"たしかにウマそうだ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_うっとり);
+		"うむうむ～<CR>";
+		"<$&Me>も食べたくなってきた<$&Gobi>！<CR>";
+REFWORD <DRINK,PET_LIKEyes> "せきゆ" => &word;
+		PLAYANIM('ANIM_気分良);
+		"<$&word>でさらに煮込んで ";
+REFWORD <USE;USER_INPUT> "たわし" => &word2;
+		"<$&word2>でダシをとると ";
+		PLAYANIM('ANIM_ご機嫌);
+		"もっとウマそうだ<$&Gobi>！！<CR>";
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"…ヨシ！<$&Me>と一緒に今から食べにいく<$&Gobi>!<CR>";
+		SELECT "よーし、いくか！" "それはイヤダー";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_大笑い);
+			"よーし！<CR>";
+	REFWORD <PHRASE> "バスロマン" => &word;
+			"レッツ！！<$&word>！！<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"どうした？<CR>";
+			"食べたかったのではないのか？<CR>";
+	REFWORD <AD2_AND_AD4> "きまぐれ" => &r2;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>は<$&r2><$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_スキー場_11 [終了会話,スキー場]
+{
+	PLAYANIM('ANIM_気分良);
+	"うむ～<CR>";
+REFWORD <AD5> "すごく" => &word;
+	"今日は スキーもリフトも<CR><$&word>たんのうできた<$&Gobi>～<CR>";
+	SELECT "よかったねぇ" "うんうん";
+	PLAYANIM('ANIM_疑問);
+	"<$&You>も<CR>たんのうしたか～？<CR>";
+	SELECT "たんのうしたよー！" "かなりね";
+	PLAYANIM('ANIM_ご機嫌);
+	"そうか～<CR>";
+	PLAYANIM('ANIM_じゃあね2);
+	"では そろそろ帰るとする<CR><$&Gobi>～<CR>";
+}
+TEMPLATE TP_山小屋_00 [導入会話,山小屋]
+{
+	PLAYANIM('ANIM_そうそう);
+	"うむ～<CR>";
+	"<$&You>～<CR>";
+	PLAYANIM('ANIM_質問);
+	"この山小屋 なかなかいい建物だと思わないか<$&Gobi>？<CR>";
+	SELECT "立派な山小屋だね" "そうかな・・・？";
+	PLAYANIM('ANIM_得意げ);
+	"……よし、決めた<$&Gobi>！<CR>";
+	SELECT "え？なにを？" "決めた？";
+	PLAYANIM('ANIM_考え中);
+	"<$&Me>は この雪山で いろいろ実験をしたいと思っていたのだが…<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"この山小屋を <$&Me>の科学雪研究所にする<$&Gobi>～<CR>";
+	SELECT "え～！？" "科学雪研究所？";
+	PLAYANIM('ANIM_困り);
+	"まあ、今すぐにはムリだが～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"いつかきっとする<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"だから 今日は予行演習なのだ<$&Gobi>～<CR>";
+}
+TEMPLATE TP_山小屋_01 [新通常会話,山小屋]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_疑問);
+	*[教えて系];
+	"雪女という人間がいると 聞いたのだが…<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>は知っているか<$&Gobi>？<CR>";
+	SELECT "知ってるよー" "知らないなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"おお さすが<$&You>！<CR>";
+		PLAYANIM('ANIM_質問);
+		"それは雪でできた女なのか？<CR>";
+		SELECT "うん、そうだよ" "違う違う！";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"そうか<$&Gobi>！<CR>";
+REFWORD <USE;USER_INPUT> "くるま" => &word;
+			PLAYANIM('ANIM_うっとり);
+			"ということは 雪だるまや雪<$&word>と同じなのか<$&Gobi>！<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あせあせ);
+			"違うのか<CR>";
+			"じゃあなんなのだ<$&Gobi>？<CR>";
+			SELECT "幽霊かな？" "妖怪だよ";
+			SWITCH && {
+			CASE 1;
+				PLAYANIM('ANIM_ビックリ);
+				"幽霊<$&Gobi>？<CR>";
+				WAITANIM;
+			CASE 2;
+				PLAYANIM('ANIM_ビックリ);
+				"妖怪<$&Gobi>？<CR>";
+				WAITANIM;
+			}
+			PLAYANIM('ANIM_困り);
+			"それは科学で証明できてない分野のモノだ<$&Gobi>！<CR>";
+		}
+		PLAYANIM('ANIM_考え中);
+		"むむー<CR>";
+		"新たな研究対象<$&Gobi>～<CR>";
+		<END_バイバイ研究>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_悲しい);
+		"知らないか…<CR>";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+		PLAYANIM('ANIM_考え中);
+		"どうも <$&r1><$&r2>と聞いたのだが…<CR>";
+		PLAYANIM('ANIM_普通);
+		"是非研究対象にしたかった<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_疑問);
+		"どこに言ったら会えるのだろうか…<CR>";
+		PLAYANIM('ANIM_考え中);
+		"一度会ってみたいものだ<$&Gobi>～<CR>";
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_山小屋_02 [新通常会話,山小屋]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_疑問);
+	*[教えて系];
+	"雪男には惚れるなよと聞いたのだが そうなのか<$&Gobi>？<CR>";
+	SELECT "そりゃ山男だ" "うん、惚れたらダメだよ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あれれ);
+		"山男？<CR>";
+		PLAYANIM('ANIM_疑問);
+		"山男と雪男は違うのか<$&Gobi>？<CR>";
+		SELECT "うーん、似たようなモンかな" "うん、全然違うよ";
+		PLAYANIM('ANIM_質問);
+		"そうなのか<CR>";
+REFWORD <CREATURE> "ねずみ" => &word;
+		PLAYANIM('ANIM_疑問);
+		"ならば山男と<$&word>男は違うのか<$&Gobi>？<CR>";
+		SELECT "わけわからん～" "うーん、全然違うよ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_質問);
+			"なんだ <$&You>にはわからないのか<$&Gobi>？<CR>";
+			PLAYANIM('ANIM_得意げ);
+			"うむー<CR>";
+			"よしそれでは <$&Me>が解明してみせる<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あれれ);
+			"違うのか<CR>";
+			PLAYANIM('ANIM_困り);
+			"難しいモノだな<CR>";
+			PLAYANIM('ANIM_考え中);
+			"うむー…決めた<$&Gobi>！<CR>";
+		}
+		PLAYANIM('ANIM_得意げ);
+		"次の研究は「山男雪男<$&word>男との違い」に決定だ<$&Gobi>～<CR>";
+		<END_バイバイ研究>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_ビックリ);
+		"そうなのか？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_あれれ);
+		"危険なのか？<CR>";
+		PLAYANIM('ANIM_疑問);
+		"雪女にも惚れてはいけないのか<$&Gobi>？<CR>";
+		SELECT "雪女はいいよ" "うんダメだよ";
+		PLAYANIM('ANIM_困り);
+		"そうなのか…難しい<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_あせあせ);
+		"やはり恋愛問題は<$&Me>には考えるだけムダのようだ<$&Gobi>…<CR>";
+		<END_バイバイ悲しい>;EXIT;;
+	}
+}
+TEMPLATE TP_山小屋_03 [新通常会話,山小屋]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_疑問);
+	*[教えて系];
+	"雪で作っただるまを雪だるまと言うのなら…<CR>";
+REFWORD <TT2_OBJ3> "くるま" => &word;
+	"雪で作った<$&word>は雪<$&word>なのか<$&Gobi>？<CR>";
+	SELECT "う、うん、そうだよ" "それはどうかな";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"やはり！！<CR>";
+REFWORD <FOOD> "ごはん" => &word;
+		PLAYANIM('ANIM_質問);
+		"では 雪でできた<$&word>は雪<$&word>か！<CR>";
+		SELECT "まあ、そうだね" "それはどうかな？";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_あっ);
+			"そうか<$&Gobi>…<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_くすくす笑い);
+			"フフ…法則を見つけた<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あれれ);
+			"それは違うのか？<CR>";
+			PLAYANIM('ANIM_考え中);
+			"興味深い<$&Gobi>…<CR>";
+		}
+	CASE 2;
+		PLAYANIM('ANIM_あれれ);
+		"そうではないのか？<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"おかしい<$&Gobi>～？<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_疑問);
+	"では <$&Me>はロボットだが ";
+	PLAYANIM('ANIM_普通);
+	"雪でロボットを作れば ";
+	PLAYANIM('ANIM_質問);
+	"雪ロボットができるか？<CR>";
+	SELECT "できるできる" "いや、できないな";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"そうか…<CR>";
+		"ということは <$&Me>の体を雪に替えれば ";
+		PLAYANIM('ANIM_気分良);
+		"雪<$&Me>も可能だということ<$&Gobi>！？<CR>";
+		SELECT "ガンバリしだい" "そうかもね";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+		PLAYANIM('ANIM_得意げ);
+		"おお～ <$&r1><$&r2><$&Gobi>～&heart<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_悲しい);
+		"できないのか…<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"しかし 不可能に挑戦するのも科学だ<$&Gobi>～<CR>";
+	}
+	PLAYANIM('ANIM_気分良);
+	"次の研究課題がきまった<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"雪<$&Me>を作る<$&Gobi>ー！！<CR>";
+	PLAYANIM('ANIM_照れ);
+	"ああ、雪でできた<$&Me>…<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"見てみたい<$&Gobi>～&heart<CR>";
+	<END_バイバイ研究>;EXIT;;
+}
+TEMPLATE TP_山小屋_04 [新通常会話,山小屋]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_普通);
+	"<$&You>大声で「ヤッホー！！」と叫んでみる<$&Gobi>～<CR>";
+	SELECT "え？うん、ヤァッホォーー！！！！" "えー、いやだよ";
+	SWITCH && {
+	CASE 1;
+		PAUSE(1);
+		PLAYANIM('ANIM_困り);
+		"…うーむ、起きない<$&Gobi>…<CR>";
+		SELECT "うん？どうしたの？" "なにが起きないって？";
+		PLAYANIM('ANIM_考え中);
+		"大声を出すと 雪崩というモノがおきると聞いたので実験したのだが…<CR>";
+	CASE 2;
+		PAUSE(1);
+		PLAYANIM('ANIM_悲しい);
+		"うーむ、残念<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_考え中);
+		"大声を出すと 雪崩がおきると聞いたので実験したかったのだが…<CR>";
+	}
+	SELECT "バ、バッカヤロー！！" "そんな実験しなくていいの！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あれれ);
+		"むむ！なぜ怒る<$&Gobi>？<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あれれ);
+		"む？なぜダメなのだ<$&Gobi>？<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_普通);
+	"<$&Me>は一度みてみたいのだ<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>は雪崩を見たことあるのか<$&Gobi>？<CR>";
+	SELECT "いや、そりゃないけど" "実はある";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"では みてみたいではないか<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"さあ、ヤッホ～<$&Gobi>～！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_ビックリ);
+		"あるのか！？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_そうそう);
+		"じゃあ <$&Me>もみてみたいのだ<$&Gobi>～<CR>";
+	}
+	SELECT "やめれーー！！！！" "みなくてイイ";
+	PLAYANIM('ANIM_おろおろ);
+	"むむー、そこまでいうなら実験は中止する<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_悲しい);
+	"残念、見たかった<$&Gobi>…<CR>";
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_山小屋_05 [新通常会話,山小屋]
+{
+	PLAYANIM('ANIM_困り);
+	"うううむ、<CR>";
+	"おかしい<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_あせあせ);
+	"どうしたというのだ<$&Gobi>…<CR>";
+	SELECT "どうしたの？" "調子悪いの？";
+	PLAYANIM('ANIM_困り);
+	"うむ ここに来てからというもの…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_おろおろ);
+	"なぜか たまに動けなくなる事がある<$&Gobi>…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_あれれ);
+	"なぜだ<$&Gobi>…？<CR>";
+	SELECT "そりゃ大変だ！" "壊れた？";
+	PLAYANIM('ANIM_あっ);
+	"…は！<CR>";
+	WAITANIM;
+REFWORD <SICK> "金縛り" => &word;
+	PLAYANIM('ANIM_普通);
+	"もしや これが<&word>というものなのか？<CR>";
+	SELECT "違うだろー" "そうに違いない";
+	PLAYANIM('ANIM_おろおろ);
+	"<$&Me>も<&word>になるとは驚き<$&Gobi>！<CR>";
+	SELECT "凍ってるだけじゃない？" "暖かいところに戻ろうか";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_不機嫌);
+		"そんなコトはない<$&Gobi>！<CR>";
+		"<$&Me>のような超高性能ロボットなら ";
+		PLAYANIM('ANIM_眠い);
+		"この程度の寒さなぞ…<CR>";
+		PLAYANIM('ANIM_あっ);
+		"なんの…問…題も…な…<$&Gobi>…<CR>";
+		WAITANIM;
+		"…………<CR>";
+		"…………<CR>";
+		PAUSE(1);
+		"…………む？<CR>";
+		PLAYANIM('ANIM_あれれ);
+		"いま <$&Me>止まってた<$&Gobi>？<CR>";
+		SELECT "うん、止まってた" "気のせいじゃない？";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_おどおど);
+			"…………気のせい<$&Gobi><CR>";
+		CASE 2;
+			PLAYANIM('ANIM_そうそう);
+			"そうだろうそうだろう<CR>";
+			PLAYANIM('ANIM_眠い);
+			"気のせい<$&Gobi>…<CR>";
+		}
+	CASE 2;
+		PLAYANIM('ANIM_気分良);
+		"うむ…<$&You>は優しい<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"<$&Me>は涙が出そう<$&Gobi><CR>";
+		PLAYANIM('ANIM_眠い);
+		"でも <$&Me>は涙はでない<$&Gobi>…<CR>";
+		"ロボットだからマシンだから…<CR>";
+	}
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_山小屋_06 [新通常会話,山小屋]
+{
+	<START_登場>;
+REFWORD <DO> "スキー" => &word;
+	PLAYANIM('ANIM_そうそう);
+	"火力発電 水力発電 原子力発電 <$&word>力発電…<CR>";
+	PLAYANIM('ANIM_普通);
+	"人類はさまざまな発電を開発してきた<$&Gobi>…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_気分良);
+	"ここで <$&Me>はあらたな発電をひらめいた<$&Gobi>！<CR>";
+	SELECT "おお、すごいね！" "どんなの？";
+	PLAYANIM('ANIM_得意げ);
+	"それは…雪力発電<$&Gobi>！！<CR>";
+	SELECT "雪力発電？" "雪をつかうの？";
+	PLAYANIM('ANIM_えっへん);
+	"雪の力を使う<$&Gobi>！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌);
+	"広大に ふりつもる雪！<CR>";
+	"これらを使わない手はない<$&Gobi>～<CR>";
+	SELECT "どうやるの？" "そんなことできるの？";
+REFWORD <USE> "歯車" => &word;
+	PLAYANIM('ANIM_気分良);
+	"説明する<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"雪がつもっている場所で人工的に雪崩をおこし ";
+	"その衝撃を力として<$&word>を回して発電する<$&Gobi>！<CR>";
+	SELECT "どうやって雪崩を起こすの？" "そりゃムリなんじゃない？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"うむうむ～<CR>";
+		"いい質問だ<$&Gobi>～<CR>";
+REFWORD <TT2_OBJ4> "ヒバゴン" => &word1;
+REFWORD <DO> "運動会" => &word2;
+		PLAYANIM('ANIM_ご機嫌);
+		"１２８匹の<$&word1>に <$&word2>させる<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"これで 雪崩をおこす事が可能なはず<$&Gobi>～<CR>";
+		SELECT "そいつぁスゴイ！" "危ないなぁ！";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_くすくす笑い);
+			"フフフ…<CR>";
+REFWORD <HUMAN,FAMOUS;USER_INPUT> "田中耕一" => &word;
+			"これはきっと<$&word>物理化学賞ものだ<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_気分良);
+			"大丈夫～<CR>";
+			PLAYANIM('ANIM_考え中);
+			"まあどれくらいの大きさの雪崩がおきるか ";
+REFWORD <SICK> "風邪" => &word;
+			"予測不能なところがタマに<$&word>だが…<CR>";
+			PLAYANIM('ANIM_そうそう);
+			"たいしたコトはない<$&Gobi>！<CR>";
+		}
+		PLAYANIM('ANIM_得意げ);
+		"というわけで さっそく実験してみる<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_怒り);
+		"そんなことない<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_不機嫌);
+		"理論的には可能～<CR>";
+	}
+	SELECT "じゃ、そういうことで！" "・・・";
+	PAUSE(1);
+	PLAYANIM('ANIM_あせあせ);
+	"………むむ？<$&You>！何処に行く！？<CR>";
+	PLAYANIM('ANIM_不機嫌);
+	"話はまだ終わってない<$&Gobi>～！<CR>";
+}
+TEMPLATE TP_山小屋_07 [新通常会話,山小屋]
+{
+	;
+	<START_登場>;
+	*[教えて系];
+	PLAYANIM('ANIM_そうそう);
+	"雪国の生き物の中には きびしい冬を越すために ";
+	PLAYANIM('ANIM_考え中);
+	"冬眠するものがいると聞いた<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_疑問);
+	"どんな生き物が冬眠するのだ？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="冬眠する生き物なのだ"; <input_word_initialize 1>;
+		<単語入力 3>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		PLAYANIM('ANIM_ビックリ);
+		"<!!>が冬眠するとは～！<CR>";
+		WAITANIM;
+REFWORD <FOOD> "ごはん" => &word;
+		PLAYANIM('ANIM_疑問);
+		"<$&word>も食べずに眠り続けるとは どういった体構造をしているのだ<$&Gobi>～？<CR>";
+		PLAYANIM('ANIM_気分良);
+		"興味がわいてきた<$&Gobi>～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_質問);
+		"ときに <$&You>は冬眠しないのか？<CR>";
+		SELECT "たまにするよ" "しないなぁ～";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ビックリ);
+			"するのか？<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_あれれ);
+			"知らなかった<$&Gobi>！？<CR>";
+			PLAYANIM('ANIM_考え中);
+			"むむ～ 今度する時は<$&Me>もさそって欲しい<$&Gobi><CR>";
+			SELECT "いいよ！" "やーだーよー";
+			SWITCH && {
+			CASE 1;
+				PLAYANIM('ANIM_あっ);
+				"おお！そうか！<CR>";
+				WAITANIM;
+				PLAYANIM('ANIM_困り);
+				"しかし <$&Me>には食べ物を貯蔵する機能がない<$&Gobi>…<CR>";
+				PLAYANIM('ANIM_考え中);
+				"冬眠するまでに改造しなければ…<CR>";
+				PLAYANIM('ANIM_気分良);
+				"待っていてくれ<$&Gobi>！<CR>";
+				<END_バイバイ>;EXIT;;
+			CASE 2;
+				PLAYANIM('ANIM_困り);
+				"ダメなのか？<CR>";
+				PLAYANIM('ANIM_悲しい);
+				"冬眠のナゾをとくせっかくのチャンスが…<CR>";
+REFWORD <AD2_AND_AD4> "せつない" => &word;
+				PLAYANIM('ANIM_泣き);
+				"<$&You>は氷のように<$&word><$&Gobi>…<CR>";
+				<END_バイバイ悲しい>;EXIT;;
+			}
+		CASE 2;
+			PLAYANIM('ANIM_そうそう);
+			"<$&You>は食いしん坊だからムリか<$&Gobi>～<CR>";
+			<END_バイバイ得意げ>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_山小屋_08 [新通常会話,山小屋]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"人間はさむい時には鍋をたべるそうだが ";
+	PLAYANIM('ANIM_質問);
+	"<$&You>は鍋が好きか<$&Gobi>？<CR>";
+	SELECT "大好き！冬は鍋だね！" "あんま好きじゃないカナ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"そうか～<CR>";
+		PLAYANIM('ANIM_疑問);
+		"<$&You>は何を入れた鍋が好きなのだ<$&Gobi>？<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_困り);
+		"そうか…<CR>";
+		PLAYANIM('ANIM_疑問);
+		"それでは 鍋に何をいれれば好きになれそうか 教えてくれないか<$&Gobi>？<CR>";
+	}
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="鍋に入れるものなのだ"; <input_word_initialize 1>;
+		<単語入力 4>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?WANT>;
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		PLAYANIM('ANIM_ご機嫌);
+		"<!!>をいれた鍋はウマイのか<$&Gobi>～！<CR>";
+		PLAYANIM('ANIM_ワクワク);
+		"よし帰ったら ";
+		PLAYANIM('ANIM_気分良);
+		"<!!>鍋をする<$&Gobi>～<CR>";
+REFWORD <FOOD,PET_LIKEyes> "＋ドライバー" => &word;
+		PLAYANIM('ANIM_うっとり);
+		"<$&Me>の好きな<$&word>もいれて ";
+REFWORD <DRINK,PET_LIKEyes> "石油" => &word;
+		PLAYANIM('ANIM_くすくす笑い);
+		"<$&word>をダシにいれて ";
+		"煮込む<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_えっへん);
+		"うまそうだ<$&Gobi>～<CR>";
+		WAITANIM;
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+		PLAYANIM('ANIM_うっとり2);
+		"<$&r1><$&r2><$&Gobi>～&heart<CR>";
+		<END_バイバイ得意げ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_山小屋_11 [終了会話,山小屋]
+{
+	PLAYANIM('ANIM_あれれ);
+	"…むむ？<CR>";
+	SELECT "ん？" "なに？";
+	PLAYANIM('ANIM_あせあせ);
+	"<$&Me>の体内温度が かなり下がっている<$&Gobi>…<CR>";
+	SELECT "大丈夫？" "あらあら";
+	PLAYANIM('ANIM_困り);
+	"これ以上下がると動けなくなる<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_おどおど);
+	"温泉に入って 回復させなければ…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_おろおろ);
+	"…と、いうわけで そろそろ帰る<$&Gobi>～<CR>";
+}
+TEMPLATE TP_温泉泉質_00 [導入会話,温泉泉質]
+{
+	PLAYANIM('ANIM_気分良);
+	"おお～<CR>";
+	"なかなか素晴らしい温泉だ<$&Gobi>～<CR>";
+	SELECT "いい温泉だね～" "気持ちよさそー！";
+	PLAYANIM('ANIM_考え中);
+	"うむ～<CR>";
+	"<$&Me>は 今日この温泉の調査をする<$&Gobi>～<CR>";
+	SELECT "温泉の調査？" "効能とか調べるの？";
+	PLAYANIM('ANIM_気分良);
+	"そうだ<$&Gobi>～<CR>";
+	"この温泉の秘密をいろいろ探る<$&Gobi>～<CR>";
+	SELECT "秘密？それはいいね！" "おもしろそう～！";
+	PLAYANIM('ANIM_得意げ);
+	"うむうむ～<CR>";
+	"結果がでるまで楽しみにしていてくれ～<CR>";
+}
+TEMPLATE TP_温泉泉質_01 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"ところで <$&You>は温泉の定義というものを知っているか？<CR>";
+	SELECT "お湯がわいたら温泉じゃないの？" "えー、知らないなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_普通);
+		"まあそうなのだが<CR>";
+		"定義がある<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_そうそう);
+		"うむ～<CR>";
+		"じゃあ<$&You>に教えてあげる<$&Gobi><CR>";
+	}
+	PLAYANIM('ANIM_得意げ);
+	"まず「２５度以上でわき出している」か！<CR>";
+	"または「さだめられた成分が規定量以上」か！<CR>";
+	"の二つ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"どちらか一つみたしていれば 温泉と定義される<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"だから 冷たくても成分がちゃんと入ってたらいいんだ<$&Gobi>～<CR>";
+	SELECT "へぇ～そうなんだ" "知らなかった～";
+	PLAYANIM('ANIM_普通);
+	"うむうむ～<CR>";
+	PLAYANIM('ANIM_考え中);
+	"よって ";
+REFWORD <DRINK,PET_LIKEno;USER_INPUT> "牛乳" => &word;
+	"いくら<$&word>がわき出しているとしても ";
+	PLAYANIM('ANIM_あせあせ);
+	"温泉とは呼べない<$&Gobi>～<CR>";
+	SELECT "そりゃそうだ！" "でも２５度以上ならいいのでは？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_普通);
+		"うむ～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_あっ);
+		"…は！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_おろおろ);
+		"<$&Me>は昔 ";
+REFWORD <DRINK,PET_LIKEyes> "石油" => &word;
+		"<$&word>温泉というものに入ったのだが ";
+		PLAYANIM('ANIM_おどおど);
+		"あれは温泉ではなかったのかも！？<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_怒り);
+		"<$&You>もインチキ温泉には気をつける<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あっ);
+		"む！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_そうそう);
+		"…するどいな<$&You><CR>";
+		PLAYANIM('ANIM_考え中);
+		"そうか…この定義ではそういうことになる<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"ということは…<CR>";
+REFWORD <DRINK,PET_LIKEyes> "ガソリン" => &word;
+REFWORD <DRINK> "とんこつしょうゆ" => &word2;
+		"世の中には <$&word>温泉や <$&word2>温泉もあるのか！<CR>";
+		PLAYANIM('ANIM_うっとり);
+		"ゼヒ入ってみたい<$&Gobi>～<CR>";
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_02 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は泉質の種類について知っているか？<CR>";
+	SELECT "よく知らないなぁ" "少しは・・・";
+	PLAYANIM('ANIM_得意げ);
+	"うむ～<CR>";
+	"では 少し説明する<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_普通);
+	"泉質名は温泉水にふくまれる成分のちがいで区別される<$&Gobi>～<CR>";
+REFWORD <FOOD;USER_INPUT> "ごはん" => &word;
+	PLAYANIM('ANIM_気分良);
+	"単純泉や食塩泉や<$&word>泉などいろいろある<$&Gobi>～<CR>";
+	SELECT "ふーん、いろいろあるんだ" "へぇ～、そんなのがあるんだ～";
+	PLAYANIM('ANIM_そうそう);
+	"泉質名はたびたび改正されているのだが～<CR>";
+	PLAYANIM('ANIM_普通);
+	"１９７９年の改正で ";
+	"従来あった泉質名を旧泉質名とし ";
+	"あらたに新泉質名が定められた<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_気分良);
+	"…だが 新泉質名は化学成分をそのまましるしているので ";
+	"一般的には旧泉質名のほうが親しまれている<$&Gobi>！<CR>";
+	SELECT "は～、全然知らなかった～" "初めて知ったよ";
+	PLAYANIM('ANIM_えっへん);
+	"うむうむ～<CR>";
+	WAITANIM;
+REFWORD <DRINK> "とんこつしょうゆ" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"また 温泉は温度や水素イオン濃度や<$&word>の含有率";
+	"なんかによっても分類できる<$&Gobi>！<CR>";
+	SELECT "すごい！詳しいね！" "・・・本当？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_くすくす笑い);
+		"フフフ…<CR>";
+		"<$&Me>の知識のふかさを痛感したか～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_不機嫌);
+		"本当だ！<$&Gobi><CR>";
+		"この前調べたばかりだからまちがいない<$&Gobi>！<CR>";
+	}
+REFWORD <PLACE,地名AND国> "永田町" => &word;
+REFWORD <PLACE;USER_INPUT> "国会議事堂" => &word2;
+	PLAYANIM('ANIM_そうそう);
+	"ちなみに<$&word>にある<$&word2>温泉は ";
+	&i = rand(11);
+	SWITCH &i {
+	CASE 0; &r = "単純泉";
+	CASE 1; &r = "炭酸泉";
+	CASE 2; &r = "重炭酸土類泉";
+	CASE 3; &r = "重曹泉";
+	CASE 4; &r = "食塩泉";
+	CASE 5; &r = "硫酸塩泉";
+	CASE 6; &r = "鉄泉";
+	CASE 7; &r = "明ばん泉";
+	CASE 8; &r = "酸性泉";
+	CASE 9; &r = "硫黄泉";
+	CASE 10; &r = "放射能泉";
+	}
+	"<$&r>として有名だ<$&Gobi>！<CR>";
+REFWORD <DO> "改革" => &word;
+	PLAYANIM('ANIM_うっとり);
+	"通称<$&word>の湯とも呼ばれている<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"一度入ってみたいモノだ<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_03 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_考え中);
+	"うむ～<CR>";
+	"この温泉はなかなかよいものだ<$&Gobi>～<CR>";
+	SELECT "どんな泉質だった？" "効能はどんなの？";
+	PLAYANIM('ANIM_普通);
+	"もう少しで調査が終わるからちょっと待つ<$&Gobi>～<CR>";
+	"…………………<CR>";
+	PAUSE(2);
+	PLAYANIM('ANIM_気分良);
+	"………でた<$&Gobi>！<CR>";
+	SELECT "で、結果は？" "それで？それで？";
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～<CR>";
+	"この温泉には<CR>";
+	&i = rand(5) + 2;
+REFWORD <USE> "電池" => &word;
+	SWITCH rand(2) {
+	CASE 0;
+		"炭酸<$&word>イオンが多量にふくまれている上に ";
+	CASE 1;
+		"マグネシウム<$&word>イオンが多量にふくまれている上に ";
+	}
+REFWORD <FOOD> "チョコレート" => &word;
+	SWITCH rand(2) {
+	CASE 0;
+		PLAYANIM('ANIM_得意げ);
+		"二酸化<$&word>が<$&i>mg検出された<$&Gobi>！<CR>";
+	CASE 1;
+		PLAYANIM('ANIM_得意げ);
+		"<$&word>硫黄が<$&i>mg検出された<$&Gobi>！<CR>";
+	}
+	SELECT "ということは？" "どういうこと？";
+REFWORD <DRINK> "灯油" => &word;
+	SWITCH rand(3) {
+	CASE 0;
+		&r = "硫酸<$&word>泉";
+	CASE 1;
+		&r = "炭酸<$&word>泉";
+	CASE 2;
+		&r = "<$&word>性泉";
+	}
+	PLAYANIM('ANIM_気分良);
+	"この温泉の泉質は<$&r>だ<$&Gobi>！！<CR>";
+	SELECT "ほー、そうなんだ" "それ、ホント～？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"うむうむ～<CR>";
+		"検査結果がそうだといっている<$&Gobi><CR>";
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"うむ～<CR>";
+		"検査結果はうそをつかない<$&Gobi><CR>";
+	}
+	PAUSE(1);
+REFWORD <SICK;USER_INPUT> "二日酔い" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"効能はリュウマチや<$&word>等に効く<$&Gobi>～<CR>";
+	&i_name = get_word_input_master_name;
+	&m_name = master_name;
+	IF &i_name != "" AND &i_name != &m_name {
+		"…ちなみに <$&i_name>は <$&word>を この温泉で直したらしい～<CR>";
+		SELECT "へぇ～" "ほんとに？";
+	}
+REFWORD <SICK> "イボ痔" => &word;
+	PLAYANIM('ANIM_普通);
+	"<$&You>は たしか<$&word>だったなー<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"<$&word>にも効く<$&Gobi>～<CR>";
+	SELECT "それはうれしい～" "うそつけー";
+	PLAYANIM('ANIM_気分良);
+	"うむうむ～<CR>";
+	"本当だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ためしに温泉に入ってみればわかる<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_04 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"<$&Me>は いまこの温泉の水素イオン濃度を計っている<$&Gobi>～<CR>";
+	SELECT "へー、なにそれ？" "なにがわかるの？";
+	PLAYANIM('ANIM_得意げ);
+	"酸性かアルカリ性かわかる<$&Gobi><CR>";
+	"肌ざわりの目安とかがわかるんだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_考え中);
+	"まあ<$&Me>にはよくわからないのだが～<CR>";
+	SELECT "ふーん、結果は？" "で、どうだった？";
+	PLAYANIM('ANIM_そうそう);
+	"うむ～<CR>";
+	&i = rand(12);
+	"結果は…ペーハー<&i>だ<$&Gobi>！<CR>";
+	IF &i<2 { &word = "強酸性"; }
+	IF &i>=2 AND &i<3 { &word = "酸性"; }
+	IF &i>=3 AND &i<6 { &word = "弱酸性"; }
+	IF &i>=6 AND &i<7 { &word = "中性"; }
+	IF &i>=7 AND &i<9 { &word = "弱アルカリ性"; }
+	IF &i>=9 AND &i<10 { &word = "アルカリ性"; }
+	IF &i>=10 { &word = "強アルカリ性"; }
+	PLAYANIM('ANIM_ご機嫌);
+	"ということは <$&word>泉だ<$&Gobi>～<CR>";
+	SELECT "そうなんだ～" "そうだと思ったよ";
+REFWORD <AD1_AND_AD3> "かわいい" => &word;
+	PLAYANIM('ANIM_普通);
+	"ちなみに酸性は肌に<$&word><$&Gobi>～<CR>";
+REFWORD <AD2_AND_AD4> "怪しい" => &word;
+	PLAYANIM('ANIM_そうそう);
+	"アルカリ性は肌に<$&word><$&Gobi>～<CR>";
+	SELECT "本当？" "うそーん";
+	PLAYANIM('ANIM_あれれ);
+	"本当だ<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_普通);
+	"またこの温泉はのんでも体にいい<$&Gobi><CR>";
+	SELECT "温泉を飲むの！？" "え！？飲めるの？";
+	PLAYANIM('ANIM_ご機嫌);
+	"温泉はのんで効能があるものも多い<$&Gobi>～<CR>";
+	SELECT "へぇ～、知らなかった" "この温泉を飲むとどうなるの？";
+	PLAYANIM('ANIM_そうそう);
+	"うむうむ～<CR>";
+REFWORD <FORMAN_MINUS;USER_INPUT> "アホウ" => &word;
+REFWORD <FORMAN_PLUS> "しょうじき者" => &word2;
+	"この温泉はのむと<$&word>が<$&word2>になる効果がある<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_05 [新通常会話,温泉泉質]
+{
+	PLAYANIM('ANIM_そうそう);
+	*[そうそう系];
+	"この前風呂がたくさんある温泉にいってきた<$&Gobi>～<CR>";
+REFWORD <DRINK> "コーラ" => &word;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"泡風呂や<$&word>風呂とかイロイロあった<$&Gobi>～<CR>";
+	SELECT "そういうトコ多いよね" "どんな風呂に入ったの？";
+	PLAYANIM('ANIM_普通);
+	"うむうむ～<CR>";
+	"いろいろ入ったが ";
+	PLAYANIM('ANIM_おどおど);
+	"電気風呂が <$&Me>にはとてもカルチャーショックだった<$&Gobi>！<CR>";
+	SELECT "まさにショック？" "電気ショックだった？";
+	PLAYANIM('ANIM_得意げ);
+	"電気風呂のおかげで ";
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&Me>の体内電導効率はひやく的に向上した<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"やはり温泉はスゴイ<$&Gobi>～<CR>";
+	SELECT "それはよかったね" "そんなに効いたんだ";
+	PLAYANIM('ANIM_そうそう);
+	"うむうむ～<CR>";
+	"そこで ここの温泉で実験をおこなって ";
+	PLAYANIM('ANIM_ご機嫌);
+	"あたらしい風呂を開発しようと思っている<$&Gobi><CR>";
+	SELECT "へー、どんなの？" "新しいお風呂？";
+REFWORD <USE> "スピーカー" => &word;
+REFWORD <DRINK> "ママレモン" => &word2;
+	PLAYANIM('ANIM_得意げ);
+	"温泉に<$&word>をつけてお湯に<$&word2>をまぜる<$&Gobi>～<CR>";
+	SELECT "それはスゴイ！" "えええ～！？";
+REFWORD <AD1> "美しい" => &word;
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&word>肌ざわりと香りで ";
+REFWORD <AD3> "天にも登るような" => &word;
+	PLAYANIM('ANIM_うっとり);
+	"はいる人は<$&word>気分を味わえる<$&Gobi>！！<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&You>もゼヒためして欲しい<$&Gobi>～<CR>";
+	<END_バイバイ得意げ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_06 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	*[教えて系];
+	PLAYANIM('ANIM_考え中);
+	"気になっていたのだが～<CR>";
+	PLAYANIM('ANIM_疑問);
+	"人間は なぜ風呂に男女わけてはいるのだ<$&Gobi>？<CR>";
+	SELECT "いや、それは・・・" "いい質問だ！";
+	PLAYANIM('ANIM_あせあせ);
+	"２つも同じ風呂を作っても無駄ではないか～<CR>";
+	PLAYANIM('ANIM_疑問);
+	"なぜ一緒に入らない<$&Gobi>？<CR>";
+	SELECT "一緒に入るところもあるよ" "恥ずかしいんだよ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あれれ);
+		"そうなのか～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_疑問);
+		"では 全てそうすればいいではないか～<CR>";
+		SELECT "まったくその通り！" "そうもいかないの！";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_考え中);
+			"うむうむ～<CR>";
+			"<$&You>と<$&Me>は意見があう<$&Gobi>～<CR>";
+			PLAYANIM('ANIM_得意げ);
+			"ではさっそくここの温泉の垣根をこわしにいく<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"ダメなのか～<CR>";
+			"うむ～<CR>";
+		REFWORD <AD2_AND_AD4> "いかがわしい" => &word;
+			PLAYANIM('ANIM_考え中);
+			"なにか<$&Me>には わからない<$&word>秘密でも存在するのか～<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;
+		PLAYANIM('ANIM_ビックリ);
+		"そうなのか？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_疑問);
+		"なぜ恥ずかしい<$&Gobi>？<CR>";
+		SELECT "人間はそういう生き物" "それは言えないな～";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_考え中);
+			"そうなのか～<CR>";
+			"勉強になった<$&Gobi>～<CR>";
+		REFWORD <DO> "勉強" => &word;
+			PLAYANIM('ANIM_普通);
+			"ということは<$&word>するのも男女別なのだな～<CR>";
+			"人間はふしぎな生命体だ<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_おどおど);
+			"気になる<$&Gobi>～<CR>";
+			"教えて欲しい<$&Gobi>～<CR>";
+		REFWORD <FORMAN_PLUS> "正直者" => &word;
+			PLAYANIM('ANIM_質問);
+			"<$&Me>は<$&word>だから こっそり教えて欲しい<$&Gobi>～<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_温泉泉質_07 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	*[そうそう系];
+	"<$&You>は知っていたか～<CR>";
+	SELECT "なにを？" "どうかした？";
+REFWORD <CREATURE;USER_INPUT> "ライオン" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"ここの温泉は <$&word>が入りにくることで有名なんだ<$&Gobi>～<CR>";
+	SELECT "ええー！！" "本当に？";
+	PLAYANIM('ANIM_得意げ);
+	"うむうむ～<CR>";
+REFWORD <CREATURE> "雪男" => &word;
+	"運が良ければ <$&word>も入りにくる<$&Gobi>～<CR>";
+	SELECT "すごーい！！" "ほんまかいな？";
+	PLAYANIM('ANIM_ご機嫌);
+	"本当<$&Gobi>！<CR>";
+	"<$&Me>は <$&word>と一緒に入ったことある<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"楽しかった<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_疑問);
+	"ところで 聞きたいのだが～<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>が 温泉にいっしょに入りたい動物ってなんだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="温泉に一緒に入りたい動物なのだ"; <input_word_initialize 1>;
+		&rUseExampleMsg="<$INPUTSTRING>と一緒に入りたいのか?";
+		<単語入力 3>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットPetYes &?TOKIMEKI>;
+		PLAYANIM('ANIM_気分良);
+		"<!!>と いっしょに温泉に入りたいのか～<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"<$&Me>も いっしょに入ってみたいものだ<$&Gobi><CR>";
+REFWORD <BODY> "鼻の穴" => &word;
+		PLAYANIM('ANIM_うっとり);
+		"<!!>と いっしょに<$&word>の流しっこや ";
+REFWORD <DO;USER_INPUT> "昼寝" => &word;
+		PLAYANIM('ANIM_気分良);
+		"いっしょに<$&word>しながら 温泉に入りたいものだ<$&Gobi>～<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_温泉泉質_08 [新通常会話,温泉泉質]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"そういえば ";
+	"温泉に行った時に ";
+REFWORD <DO> "プロレス" => &word;
+	PLAYANIM('ANIM_普通);
+	"入りながら<$&word>をしてみた<$&Gobi>～<CR>";
+	SELECT "それはイイね～" "そりゃナニだねー";
+	SWITCH && {
+	CASE 1;
+REFWORD <AD1_AND_AD3> "エキサイティング" => &word2;
+		PLAYANIM('ANIM_気分良);
+		"とても <$&word2>気分だった<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_悲しい);
+		"うむ～<CR>";
+		"じつは従業員の人に怒られた<$&Gobi>～<CR>";
+		SELECT "そりゃそうだ" "なんでだろうね？";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_泣き);
+			"すこしぐらい<$&word>しても許して欲しい<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_不機嫌);
+			"まったくだ<$&Gobi>～<CR>";
+			"温泉に入りながら <$&word>をやって なにが悪いというのだ～<CR>";
+		}
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_疑問);
+	"そこで教えてほしいのだが～<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>が 温泉に入りながらやりたいコトってなんだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="温泉でしてみたいコトなのだ"; <input_word_initialize 1>;
+		&rUseExampleMsg="<$INPUTSTRING>してみたいのか?";
+		<単語入力 8>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		PLAYANIM('ANIM_気分良);
+		"<!!>をしてみたいのか～<CR>";
+		"それは楽しそうだ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"<$&Me>も<$&You>と<!!>して温泉に入る<$&Gobi>～<CR>";
+		SELECT "うん、いいよ～！" "それはちょっと・・・";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"うむ～<CR>";
+		REFWORD <AD1_AND_AD3> "ファンタスティック" => &word;
+			"<$&word>温泉になりそうだ<$&Gobi>～<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+		REFWORD <AD2_AND_AD4> "サディスティック" => &word;
+			PLAYANIM('ANIM_頭ガリガリ);
+			"うむ～<CR>";
+			"<$&word>温泉になりそうだ<$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_温泉泉質_11 [終了会話,温泉泉質]
+{
+	PLAYANIM('ANIM_得意げ);
+	"……うむ、完了だ<$&Gobi>！<CR>";
+	SELECT "完了？" "終わったの？";
+	PLAYANIM('ANIM_ご機嫌);
+	"この温泉の調査は終了した<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"なかなかいい成果があがった<$&Gobi>～<CR>";
+	SELECT "それはよかったねぇ" "勉強になった？";
+	PLAYANIM('ANIM_気分良);
+	"うむ～<CR>";
+	"それでは 今日のところは帰るとするか～<CR>";
+}
+TEMPLATE TP_ゲームコーナー_00 [導入会話,ゲームコーナー]
+{
+	PLAYANIM('ANIM_ご機嫌);
+	"おお～<CR>";
+	"たくさんゲームがある<$&Gobi>～<CR>";
+	SELECT "たくさんあるねぇ" "旅館なのに意外だね～";
+	PLAYANIM('ANIM_気分良);
+	"うむ～<CR>";
+	"これは なかなか楽しめそうだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"<$&You>～<CR>";
+	"後で<$&Me>とゲーム対戦する<$&Gobi>！<CR>";
+	SELECT "オッケー！のぞむところ！" "うーん、負けそうだなぁ";
+	PLAYANIM('ANIM_くすくす笑い);
+	"フフフ…<CR>";
+REFWORD <BODY> "足" => &word;
+	"<$&Me> 自慢の<$&word>が鳴る<$&Gobi>…<CR>";
+}
+TEMPLATE TP_ゲームコーナー_01 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"こういった温泉にあるゲームコーナーには ";
+	"レトロゲームがあって楽しい<$&Gobi>～<CR>";
+	SELECT "懐かしいねぇ～" "小さい頃よくやったよ～";
+	PLAYANIM('ANIM_うっとり);
+	"やはり 昔のゲームは味があってイイ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_あっ);
+	"…む！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_あせあせ);
+	"…ここのゲームは！？<CR>";
+	SELECT "どうしたの？知ってるゲーム？" "なになに？好きなゲーム？";
+	&i = rand(2);
+	SWITCH &i {
+	CASE 0;
+REFWORD <TT2_OBJ1> "インベーダー" => &word2;
+		&r = "<$&word2>マン";
+	CASE 1;
+REFWORD <PHRASE> "なんでやねーん" => &word2;
+		&r = "<$&word2>ファンタジー";
+	}
+	PLAYANIM('ANIM_あれれ);
+	"これは…<CR>";
+	"幻の「<$&r>」だ<$&Gobi>！！<CR>";
+	SELECT "幻！？すごいの？" "ふーん、珍しいの？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_おどおど);
+		"すごいもなにも…<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_おどおど);
+		"珍しいもなにも…<CR>";
+	}
+REFWORD <AD2> "いかがわしい" => &word;
+	PLAYANIM('ANIM_困り);
+	"当時 そのあまりの<$&word>ゲーム性に ";
+	PLAYANIM('ANIM_おろおろ);
+	"倒れた人が何人も出た<$&Gobi>！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_おどおど);
+	"…その結果、<CR>";
+	"ゲームセンターから姿を消した ";
+	PLAYANIM('ANIM_頭ガリガリ);
+	"幻のゲームだ<$&Gobi>！！<CR>";
+	SELECT "そんなにすごいんだ" "へぇー、このゲームがね～";
+	PLAYANIM('ANIM_得意げ);
+	"こんなところで出会えるとは～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"一度やってみたかったのだ<$&Gobi>～<CR>";
+	SELECT "見つけられてよかったね" "それじゃあ、やってみようよ！";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"よし！プレイする<$&Gobi>～<CR>";
+	"ドキドキする<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_あれれ);
+	"…む！<CR>";
+	SELECT "ど、どうしたの？" "今度はなに？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_困り);
+		"よく見たらこのゲーム…<CR>";
+		SWITCH &i {
+		CASE 0;
+			PLAYANIM('ANIM_あせあせ);
+			"「<$&word2>マン」ではなくて…<CR>";
+			"「<$&word2>ウーマン」だった<$&Gobi>！<CR>";
+		CASE 1;
+			PLAYANIM('ANIM_あせあせ);
+			"「<$&word2>ファンタジー」ではなくて…<CR>";
+			"「<$&word2>フンドシー」だった<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_大泣き);
+		"ニセモノだ<$&Gobi>ー！！<CR>";
+		}
+	CASE 2;
+		PLAYANIM('ANIM_あせあせ);
+		"お金を入れるところが ふさがってる<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_大泣き);
+		"故障中だ<$&Gobi>！！<CR>";
+	}
+	SELECT "アハハハ！" "うわー、残念！";
+	PLAYANIM('ANIM_頭ブンブン);
+	"…ショック<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_悲しい);
+	"プレイしてないのに倒れそうだ<$&Gobi>…<CR>";
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_ゲームコーナー_02 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>はゲームは得意か？<CR>";
+	SELECT "結構、得意だよ" "あんまり得意じゃないなぁ";
+	PLAYANIM('ANIM_気分良);
+	"そうか～<CR>";
+	PLAYANIM('ANIM_そうそう);
+	"<$&Me>はこうみえても昔";
+REFWORD <FORMAN> "現場監督" => &word;
+	PLAYANIM('ANIM_くすくす笑い);
+	"「ゲームセンター<$&word>」として恐れられたモノだ<$&Gobi>～<CR>";
+	SELECT "ほんとに？" "なんだそりゃ";
+	PLAYANIM('ANIM_得意げ);
+	"うむうむ～<CR>";
+REFWORD <DO> "化学実験" => &word2;
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&Me>は 実は<$&word2>ゲームが得意だ<$&Gobi>～<CR>";
+REFWORD <LOOK, 本> "ゲーメスト" => &word;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ハイスコアラーとして「<$&word>」にも ";
+	"ランキングされて載った事がある<$&Gobi>～<CR>";
+	SELECT "腕前をみたいなぁ" "そいつはスゴイ！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_悲しい);
+		"うむ～<CR>";
+		"だが残念ながら ";
+		"ここには <$&word2>ゲームはないようだ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_泣き);
+		"腕前をみせてやりたかったが ";
+		"ほんとうに残念だ<$&Gobi>～<CR>";
+		SELECT "なんか怪しいなぁ" "ほんとにウマいの？";
+		PLAYANIM('ANIM_怒り);
+		"本当<$&Gobi>！<CR>";
+		PAUSE(1);
+REFWORD <FAMOUS, HUMAN> "小泉総理" => &word;
+		PLAYANIM('ANIM_不機嫌);
+		"<$&word>と対戦して勝ったこともある<$&Gobi>～<CR>";
+		"あれは名勝負だった<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_照れ);
+		"まあ昔の話だ<$&Gobi>～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_そうそう);
+		"<$&You>も うまくなるように ";
+		"指導してやろうか<$&Gobi>？<CR>";
+		SELECT "それは是非！" "遠慮しときます";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_得意げ);
+			"うむうむ～<CR>";
+			"それではゲームを始める前に ";
+			"<$&word2>を１０時間行う<$&Gobi>～<CR>";
+			SELECT "えー！１０時間も！？" "なにそれー！！";
+			PLAYANIM('ANIM_くすくす笑い);
+			"でないと うまくならない<$&Gobi>！<CR>";
+			PLAYANIM('ANIM_気分良);
+			"さあ始める<$&Gobi>～！<CR>";
+		CASE 2;
+REFWORD <AD2_AND_AD4> "ポジティブ" => &r2;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>は人生に<$&r2><$&Gobi>…<CR>";
+		}
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_ゲームコーナー_03 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"<$&You> <$&Me>と一緒に ";
+	"クレーンゲームをする<$&Gobi>～<CR>";
+	SELECT "オッケー！やろうやろう！" "えー、やりたくないなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌);
+		"では コイン投入<$&Gobi><CR>";
+		SELECT "レッツゴー！！" "お金は出してね";
+		SWITCH && {
+		CASE 2;
+			PLAYANIM('ANIM_不機嫌);
+			"…<$&You>はケチだ<$&Gobi>…<CR>";
+		}
+		PLAYANIM('ANIM_うっとり);
+		"うむ～<CR>";
+		"さあ、始まった<$&Gobi>～<CR>";
+REFWORD <TT2_OBJ2> "トロ" => &word;
+		PLAYANIM('ANIM_気分良);
+		"では あの <$&word>のぬいぐるみを狙う<$&Gobi>～<CR>";
+		SELECT "まかしといて！！" "車の模型の方がいい";
+		SWITCH && {
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"…わかった<$&Gobi><CR>";
+			"<$&You>はワガママだ<$&Gobi>…<CR>";
+		}
+		PLAYANIM('ANIM_そうそう);
+		"では ちょっと待つ<$&Gobi><CR>";
+		SELECT "どうしたの？" "なんで？";
+		PLAYANIM('ANIM_普通);
+		"計算中だ<$&Gobi>…<CR>";
+		"………………<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_気分良);
+		"…………計算完了<$&Gobi>！<CR>";
+		&i = rand(10);
+		&i1 = rand(10);
+		&i2 = rand(9) + 1;
+		PLAYANIM('ANIM_得意げ);
+		"まず横に<&i>.<&i1><&i2>秒動いた後に…";
+		&i = rand(10);
+		&i1 = rand(10);
+		&i2 = rand(9) + 1;
+		"縦に<&i>.<&i1><&i2>秒動くのだ～<CR>";
+		SELECT "了解！了解！" "うへー、細かいなぁ";
+		PLAYANIM('ANIM_気分良);
+		"さあガンバル<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_あっ);
+		"……むむ！？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_あせあせ);
+		"そこはもうちょっと先だ<$&Gobi><CR>";
+		SELECT "うん、そうだね" "いや、ここでいいよ";
+		SWITCH && {
+		CASE 1;
+			"うむ…<CR>";
+			PLAYANIM('ANIM_あっ);
+			"…ム！<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"取れた<$&Gobi>～<CR>";
+			SELECT "わーい！やったぁ！！" "君のおかげだよ！！";
+			SWITCH && {
+			CASE 1;
+				PLAYANIM('ANIM_ご機嫌);
+				"よかった<$&Gobi>～<CR>";
+			CASE 2;
+				PLAYANIM('ANIM_ご機嫌);
+				"いやいや～<CR>";
+				"<$&You>の腕があったからこそだ<$&Gobi>～<CR>";
+			}
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"いいおみやげができた<$&Gobi>～<CR>";
+			<END_バイバイ得意げ>;EXIT;;
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"いや それでは…<CR>";
+			PLAYANIM('ANIM_おどおど);
+			"………ううむむ！！<CR>";
+			PLAYANIM('ANIM_悲しい);
+			"…残念取れなかった<$&Gobi>～<CR>";
+			SELECT "ダメじゃーん！" "あらら、無念・・・";
+			PLAYANIM('ANIM_困り);
+			"うむ～<CR>";
+			&i = rand(2);
+			&i1 = rand(10);
+			&i2 = rand(9) + 1;
+			"縦に動くのが<&i>.<&i1><&i2>秒早すぎた<$&Gobi><CR>";
+			PLAYANIM('ANIM_頭ガリガリ);
+			"次は <$&Me>の言うとおりに動かして欲しい<$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;
+REFWORD <USE> "真空管" => &word;
+		PLAYANIM('ANIM_悲しい);
+		"せっかく <$&Me>の高性能<$&word>センサーを使って ";
+		"取ってあげようと思ったのに…<CR>";
+		PLAYANIM('ANIM_頭ブンブン);
+		"<$&You>は 今一つ損をした<$&Gobi>…<CR>";
+		<END_バイバイ悲しい>;EXIT;;
+	}
+}
+TEMPLATE TP_ゲームコーナー_04 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_あれれ);
+	"…む！？このゲームは！？<CR>";
+	SELECT "どうしたの？" "なになに？";
+	PLAYANIM('ANIM_考え中);
+	"これは今話題のゲーム…<CR>";
+REFWORD <PHRASE> "ユニバース！！" => &r;
+	PLAYANIM('ANIM_あせあせ);
+	"「<$&r>」だ<$&Gobi>！<CR>";
+	SELECT "話題なの？" "流行ってるの？";
+	PLAYANIM('ANIM_気分良);
+	"流行っている<$&Gobi>～<CR>";
+REFWORD <FORMAN> "魔法使い" => &word1;
+	"プレイヤーは正義の<$&word1>となり～<CR>";
+REFWORD <CREATURE> "クロネコ" => &word2;
+	PLAYANIM('ANIM_普通);
+	"子分の<$&word2>を従え～<CR>";
+REFWORD <PLACE> "大海原" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"<$&word>を舞台に～<CR>";
+REFWORD <ROBOT_AND_VEHICLE> "ガンダム" => &word;
+	PLAYANIM('ANIM_うっとり);
+	"<$&word>を操作し～<CR>";
+REFWORD <USE> "携帯電話" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"<$&word>で攻撃してくる～<CR>";
+REFWORD <FORMAN> "演歌歌手" => &word;
+	"悪の<$&word>達と闘う<$&Gobi>～<CR>";
+	&i = rand(30) + 10;
+	PLAYANIM('ANIM_くすくす笑い);
+	"しかも通信対戦で<&i>人同時プレイ可能だ<$&Gobi>！<CR>";
+	SELECT "それは面白そう！" "なんか、微妙～";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"うむうむ～<CR>";
+		"<$&Me>もやったことあるが ";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+		PLAYANIM('ANIM_うっとり);
+		"<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_そうそう);
+		"いやいや～<CR>";
+		"このゲームはやってみて ";
+		"初めて面白さがわかるんだ<$&Gobi>～<CR>";
+	}
+	PLAYANIM('ANIM_気分良);
+	"あとで、<$&You>もやってみる<$&Gobi>～<CR>";
+	SELECT "よし、やってみよう！" "別にいいや・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"じゃあ<$&Me>と二人コンビプレイする<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"<$&You>は<$&word1> ";
+		"<$&Me>は<$&word2>で ";
+		"コンビを組む<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"レッツ<$&r><$&Gobi>！！<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_困り);
+		"残念だ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"<$&You>とやればハイスコアも夢ではないと思ったのだが…<CR>";
+		<END_バイバイ悲しい>;EXIT;;
+	}
+}
+TEMPLATE TP_ゲームコーナー_05 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"そういえば以前 ";
+REFWORD <PLACE> "スーパーの屋上" => &word;
+	"<$&word>でゲームしていた時 ";
+REFWORD <FORMAN> "ヤンキー" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"<$&word>に絡まれて大変だった<$&Gobi>～<CR>";
+	SELECT "うわーっ！大丈夫だった！？" "それでどうしたの？";
+REFWORD <USE> "お年玉" => &word;
+	PLAYANIM('ANIM_悲しい);
+	"「<$&word>を出せー」と脅された<$&Gobi><CR>";
+	SELECT "恐ーっ！！" "なんだそりゃ？";
+	PLAYANIM('ANIM_頭ガリガリ);
+	"<$&Me>が頭を回転させたら ";
+	PLAYANIM('ANIM_得意げ);
+	"驚いて逃げていった<$&Gobi><CR>";
+	SELECT "災難だったねぇ" "へぇ～、よかったねぇ";
+	PLAYANIM('ANIM_考え中);
+	"うむうむ～<CR>";
+	"頭が悪そうなヤツらだった<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_質問);
+	"<$&You>はそんな経験があるか？<CR>";
+	SELECT "そんな経験はないなぁ" "実は・・・ある";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"そうか～<CR>";
+		"自分の身を守るために ";
+REFWORD <DO> "クラッシックバレエ" => &word;
+		"<$&word>を習っておいた方がいいかもしれない<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_疑問);
+		"その時はどうだったのだ？<CR>";
+		SELECT "勝ったよー" "負けちゃった";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"そうか…<CR>";
+			"<$&You>は強いのだな<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"そうか…<CR>";
+REFWORD <DO> "クラッシックバレエ" => &word;
+			PLAYANIM('ANIM_普通);
+			"<$&word>をマスターして ";
+			"次はリベンジする<$&Gobi>～<CR>";
+		}
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_ゲームコーナー_06 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"いろいろなゲームがあって楽しい<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_あれれ);
+	"……む！これは！？<CR>";
+	SELECT "どうしたの？" "なにかあった？";
+REFWORD <DONE> "かくれんぼ" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"「バトルオブ<$&word>」だ<$&Gobi>！<CR>";
+	SELECT "うーん、変な名前～" "好きゲームなの？";
+	PLAYANIM('ANIM_得意げ);
+	"実はなにをかくそう ";
+	"<$&Me>が開発にたずさわった<$&word>ゲームだ<$&Gobi>～<CR>";
+	SELECT "え！？スゴイじゃん！！" "そんな事してたの！？";
+	PLAYANIM('ANIM_えっへん);
+	"うむうむ～<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_くすくす笑い);
+	"<$&Me>の考察した特殊<$&word>理論をベースに ";
+REFWORD <USE> "テレビ" => &word;
+	"<$&word>量子力学をおりこんで プログラミングしたゲームだ<$&Gobi><CR>";
+	SELECT "それは是非やってみたい！" "なんか、クソゲーっぽいなぁ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"じゃあ<$&You>に いいことを教えてあげる<$&Gobi>～<CR>";
+		SELECT "なになに？裏技？" "いいこと、って？";
+		PLAYANIM('ANIM_そうそう);
+REFWORD <DO> "お祈り" => &word;
+		"実はゲームを始める前に<$&word>をすると ";
+		"コインをいれなくてもプレイできる<$&Gobi>～<CR>";
+		SELECT "ええー！！" "ほんとに！？";
+		PLAYANIM('ANIM_得意げ);
+		"裏技<$&Gobi>～<CR>";
+		"<$&You>と<$&Me>だけの秘密だ<$&Gobi>！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_得意げ);
+		"面白い<$&Gobi><CR>";
+		"いいから１回やってみる<$&Gobi>～<CR>";
+REFWORD <BODY> "おなか" => &word;
+		PLAYANIM('ANIM_くすくす笑い);
+		"あまりの面白さに<$&word>";
+		SWITCH rand(2) {
+		CASE 0; "を抜かしても";
+		CASE 1; "がよじれても";
+		}
+		"知らない<$&Gobi>～<CR>";
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_ゲームコーナー_07 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"占いゲームがある<$&Gobi>！<CR>";
+	"やってみよう<$&Gobi>～<CR>";
+	SELECT "面白そう！やろうやろう！" "えー、占いゲーム嫌い～";
+	SWITCH && {
+	CASE 1;
+		&i = 0;
+		PLAYANIM('ANIM_気分良);
+		"この占いゲームは 言葉を入力するタイプだ<$&Gobi><CR>";
+		"設問に 言葉を入力して答えるらしい<$&Gobi><CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"それでは始めてみる<$&Gobi>～<CR>";
+		"最初の設問は…<CR>";
+		PLAYANIM('ANIM_質問);
+		"「一度は食べてみたい食べ物は？」だ<$&Gobi>～<CR>";
+		SELECT "おしえる" "おしえない";
+		SWITCH && {
+		CASE 1;
+			&rInputRetryMsg="一度は食べてみたい食べ物なのだ"; <input_word_initialize 1>;
+			<単語入力 4>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+			<パラメータセットMasYes &?WANT>;
+			<パラメータセットMasYes &?TOKIMEKI>;
+			<パラメータセットMasYes &?HAPPY>;
+			<パラメータセットMasYes &?COOL>;
+			PLAYANIM('ANIM_気分良);
+			"<!!>か<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"なんだ～<CR>";
+			"入力キャンセルか～<CR>";
+			&i = 1;
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"じゃあ次の設問は…<CR>";
+		PLAYANIM('ANIM_質問);
+		"「一度は飼ってみたい動物は？」だ<$&Gobi>～<CR>";
+		SELECT "おしえる" "おしえない";
+		SWITCH && {
+		CASE 1;
+			&rInputRetryMsg="一度は飼ってみたい動物なのだ"; <input_word_initialize 1>;
+			<単語入力 3>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+			<パラメータセットMasYes &?TOKIMEKI>;
+			<パラメータセットMasYes &?HAPPY>;
+			<パラメータセットMasYes &?COOL>;
+			PLAYANIM('ANIM_得意げ);
+			"<!!>か<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_悲しい);
+			"なんだ～<CR>";
+			"入力キャンセルか～<CR>";
+			&i = 1;
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"じゃあ 次の設問は…<CR>";
+		PLAYANIM('ANIM_質問);
+		"「一度はなってみたい職業は？」だ<$&Gobi>～<CR>";
+		SELECT "おしえる" "おしえない";
+		SWITCH && {
+		CASE 1;
+			&rInputRetryMsg="一度はなってみたい職業なのだ"; <input_word_initialize 1>;
+			<単語入力 17>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+			<パラメータセットMasYes &?TOKIMEKI>;
+			<パラメータセットMasYes &?HAPPY>;
+			<パラメータセットMasYes &?COOL>;
+			"<!!>か<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_大泣き);
+			"なんだ～<CR>";
+			"入力キャンセルか～<CR>";
+			&i = 1;
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"最後の設問らしい<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_質問);
+		"「一度はやってみたい事は？」だ<$&Gobi>～<CR>";
+		SELECT "おしえる" "おしえない";
+		SWITCH && {
+		CASE 1;
+			&rInputRetryMsg="一度はやってみたい事なのだ"; <input_word_initialize 1>;
+			<単語入力 8>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+			<パラメータセットMasYes &?TOKIMEKI>;
+			<パラメータセットMasYes &?HAPPY>;
+			<パラメータセットMasYes &?COOL>;
+			PLAYANIM('ANIM_くすくす笑い);
+			"<!!>か<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あせあせ);
+			"なんだ～<CR>";
+			"入力キャンセルか～<CR>";
+			&i = 1;
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_ご機嫌);
+		"さあどんな結果がでるのだ～？<CR>";
+		"ドキドキする<$&Gobi>～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"…む 結果がでた<$&Gobi>～<CR>";
+		PAUSE(1);
+		SWITCH rand(2) {
+		CASE 0;
+			PLAYANIM('ANIM_普通);
+REFWORD <AD1> "暖かい" => &word;
+			"「あなたは とても<$&word>性格の持ち主です<CR>";
+			"あなたのこれからの人生は ";
+REFWORD <AD5> "とても" => &word;
+REFWORD <AD3> "さわやか" => &word2;
+			"<$&word><$&word2>です<CR>";
+REFWORD <SENSE> "魅力" => &word;
+			"<$&word>を大切にしていれば ";
+REFWORD <AD3> "優しい" => &word;
+REFWORD <FORMAN> "科学者" => &word2;
+			"<$&word><$&word2>があなたを ";
+REFWORD <PLACE> "楽園" => &word;
+			"<$&word>へ連れて行ってくれるでしょう<CR>";
+		CASE 1;
+			PLAYANIM('ANIM_普通);
+REFWORD <AD2> "冷たい" => &word;
+			"あなたは とても<$&word>人です<CR>";
+REFWORD <AD5> "とても" => &word;
+REFWORD <AD4> "冷たい" => &word2;
+			"これからの道は<$&word><$&word2>です<CR>";
+REFWORD <SENSE> "魅力" => &word;
+			"<$&word>を持ってがんばらなければ ";
+REFWORD <FORMAN> "科学者" => &word2;
+REFWORD <DONE> "チョップ" => &word;
+			"<$&word2>があなたに<$&word>するでしょう<CR>";
+		}
+		&i1 = rand(100);
+		"ラッキーナンバーは<&i><CR>";
+REFWORD <USE> "ヒゲそり" => &word;
+		"ラッキーアイテムは<$&word>です」<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_あせあせ);
+		"…だそうだ<$&Gobi>～<CR>";
+		SELECT "当たるといいなぁ" "絶対！当たらない！";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"そうだな～<CR>";
+			"いい占い結果がでてよかったな<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あせあせ);
+			"そうだな～<CR>";
+			"まあ人生長い<$&Gobi><CR>";
+			"ガンバル<$&Gobi>～<CR>";
+		}
+		IF &i {
+			PLAYANIM('ANIM_考え中);
+			"…まあ 入力キャンセルしたから ";
+			"当たらないかもしれないが～<CR>";
+		 }
+		<END_バイバイ>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_困り);
+		"なんだ～<CR>";
+		"<$&You>は占いがキライなのか<$&Gobi>？<CR>";
+		PLAYANIM('ANIM_考え中);
+		"<$&Me>は占いと確立論との関係について ";
+		"興味があったのだが…<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"残念<$&Gobi>…<CR>";
+		<END_バイバイ悲しい>;EXIT;;
+	}
+}
+TEMPLATE TP_ゲームコーナー_08 [新通常会話,ゲームコーナー]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	*[教えて系];
+	PLAYANIM('ANIM_質問);
+	"<$&You>が好きなゲームってどんな事するゲームだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="好きなゲームはどんなゲームなのだ"; <input_word_initialize 1>;
+		<単語入力 8>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		PLAYANIM('ANIM_気分良);
+		"<$&You>は<!!>ゲームが好きなのか～<CR>";
+REFWORD <AD5> "とても" => &word;
+		"<$&word>楽しそう<$&Gobi>～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_そうそう);
+		"ちなみに<$&Me>が好きなゲームは ";
+REFWORD <ROBOT_AND_VEHICLE> "耕耘機" => &word2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"「<$&word2>でレッツＧＯ！」なのだ～<CR>";
+		SELECT "それはどんなの？" "なんだそりゃ～";
+		PLAYANIM('ANIM_得意げ);
+		"これは<$&word2>の緻密な動作をシミュレートしたゲーム<$&Gobi>！！<CR>";
+		&i = rand(9) + 1;
+		&i1 = rand(9) + 1;
+		PLAYANIM('ANIM_普通);
+		"<&i>本のレバーと<&i1>個のボタンを駆使して ";
+REFWORD <PLACE> "地中" => &word;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"山に！海に！空に！<$&word>に！<CR>";
+		"<$&word2>を爆進させていく<$&Gobi>～<CR>";
+		SELECT "おお！スゴく面白そう！！" "もしかして、クソゲー？";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌);
+			"そうだろうそうだろう～<CR>";
+			PLAYANIM('ANIM_気分良);
+			"<$&You> <$&Me>と一緒にプレイする<$&Gobi>！！<CR>";
+			<END_バイバイ>;EXIT;;
+		CASE 2;
+			PLAYANIM('ANIM_不機嫌);
+			"そんなことない<$&Gobi>！！<CR>";
+			PLAYANIM('ANIM_考え中);
+			"「<$&word>でレッツＧＯ！」の面白さがわからないとは ";
+REFWORD <AD2> "キビしい" => &word;
+			PLAYANIM('ANIM_悲しい);
+			"<$&You>は<$&word>人間だ<$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_ゲームコーナー_11 [終了会話,ゲームコーナー]
+{
+	PLAYANIM('ANIM_気分良);
+	"うむ～<CR>";
+	"やはりゲームというものは ";
+	"<$&Me>の超高性能頭脳回路をフル稼働させるから楽しい<$&Gobi>～<CR>";
+	SELECT "フル稼働？" "すごいねぇ";
+	PLAYANIM('ANIM_頭ガリガリ);
+	"しかし…そろそろオーバーヒートぎみだ<$&Gobi>…<CR>";
+	SELECT "大丈夫？" "ははは・・・";
+	PLAYANIM('ANIM_あせあせ);
+	"うむうむ～<CR>";
+	"それでは そろそろ帰る<$&Gobi>～<CR>";
+}
+TEMPLATE TP_宴会場_00 [導入会話,宴会場]
+{
+	PLAYANIM('ANIM_気分良);
+	"<$&You>～<CR>";
+	"今回の旅では なかなかいい研究ができた<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌);
+	"今日は最終日だし ";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"打ち上げもかねて宴会する<$&Gobi>～<CR>";
+	SELECT "おー！いいねぇ～！" "打ち上げ？やろうやろう！";
+	PLAYANIM('ANIM_得意げ);
+	"<$&Me>が おごるからたくさん飲んで食べてくれ～<CR>";
+	SELECT "おごり？やったあ！！" "おっ！気前いいね～";
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～<CR>";
+	"健康な知識は正しい食生活からなのだ～<CR>";
+}
+TEMPLATE TP_宴会場_01 [新通常会話,宴会場]
+{
+	<START_登場>;
+REFWORD <DRINK> "ビール" => &r;
+	PLAYANIM('ANIM_質問);
+	"人はなぜ<$&r>を飲むと酔うのか知っているか？<CR>";
+	SELECT "え！？酔うの？" "うん、知ってるよ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_得意げ);
+		"それでは説明してあげる<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"<$&r>をのんで酔うのは ";
+		"胃から<$&r>を吸収すると ";
+		"血中<$&r>濃度が上がり ";
+		"脳の中枢神経が まひするのだ<$&Gobi>～<CR>";
+		SELECT "脳の中枢神経が！？" "知らなかったよ";
+		PLAYANIM('ANIM_困り);
+		"うむうむ～<CR>";
+REFWORD <AD1_AND_AD3> "すがすがしい" => &word;
+		"それで <$&word>気分になったり ";
+REFWORD <AD2_AND_AD4> "いかがわしい" => &word;
+		"<$&word>気分になったりする<$&Gobi>～<CR>";
+		SELECT "そ、そうなの？" "あー、よくわかるよー";
+		PLAYANIM('ANIM_普通);
+		"また<$&r>は肝臓で分解されて ";
+		"アセトアルデヒドという物質になるのだが ";
+REFWORD <SICK> "風邪" => &word;
+		PLAYANIM('ANIM_おろおろ);
+		"これが吐き気や<$&word>を引きおこす問題物質なのだ<$&Gobi>！<CR>";
+		SELECT "アセトアルデヒド？" "へ、へー";
+REFWORD <USE;USER_INPUT> "扇風機" => &word;
+		PLAYANIM('ANIM_普通);
+		"ちなみに<$&Me>の肝臓は<$&word>で出来ているのだ<$&Gobi><CR>";
+REFWORD <DRINK,PET_LIKEyes> "牛乳" => &word;
+		PLAYANIM('ANIM_得意げ);
+		"<$&r>を無害な<$&word>に分解するので平気だ<$&Gobi>！<CR>";
+		SELECT "うらやましいー" "うひ～、怪しい～";
+		PLAYANIM('ANIM_そうそう);
+		"<$&You>も<$&r>の飲みすぎに注意する<$&Gobi>！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_気分良);
+		"さすが <$&You>～<CR>";
+		"博識だ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_そうそう);
+		"それでは <$&You>も<$&r>の飲みすぎに注意する<$&Gobi>！<CR>";
+REFWORD <SICK> "風邪" => &word;
+		"<$&word>でダウンしてもしらない<$&Gobi>～<CR>";
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_宴会場_02 [新通常会話,宴会場]
+{
+	PLAYANIM('ANIM_頭ブンブン);
+	"むむ…<CR>";
+	"おかしい<$&Gobi>…<CR>";
+	SELECT "え？どうしたの？" "おかしいって、なにが？";
+	PLAYANIM('ANIM_おどおど);
+	"<$&You>が二人に見える<$&Gobi>…<CR>";
+	"光学式センサーの異常だろうか…<CR>";
+	SELECT "あら？壊れた？" "それは大変！";
+REFWORD <BODY> "モーター" => &word;
+	PLAYANIM('ANIM_あせあせ);
+	"それにどうも<$&word>の調子が悪い<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_頭ガリガリ);
+	"ガタガタふるえる<$&Gobi>…<CR>";
+	SELECT "酔ってるんじゃない？" "大丈夫？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あせあせ);
+		"こ これが酔うということなのか<$&Gobi>！？<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"<$&Me>はロボットだから 酔えないモノとばかり思っていたが…<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_おろおろ);
+		"もしや…<CR>";
+		"これが酔うということなのか<$&Gobi>！？<CR>";
+	}
+	SELECT "うん、そうだと思うよ" "酔っぱらったんだ～";
+REFWORD <AD3> "ファンタスティック" => &word;
+REFWORD <AD1> "うるわしい" => &word2;
+	PLAYANIM('ANIM_頭ブンブン);
+	"<$&word>かつ <$&word2>気分だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"人間はこんな気分を楽しいんでいたのか～<CR>";
+	"勉強になった<$&Gobi>～<CR>";
+	SELECT "よかったね" "うんうん";
+REFWORD <BODY> "原子炉" => &word;
+	PLAYANIM('ANIM_困り);
+	"じゃあ <$&word>が爆発しそうなのも ";
+	"酔っているせいなのだな…<CR>";
+	SELECT "・・・え？" "それは違うんじゃ・・・";
+	PLAYANIM('ANIM_普通);
+	"酒はアルコールだから引火しやすい<$&Gobi>～<CR>";
+	"このまま爆発すると ";
+&i = rand(20) + 10;
+	PLAYANIM('ANIM_疑問);
+	"<$&Me>から半径<&i>ｍは火の海に…<CR>";
+	"……………<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ビックリ);
+	"……む！？<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_あせあせ);
+	"<$&You>！！何処に行く<$&Gobi>ー！？<CR>";
+}
+TEMPLATE TP_宴会場_03 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"宴会といえばゲームだ<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"そんなわけで山手線ゲームをする<$&Gobi>！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_質問);
+	"<$&You>は山手線ゲームって知っているか？<CR>";
+	SELECT "知ってるよ～" "うーん、知らない";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"そうか～<CR>";
+		"そうか～さすが<$&You>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_得意げ);
+		"そうか～<CR>";
+		"では 説明する<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_普通);
+		"始めにお題をひとつ決めて ";
+		"そのお題にあった言葉を順番に言っていくのだ<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_気分良);
+		"まちがえたり 言えなかったら負けだ<$&Gobi>！<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌);
+	"では さっそくはじめる<$&Gobi>～<CR>";
+	"お題は「県庁所在地」だ<$&Gobi>！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_そうそう);
+	"じゃあ<$&Me>から<$&Gobi>…<CR>";
+	"横浜～！<CR>";
+	SELECT "宇都宮！" "大阪！";
+	PLAYANIM('ANIM_考え中);
+	"むむ～<CR>";
+	"高松～！<CR>";
+	SELECT "仙台！" "名古屋！";
+	PLAYANIM('ANIM_困り);
+	"やるな <$&You>～<CR>";
+	"福岡～！<CR>";
+	SELECT "松江！" "札幌！";
+	PLAYANIM('ANIM_あせあせ);
+	"うむむ…<CR>";
+REFWORD <PLACE,地名AND国> "ニューヨーク" => &word;
+	"<$&word>～！<CR>";
+	SELECT "それは違うだろー！" "それ、県庁所在地だっけ？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"……うむーバレたか…<CR>";
+		PLAYANIM('ANIM_悲しい);
+		"負けた<$&Gobi>…<CR>";
+		PAUSE(1);
+		"<$&Me>の超高性能データベースを上回るとは ";
+		"<$&You>は県庁所在地マニアだな…<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+		"じゃあ…<CR>";
+REFWORD <FOOD> "ごはん" => &word;
+		"賞品に<$&Me>食べかけの<$&word>を進呈する<$&Gobi>～<CR>";
+		SELECT "・・・いらない" "あ、ありがとう・・・";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"遠慮するコトない<$&Gobi>～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_気分良);
+			"喜んでもらえてうれしい<$&Gobi>～<CR>";
+		}
+		"よく味わって食べるのだ～！<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_おどおど);
+		"…そ、そうだ<$&Gobi>！<CR>";
+		"<$&You>が知らないだけ<$&Gobi>！<CR>";
+		PLAYANIM('ANIM_おろおろ);
+		"そんなことより次は<$&You>の番<$&Gobi>～<CR>";
+		SELECT "浦和！" "さいたま！";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_気分良);
+			"………<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_得意げ);
+			"ブブー！<CR>";
+			"まちがい<$&Gobi>～<CR>";
+			PLAYANIM('ANIM_くすくす笑い);
+			"埼玉の県庁所在地はさいたま市だ<$&Gobi>～<CR>";
+			SELECT "え？そうなの？" "さいたま？";
+			PLAYANIM('ANIM_得意げ);
+			"２００１年に合併してさいたま市になった<$&Gobi>！<CR>";
+			PLAYANIM('ANIM_得意げ);
+			"<$&You>は ニュースをみていないようだ<$&Gobi>～<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"<$&Me>の勝ち<$&Gobi>～<CR>";
+REFWORD <DO;USER_INPUT> "修行" => &word;
+			"<$&word>して出直してくるんだ<$&Gobi>～<CR>";
+			<END_バイバイ得意げ>;EXIT;;
+		CASE 2;
+			PLAYANIM('ANIM_気分良);
+			"………<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_得意げ);
+			"ブブー！<CR>";
+			"まちがい<$&Gobi>～<CR>";
+			PLAYANIM('ANIM_くすくす笑い);
+			"埼玉の県庁所在地は浦和市だ<$&Gobi>～<CR>";
+			SELECT "さいたま市だよ" "合併したの知らないの？";
+			PLAYANIM('ANIM_あっ);
+			"むむ？<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_あせあせ);
+			"ちょっと待つ<$&Gobi>！<CR>";
+			"調べる<$&Gobi>！…<CR>";
+			PLAYANIM('ANIM_考え中);
+			"………<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_ビックリ);
+			"……本当<$&Gobi>！<CR>";
+			WAITANIM;
+			PLAYANIM('ANIM_おどおど);
+			"合併してさいたま市になってる<$&Gobi>！！<CR>";
+			PLAYANIM('ANIM_困り);
+			"<$&Me>の超高性能データベースは古かったのか…<CR>";
+			PAUSE(1);
+			PLAYANIM('ANIM_悲しい);
+			"<$&Me>の負け<$&Gobi>…<CR>";
+REFWORD <DO;USER_INPUT> "修行" => &word;
+			"<$&word>して出直してくる<$&Gobi>…<CR>";
+			<END_バイバイ悲しい>;EXIT;;
+		}
+	}
+}
+TEMPLATE TP_宴会場_04 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>はお酒を飲むのが好きか？<CR>";
+	SELECT "大好き～" "そこそこ" "飲めないよー";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌);
+		"そうか～<CR>";
+		"<$&You>は大人だ<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_普通);
+		"うむ～<CR>";
+		"人間ほどほどが一番<$&Gobi>～<CR>";
+	CASE 3;
+		PLAYANIM('ANIM_普通);
+		"そうか～<CR>";
+		"まあ飲めなくても ";
+		PLAYANIM('ANIM_そうそう);
+		"ほかに楽しいことは たくさんあるんだ<$&Gobi>～<CR>";
+	}
+	PLAYANIM('ANIM_質問);
+	"ところで知っているか！？<CR>";
+	SELECT "なになに？" "どうかしたの？";
+	PLAYANIM('ANIM_得意げ);
+	"こんな言葉がある～<CR>";
+REFWORD <DO> "シャドーボクシング" => &r1
+	PLAYANIM('ANIM_ご機嫌);
+	"「飲んだら<$&r1>するな！！";
+REFWORD <DONE> "歯磨き" => &r2;
+	"<$&r2>するなら飲むな！！」<CR>";
+	SELECT "いい言葉だね～" "なんだそりゃ？";
+	PLAYANIM('ANIM_普通);
+	"これは お酒を飲んで<$&r1>すると ";
+REFWORD <SICK> "おたふくかぜ" => &word;
+	"<$&word>になり ";
+	"<$&r2>してお酒を飲むと ";
+REFWORD <FORMAN_MINUS> "痴漢" => &word;
+	"<$&word>になってしまうというイミ<$&Gobi>！<CR>";
+	SELECT "そうなんだ！" "そうかぁ？";
+	PLAYANIM('ANIM_困り);
+	"うむうむ～<CR>";
+	"恐ろしい<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_あせあせ);
+	"お酒には じゅうぶん注意しないと ";
+REFWORD <AD2> "末恐ろしい" => &word;
+	"<$&word>結果がまっている<$&Gobi>…<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_考え中);
+	"<$&You>もきもに命じておく<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_宴会場_05 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_あっ);
+	"…うむ！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌);
+	"…これは……これはウマい<$&Gobi>～！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"こんなウマい食べ物は ";
+	"生まれてはじめて食べた<$&Gobi>！！<CR>";
+	SELECT "どれどれ？" "そうなの？";
+	PLAYANIM('ANIM_得意げ);
+	"さあさあ <$&You>も一口食べてみる<$&Gobi>！！<CR>";
+	SELECT "こ、これは、ウマイ！" "・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_うっとり);
+		"そうだろうそうだろう～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あれれ);
+		"うむ？<CR>";
+		"<$&You>の口には合わないか？<CR>";
+		PLAYANIM('ANIM_気分良);
+		"…いや<CR>";
+		"あまりのウマサに声もでないのだな！！<CR>";
+		PLAYANIM('ANIM_そうそう);
+		"そうだろうそうだろう～<CR>";
+	}
+	PAUSE(1);
+	PLAYANIM('ANIM_考え中);
+	"しかし…<CR>";
+REFWORD <AD3> "コケティッシュ" => &word;
+	"この<$&word>で ";
+REFWORD <FORMAN> "ダンサー" => &word;
+REFWORD <DO> "サソリ固め" => &word2;
+	"まるで<$&word>が<$&word2>しているような味は ";
+	"いったいどこから来るのだ～！？<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_疑問);
+	"…材料はナニを使っているのだろうか～？<CR>";
+	"気になる<$&Gobi>！！<CR>";
+	PLAYANIM('ANIM_そうそう);
+	"さっそく分析してみる<$&Gobi>！！<CR>";
+	SELECT "ここで？今すぐ？" "分析って・・・";
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～<CR>";
+	"少し待つのだ～<$&Gobi>！！<CR>";
+	PLAYANIM('ANIM_考え中);
+	"………………<CR>";
+	PAUSE(2);
+	"………分析完了！！<CR>";
+	SELECT "どうだった？" "で、結果は？";
+	PLAYANIM('ANIM_得意げ);
+	"この料理は ";
+REFWORD <CREATURE> "キングギドラ" => &word;
+	"<$&word>を角切りにしてベースとし ";
+REFWORD <DRINK> "キャラメルマキアート" => &word;
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&word>に付けて煮込み ";
+REFWORD <USE> "ミキサー" => &word;
+	"<$&word>を使って調理している<$&Gobi>！！<CR>";
+REFWORD <FOOD> "かっぱえびせん" => &word;
+	PAUSE(1);
+	PLAYANIM('ANIM_くすくす笑い);
+	"しかも かくし味に<$&word>を混ぜている<$&Gobi>！！<CR>";
+	SELECT "すごーい！そこまでわかるんだ！" "・・・本当に？";
+	PLAYANIM('ANIM_照れ);
+	"うむ～<CR>";
+	"ここまで手を尽くすと ";
+	"このような味になるのだな～<CR>";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_うっとり);
+	"<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_宴会場_06 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_疑問);
+	"<$&You>はお酒を飲めるのか？<CR>";
+	SELECT "飲めるよー" "飲めないよー";
+	PLAYANIM('ANIM_あっ);
+	"そうか～<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_質問);
+	"では 日本人はなぜ お酒によわいか知っているか？<CR>";
+	SELECT "えっと・・・さあ？" "そういう人種？";
+	PLAYANIM('ANIM_そうそう);
+	"うむ～<CR>";
+	"説明する<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_普通);
+	"アルコールは肝臓で ";
+	"アセトアルデヒドに分解され ";
+	"さらに酢酸と水に分解されるのだが～<CR>";
+	PLAYANIM('ANIM_不機嫌);
+	"アセトアルデヒドというのが ";
+REFWORD <SICK> "水虫" => &word;
+	"吐き気や<$&word>をもたらす悪玉だ<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_あせあせ);
+	"実は このアセトアルデヒドを分解する酵素が ";
+	"日本人の半数にもわたって ";
+	"働きがよわいのだ～<CR>";
+	SELECT "タメになるなぁ" "へぇ～、そうなんだ";
+	PLAYANIM('ANIM_得意げ);
+	"そこで<$&Me>は ";
+REFWORD <AD2> "怖い" => &word;
+	"この<$&word>悪玉である ";
+REFWORD <USE> "洗濯機" => &word;
+	"アセトアルデヒドを<$&word>を使って ";
+	"強制分解するそうちを開発中<$&Gobi>！<CR>";
+	SELECT "おお！すごいじゃん！" "はぁ？ほんとに？";
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～<CR>";
+	PLAYANIM('ANIM_質問);
+	"そこで <$&You>～";
+	"この装置の実験台になってはくれまいか？<CR>";
+	SELECT "うん、いいよ～" "えー！やだよー！";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌);
+		"そうか～！<CR>";
+		"さすが <$&You>！<CR>";
+		"では後で～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_くすくす笑い);
+		"…なに「いたいのは最初ダケ」だ<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_気分良);
+		"まあまあ<CR>";
+		"遠慮しなくともいいでないか～<CR>";
+		PLAYANIM('ANIM_くすくす笑い);
+		"「案ずるより生むがヤスシ」だ<$&Gobi>～<CR>";
+	}
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_宴会場_07 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"いろいろ飲み物があって どれを注文するかまよう<$&Gobi>～<CR>";
+	SELECT "ほんと、迷うね～" "何飲もうかなー";
+	PLAYANIM('ANIM_疑問);
+	*[教えて系];
+	PLAYANIM('ANIM_質問);
+	"<$&You>が 好きな飲み物ってなんだ<$&Gobi>？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="好きな飲み物なのだ"; <input_word_initialize 1>;
+		<単語入力 5>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?WANT>;
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?HAPPY>;
+		<パラメータセットMasYes &?COOL>;
+		<パラメータセットPetYes &?WANT>;
+		<パラメータセットPetYes &?TOKIMEKI>;
+		PLAYANIM('ANIM_考え中);
+		"それは";
+		<CFNC_良い感想>;
+		"のか～？<CR>";
+		"ふむふむ～<CR>";
+		PLAYANIM('ANIM_そうそう);
+		"<$&Me>は <!!>を注文してみる<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_得意げ);
+		"じゃあ <$&You>は<$&Me>のオススメを注文する<$&Gobi>～<CR>";
+		SELECT "それって、おいしいの？" "それって、どんなの？";
+		PLAYANIM('ANIM_くすくす笑い);
+		"うむうむ～<CR>";
+		&i = rand(3);
+		SWITCH &i {
+		CASE 0; &r = "メチルアルコール";
+		CASE 1; &r = "エチルアルコール";
+		CASE 2; &r = "プロピルアルコール";
+		}
+		&i = rand(3);
+		SWITCH &i {
+		CASE 0; &r1 = "ブチルアルコール";
+		CASE 1; &r1 = "エチレングリコール";
+		CASE 2; &r1 = "グリセリン";
+		}
+		"<$&r>と<$&r1>を３：４で混ぜたものを ";
+REFWORD <DRINK> "コーラ" => &word;
+		"<$&word>で割ったカクテル…<CR>";
+REFWORD <USE> "ドリル" => &word;
+		PLAYANIM('ANIM_ご機嫌);
+		"その名も「スクリュー<$&word>」だ<$&Gobi>～<CR>";
+		SELECT "う、うーん" "・・・いらない";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_うっとり);
+			"オススメだ<$&Gobi>～<CR>";
+			"「モノは試し」なのだ～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_あせあせ);
+			"そんなコトはない<$&Gobi>！<CR>";
+			"一度飲んだらイチコロだ<$&Gobi>！<CR>";
+		}
+		<END_バイバイ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_宴会場_08 [新通常会話,宴会場]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_うっとり);
+	"<$&Me>は この宴会場が気に入った<$&Gobi>～<CR>";
+	SELECT "そうなんだ～" "よかったね！";
+	PLAYANIM('ANIM_そうそう);
+	"そこで…<CR>";
+REFWORD <DO_AND_DONE> "お笑い" => &word;
+	"<$&Me>も出席する予定の「<$&word>学会」のかいじょうに ";
+	"ここを推薦することにした<$&Gobi>～<CR>";
+	SELECT "こんなところを？" "学会？会場？";
+	PLAYANIM('ANIM_あれれ);
+	"だめか？<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_質問);
+	"では <$&You>～<CR>";
+	"もっとふさわしい場所を教えて欲しい<$&Gobi>～<CR>";
+	"サービスがいいところがいいのだが～<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="学会をするのにふさわしい場所なのだ"; <input_word_initialize 1>;
+		<単語入力 10>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		PLAYANIM('ANIM_気分良);
+		"<!!>がふさわしいのか～<CR>";
+		PLAYANIM('ANIM_質問);
+		"<!!>ではお酒は出るのか？<CR>";
+		SELECT "もちろん出るよ～！" "お酒は出ないなぁ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"そうか～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_悲しい);
+			"それは残念<$&Gobi>…<CR>";
+		}
+REFWORD <FOOD> "うまい棒" => &word;
+		PLAYANIM('ANIM_質問);
+		"では 料理に<$&word>が出たりするのか？<CR>";
+		SELECT "うん、出るよ～！" "それは出ないなぁ";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"おお～<CR>";
+			"出るか～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_困り);
+			"それは残念<$&Gobi>…<CR>";
+		}
+REFWORD <FORMAN;USER_INPUT> "メイドさん" => &word;
+REFWORD <AD1;USER_INPUT> "かぐわしい" => &word1;
+		PLAYANIM('ANIM_質問);
+		"では <$&word1><$&word>がサービスしてくれたりするのか？<CR>";
+		SELECT "いや、それはもう～" "それは・・・ない";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_ご機嫌MAX);
+			"おお～<CR>";
+			"してくれるのか～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_悲しい);
+			"それは残念<$&Gobi>…<CR>";
+		}
+		PAUSE(1);
+		PLAYANIM('ANIM_そうそう);
+		"そうか～<CR>";
+		"まあ <$&You>がススメてくれたところに ";
+		"まちがいはなさそうだ<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_ご機嫌);
+		"推薦しておく<$&Gobi>～<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_宴会場_11 [終了会話,宴会場]
+{
+	PLAYANIM('ANIM_気分良);
+	"<$&You>～<CR>";
+	"今日は たくさん飲み食いしたな～<CR>";
+	PLAYANIM('ANIM_質問);
+	"満足した<$&Gobi>？<CR>";
+	SELECT "大満足！" "もう食べられない～";
+	PLAYANIM('ANIM_ご機嫌);
+	"そうか～<CR>";
+	"それは よかった<$&Gobi>～<CR>";
+	SELECT "ありがとねー" "ゴチでしたっ！";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"うむうむ～<CR>";
+	"…それでは 今日は お開きとする<$&Gobi>～<CR>";
+}
+TEMPLATE TP_鍾乳洞_00 [導入会話,鍾乳洞]
+{
+	PLAYANIM('ANIM_ご機嫌);
+	"ここが鍾乳洞か～！！<CR>";
+	"すばらしい<$&Gobi>～！！<CR>";
+	SELECT "すごいねー！！" "鍾乳洞なんて初めて来たよ";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"感動した<$&Gobi>～！<CR>";
+	"岩が！土が！水が！<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"すべてが地球の歴史を物語っているのだ～<CR>";
+	SELECT "地球の歴史？" "ほんとに？";
+	PLAYANIM('ANIM_大笑い);
+	"うむ～<CR>";
+	"ここなら いろいろな研究を行える<$&Gobi>～<CR>";
+	SELECT "がんばってねー！" "楽しそうだね～";
+	PLAYANIM('ANIM_気分良);
+	"うむうむ～<CR>";
+	"いつか地球誕生の秘密を解き明かしてみたいものだ<$&Gobi>～<CR>";
+}
+TEMPLATE TP_鍾乳洞_01 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は この鍾乳洞がどうやってできたか知っているか？<CR>";
+	SELECT "ううん、しらな～い" "誰かが掘った？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"そうか～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_そうそう);
+		"うむ～<CR>";
+		"まあ 誰かというのが「地下水」を差すなら ";
+		"正しいといえば正しい<$&Gobi>…<CR>";
+	}
+	PLAYANIM('ANIM_得意げ);
+	"では 説明する<$&Gobi>～<CR>";
+	"この鍾乳洞は じつは石灰岩洞窟なのだが～<CR>";
+	SELECT "石灰岩？なにそれ？" "・・・石けん？";
+	SWITCH && {
+	CASE 1;
+	CASE 2;
+		PLAYANIM('ANIM_不機嫌);
+		"石けんではナイ！<CR>";
+		"石灰岩だ<$&Gobi>！<CR>";
+		PAUSE(1);
+	}
+	PLAYANIM('ANIM_そうそう);
+	"石灰岩は酸にとけやすい<$&Gobi>～<CR>";
+REFWORD <DRINK> "コーラ" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"よって二酸化炭素や分解生物をふくんだ<$&word>が ";
+	"地下で流れたりたまったりすると ";
+	"周囲を溶食して地底に空間を形成するのだ～<CR>";
+	SELECT "へぇ～、溶食？" "なんか、神秘～";
+	PLAYANIM('ANIM_気分良);
+	"うむうむ～<CR>";
+	"何十万年もかけて作られたのだ<$&Gobi>～<CR>";
+	SELECT "は～、スゴイ！！" "何十万年も！？";
+	PLAYANIM('ANIM_えっへん);
+	"そうだ<$&Gobi>～<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"勉強になったか～<CR>";
+	"では もう一つ教えてあげる<$&Gobi>～<CR>";
+	SELECT "なになに？" "うんうん";
+REFWORD <PLACE,地名AND国> "東京ドーム" => &word;
+	&i_name = get_word_input_master_name;
+	&m_name = master_name;
+	IF &i_name != "" AND &i_name != &m_name {
+		PLAYANIM('ANIM_気分良);
+		"<$&i_name>から聞いたのだが～<CR>";
+	}
+REFWORD <PHRASE,ギャグ> "イヤンバカーン" => &word2;
+	PLAYANIM('ANIM_普通);
+	"<$&word>にあるという <$&word2>洞窟は ";
+REFWORD <CREATURE> "ミミズ" => &word;
+UNLESS rand(2) { &word = "ミミズ"; }
+	PLAYANIM('ANIM_そうそう);
+	"<$&word>によってほられた洞窟なのだ<$&Gobi>～<CR>";
+	SELECT "それは見てみたい！！" "へ、へー";
+	PLAYANIM('ANIM_気分良);
+	"今度 <$&Me>と一緒に行ってみる<$&Gobi>！<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_鍾乳洞_02 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"せっかく鍾乳洞にいるのだから ";
+	"この場所にふさわしい言葉を<$&You>に教えよう～<CR>";
+	SELECT "なになに？" "どんな言葉？";
+REFWORD <TT2_OBJ5> "ドライヤー" => &word1;
+	PLAYANIM('ANIM_ご機嫌);
+	"「<$&word1> 岩をもうがつ」！！<CR>";
+	SELECT "どういう意味？" "・・・はあ？";
+	PLAYANIM('ANIM_普通);
+	"一見 役に立ちそうにない<$&word1>でも ";
+	"うまく利用すれば ";
+REFWORD <DO;USER_INPUT> "昼寝" => &word2;
+	PLAYANIM('ANIM_気分良);
+	"中で<$&word2>ができる程度の 大穴を開けることができるという意味だ<$&Gobi>～<CR>";
+	SELECT "なるほど！" "う、うーん・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うむうむ～<CR>";
+		"<$&You>にはわかるようだな～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_考え中);
+		"<$&You>には難しかったか～？<CR>";
+	}
+	PLAYANIM('ANIM_そうそう);
+	"それでは もう一つ教えてあげる<$&Gobi>！<CR>";
+&i = ( rand(9) + 1 ) * 11;
+	PLAYANIM('ANIM_ご機嫌);
+	"「石の上にも<&i>年」！！<CR>";
+	SELECT "どういう意味？" "・・・はあ？";
+	PLAYANIM('ANIM_普通);
+	"石の上で<&i>年間 <$&word2>を修行すれば ";
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&word2>マスターになれるという意味だ<$&Gobi>～<CR>";
+	SELECT "なるほど！" "う、うーん・・・";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うむうむ～<CR>";
+		"<$&You>にはわかるようだな～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_考え中);
+		"<$&You>には難しかったか～？<CR>";
+	}
+	PLAYANIM('ANIM_気分良);
+	"今日はいい言葉を覚えられて ";
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"<$&You>は<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_鍾乳洞_03 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_あせあせ);
+	"<$&You>！<$&You>！<CR>";
+	"聞いてくれ！！<CR>";
+	SELECT "どうしたの？" "なにかあったの？";
+	PLAYANIM('ANIM_あれれ);
+	"この鍾乳洞の地質調査をおこなっていたのだが…<CR>";
+REFWORD <CREATURE> "ティラノザウルス" => &word;
+	PAUSE(1);
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"岩の中から<$&word>の化石を発見した<$&Gobi>！！<CR>";
+	SELECT "ええ！？化石！？" "そりゃすごい！！";
+	PLAYANIM('ANIM_ご機嫌);
+	"よもや こんな場所で発見できるとは思わなかった～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_ビックリ);
+	"…さらに！<CR>";
+	WAITANIM;
+REFWORD <USE> "石オノ" => &word;
+	PLAYANIM('ANIM_うっとり);
+	"その近くには<$&word>の化石も埋まっていた<$&Gobi>！！<CR>";
+	SELECT "そんなものが？" "まさかぁ？";
+	PLAYANIM('ANIM_気分良);
+	"これで さらに詳しいコトがわかる<$&Gobi>！<CR>";
+	SELECT "どういうこと？" "何がわかるの？";
+	PLAYANIM('ANIM_考え中);
+	"ということは…<CR>";
+&i = rand(3) + 3;
+REFWORD <PLACE> "ジュラシックパーク" => &word;
+	PLAYANIM('ANIM_得意げ);
+	"<&i>億年前 ここは<$&word>だった可能性が高い<$&Gobi>！<CR>";
+	SELECT "へぇ～、なるほどねぇ～" "いや、それはないだろー";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"うむうむ～<CR>";
+		"これが地質学なのだ<$&Gobi>！<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あせあせ);
+		"いや！間違いない<$&Gobi>！<CR>";
+		"化石が物語っているのだ～<CR>";
+	}
+REFWORD <AD5> "すごく" => &r1;
+REFWORD <AD1_AND_AD3> "イキ" => &r2;
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&r1><$&r2><$&Gobi>～&heart<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_鍾乳洞_04 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_質問);
+	"<$&You>は 地下をどんどんほり進んでいくと ";
+	"何がでてくるか考えた事があるか？<CR>";
+	SELECT "考えたことないなぁ" "地球の裏側にでる？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_考え中);
+		"まあ普通の人はそうだろう～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_あせあせ);
+		"いや…そうではなくて…<CR>";
+	}
+	PLAYANIM('ANIM_質問);
+	"地球の中心はどうなっているか ";
+	"見てみたくはないか～？<CR>";
+	SELECT "うん、見てみたい！" "いや、別に";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_得意げ);
+		"そうだろうそうだろう～<CR>";
+	CASE 2;
+REFWORD <SENSE> "魅力" => &word;
+		PLAYANIM('ANIM_困り);
+		"<$&You>は<$&word>がない<$&Gobi>…<CR>";
+		PLAYANIM('ANIM_頭ガリガリ);
+		"<$&Me>は見てみたいのだ！<CR>";
+	}
+	PLAYANIM('ANIM_そうそう);
+	"そこで<$&Me>は ";
+REFWORD <VEHICLE;USER_INPUT> "ショベルカー" => &word;
+	"地底探索用<$&word>を開発した<$&Gobi>！<CR>";
+	SELECT "それはカッコイイ！！" "それ、大丈夫なの？";
+REFWORD <DRINK> "せきゆ" => &r;
+	PLAYANIM('ANIM_得意げ);
+	"地熱エネルギーを <$&r>と融合する事により ";
+	"推進エネルギーを得て 進んでいくのだ<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&You> <$&Me>と一緒に ";
+	"地底探検に行かないか？<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"地球誕生の秘密をとき明かそうではないか～<CR>";
+	SELECT "よし！解き明かしに行こう！" "えー、なんか危なくない？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_気分良);
+		"決まりだ<$&Gobi>！<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_困り);
+		"…だが一つ問題があるのだ<$&Gobi>…<CR>";
+		SELECT "え？何？" "どうかしたの？";
+		PLAYANIM('ANIM_泣き);
+		"燃料の<$&r>が手に入らないのだ～<CR>";
+		"もう少し待って欲しい<$&Gobi>～<CR>";
+	CASE 2;
+REFWORD <AD5> "とても" => &word;
+REFWORD <AD4> "不謹慎" => &word2;
+		PLAYANIM('ANIM_泣き);
+		"<$&You>は<$&word><$&word2>だ<$&Gobi>…<CR>";
+	}
+	<END_バイバイ悲しい>;EXIT;;
+}
+TEMPLATE TP_鍾乳洞_05 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"コウモリがたくさん飛んでいたな～<CR>";
+	SELECT "怖いねー" "カワイイね～";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_得意げ);
+		"人は おそわないから大丈夫<$&Gobi>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_気分良);
+		"そうか～<CR>";
+		"<$&You>はコウモリのよさがわかるのだな～<CR>";
+	}
+	PLAYANIM('ANIM_ご機嫌);
+	"コウモリはすごい<$&Gobi>～<CR>";
+	"小型のコウモリは目が退化して ";
+	"ほとんど見えないのだが～<CR>";
+	PLAYANIM('ANIM_あせあせ);
+	"かわりに口や鼻から超音波を出して ";
+	"周囲のようすを感知しているのだ～<CR>";
+	SELECT "超音波？カッコイイ！！" "イルカみたいだね";
+	PLAYANIM('ANIM_くすくす笑い);
+	"ふふふ…<CR>";
+	"じつは<$&Me>も超音波を出すことができるのだ～<CR>";
+	SELECT "ええ？本当！？" "知らなかったよ";
+REFWORD <BODY> "おしり" => &word;
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～<CR>";
+	"<$&word>から超音波を出して ";
+REFWORD <CREATURE> "もぐら" => &word;
+	PLAYANIM('ANIM_照れ);
+	"<$&word>と話をするコトができるのだ～<CR>";
+	SELECT "スゴイ！！" "あっそー";
+	PLAYANIM('ANIM_得意げ);
+	"おどろいたか<$&You>～<CR>";
+	"つぎは空を飛ぶことを研究中<$&Gobi>～<CR>";
+	"コウモリとコミュニケーションとれる日が ";
+	"くるかもしれない<$&Gobi>～<CR>";
+	<END_バイバイ>;EXIT;;
+}
+TEMPLATE TP_鍾乳洞_06 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_そうそう);
+	"コウモリがたくさんいるな～<CR>";
+	PLAYANIM('ANIM_普通);
+	"コウモリは空を飛んでいるが ";
+	PLAYANIM('ANIM_質問);
+	"<$&You>はコウモリが せきつい動物の分類において ";
+	"何類だか知っているか？<CR>";
+	SELECT "ほ乳類" "鳥類" "魚類" "は虫類" "新人類";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_ご機嫌);
+		"そのとおりだ<$&Gobi>！！<CR>";
+		"さすが<$&You>～<CR>";
+	CASE 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ふふふ…<CR>";
+		"そう言うと思った<$&Gobi>～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"じつはコウモリは ";
+	CASE 3;
+		PLAYANIM('ANIM_困り);
+		"水の中にいないではないか…<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"…じつはほ乳類なのだ<$&Gobi>！<CR>";
+	CASE 4;
+		PLAYANIM('ANIM_考え中);
+		"<$&Me>には とてもは虫類は見えないのだが…<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"…じつはほ乳類なのだ<$&Gobi>！<CR>";
+	CASE 5;
+		PLAYANIM('ANIM_悲しい);
+		"<$&You>のセンスには ";
+		PLAYANIM('ANIM_あせあせ);
+		"<$&Me>の超高性能コンピューターをもってしても ";
+		"ついていけない<$&Gobi>…<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"…じつは ほ乳類なのだ<$&Gobi>！<CR>";
+	}
+	"鳥類のようでほ乳類なのだ～<CR>";
+	SELECT "へぇ～" "アハハ・・・";
+	PLAYANIM('ANIM_そうそう);
+	"ちなみに <$&You>は ほ乳類だ<$&Gobi>～<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_あっ);
+	"…む！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_考え中);
+	"とすると<$&Me>は何類に属するのか…<CR>";
+	PAUSE(1);
+REFWORD <ROBOT> "ロボット" => &word;
+REFWORD <FORMAN> "科学者" => &word2;
+	"<$&word>類と<$&word2>類の間か？<CR>";
+	SELECT "気づいてしまったか" "それはないと思うよ";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_あれれ);
+		"そうだったのか！？<CR>";
+		PLAYANIM('ANIM_考え中);
+		"<$&Me>自身しらなかった<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_あせあせ);
+		"だとするとこれは新事実だ<$&Gobi>！！<CR>";
+		"つぎの学会で発表しなければ～<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;
+		PLAYANIM('ANIM_疑問);
+		"ちがうのか？<CR>";
+		"では 何類に属されるのか…<CR>";
+		PLAYANIM('ANIM_考え中);
+		"うむうむ～<CR>";
+		"これは調べなければならない課題だ<$&Gobi>～<CR>";
+		<END_バイバイ研究>;EXIT;;
+	}
+}
+TEMPLATE TP_鍾乳洞_07 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_ご機嫌);
+	"ここの鍾乳洞は広くて大きい<$&Gobi>～<CR>";
+	SELECT "そうだね～" "大きいね～";
+	PLAYANIM('ANIM_考え中);
+	"歩いて見て回ったら効率が悪い<$&Gobi>…<CR>";
+	SELECT "これだけ広ければね" "うーん、時間かかるね";
+	PLAYANIM('ANIM_そうそう);
+	"じつは 観光協会の人に頼まれたのだが ";
+	PLAYANIM('ANIM_得意げ);
+	"<$&Me>は鍾乳洞観光用の乗り物を ";
+	"開発することになった<$&Gobi>！<CR>";
+	SELECT "乗り物？スゴイね！" "そんなのできるの？";
+	PLAYANIM('ANIM_ご機嫌);
+	"<$&Me>にまかせておく<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_質問);
+	"それでは <$&You>～<CR>";
+	"どんな乗り物が鍾乳洞観光に ";
+	"最適だとおもうか教えてくれないか～<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="鍾乳洞観光に合う乗り物なのだ"; <input_word_initialize 1>;
+		<単語入力 6>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		PLAYANIM('ANIM_ご機嫌);
+		"<!!>が いいのか～<CR>";
+		"<$&You>が そう思うのなら間違いはなさそう<$&Gobi>～<CR>";
+		PLAYANIM('ANIM_うっとり);
+		"たしかに<!!>なら ";
+REFWORD <DO> "昼寝" => &word;
+REFWORD <DONE> "ノックダウン" => &word2;
+		"<$&word>したり <$&word2>しながら ";
+		"鍾乳洞観光できる<$&Gobi>～<CR>";
+		SELECT "でっしょー！！" "そ、そうかな？";
+		PLAYANIM('ANIM_気分良);
+		"よし さっそく開発に取りかかる<$&Gobi>！<CR>";
+		"待っていてくれだ<$&Gobi>～<CR>";
+		<END_バイバイ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_鍾乳洞_08 [新通常会話,鍾乳洞]
+{
+	<START_登場>;
+	PLAYANIM('ANIM_気分良);
+	"この地底空間はすごい<$&Gobi>…<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"こんなところで ";
+REFWORD <DO> "爆発" => &word;
+	"物理<$&word>実験をしてみたいものだ…<CR>";
+	SELECT "それはいいね！" "なんだそりゃ？";
+	SWITCH && {
+	CASE 1;
+		PLAYANIM('ANIM_そうそう);
+		"<$&You>もそう思うか～<CR>";
+	CASE 2;
+	}
+	PLAYANIM('ANIM_ご機嫌);
+	"こういった場所で行うと いいデータがとれるのだ～<CR>";
+	PLAYANIM('ANIM_質問);
+	"ところで <$&You>～<CR>";
+	"こんな地底で してみたいことはあるか？<CR>";
+	SELECT "おしえる" "おしえない";
+	SWITCH && {
+	CASE 1;
+		&rInputRetryMsg="地底でしてみたいコトなのだ"; <input_word_initialize 1>;
+		<単語入力 8>; IF &&==0 { <END_バイバイ悲しい>;EXIT;; };
+		<パラメータセットMasYes &?TOKIMEKI>;
+		<パラメータセットMasYes &?COOL>;
+		PLAYANIM('ANIM_気分良);
+		"<!!>をしてみたいのか～<CR>";
+		"なるほど～<CR>";
+		PLAYANIM('ANIM_考え中);
+		"地底人がいるのなら きっと<!!>していることだろう<$&Gobi>～<CR>";
+		SELECT "地底人が？そうだといいね～" "うーん、そうかな？";
+		PLAYANIM('ANIM_質問);
+		"うむうむ～<CR>";
+		"<$&You>は こんな地底で生活してみたいと思うか？<CR>";
+		SELECT "してみたいね～" "暗いのコワい";
+		SWITCH && {
+		CASE 1;
+			PLAYANIM('ANIM_そうそう);
+			"そうだな～<CR>";
+			PLAYANIM('ANIM_うっとり);
+			"<$&Me>も<$&You>と一緒に ";
+			"<!!>しながら<$&word>実験に明けくれてみたいものだ～<CR>";
+		CASE 2;
+			PLAYANIM('ANIM_くすくす笑い);
+			"ふふふ…<CR>";
+REFWORD <AD4> "恐がり" => &word;
+			"<$&You>は<CR><$&word>だ<$&Gobi>～<CR>";
+		}
+		<END_バイバイ>;EXIT;;
+	CASE 2;	<SYSTEM_会話中入力を拒否>;EXIT;;
+	}
+}
+TEMPLATE TP_鍾乳洞_11 [終了会話,鍾乳洞]
+{
+	PLAYANIM('ANIM_困り);
+	"うむ～…<CR>";
+	"まだまだ調査したいところだが キリがない<$&Gobi>～<CR>";
+	SELECT "そうなんだ" "大変だね";
+	PLAYANIM('ANIM_気分良);
+	"今日のところは この辺できり上げる<$&Gobi>～<CR>";
+	"鍾乳洞は まさに 奥が深い<$&Gobi>～<CR>";
+}
+TEMPLATE TP_ミニゲーム_01 [導入会話ネコ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"むむ～ 雪野原理論を確立する為に あと一つ… 何かが足りない気がする<$&Gobi>…<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_あっ);
+		"あっ！";
+		WAITANIM;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		" <$&Me>なの<$&GobiN><CR>";
+		"こんにちはなの<$&GobiN>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"やぁやぁ♪<$&You2>ではないか～<CR>";
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+	POKEPI 1;
+	PLAYANIM('ANIM_普通);
+	"ところでその手にもっているモノは 何だ<$&Gobi>？<CR>";
+	PLAYANIM('ANIM_あれれ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"えーと、これなの<$&GobiN>？ ";
+		PLAYANIM('ANIM_得意げ);
+		"雪だまなの<$&GobiN><CR>";
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"雪だま・・・ それはいったい何に使うものだ<$&Gobi>？<CR>";
+	PLAYANIM('ANIM_あれれ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"えーと、えーと ";
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"雪合戦に使うの<$&GobiN>&heart<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"雪合戦・・・ なるほど、あと一つ足りないもの・・・<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"それはズバリ！雪合戦<$&Gobi>！<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ビックリ);
+		"うにゃ？<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_疑問);
+		"どうしたの<$&GobiN>？<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+	POKEPI 1;
+	PLAYANIM('ANIM_うっとり);
+	"<$&You2>！ ぜひこれから<$&Me>と雪合戦してほしい<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"いいの<$&GobiN>！ いっしょにするの<$&GobiN>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_くすくす笑い);
+	"ありがと<$&Gobi>～ では早速開始だ<$&Gobi>～<CR>";
+	PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_02 [導入会話ネコ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_あれれ);
+		"にゃにゃ？ <$&Me>！ こわいかおしてどうしたの<$&GobiN>？<CR>";
+		PLAYANIM('ANIM_普通);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"やぁやぁ！<$&You2><CR>";
+	"今、「雪野原と雪だまについての関係」を考察していたところだ<$&Gobi><CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"雪野原と雪だまなの<$&GobiN>？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"そうだ<$&Gobi>～ いまひとつ解析できないでいるのだが～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"うにゃ！？ふにゃにゃ？ それって雪合戦とかんけいあるかな？<CR>";
+		PLAYANIM('ANIM_普通);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_くすくす笑い);
+	"雪合戦・・・ なるほど、それは興味深い<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"わーい！あるの<$&GobiN>？<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"理論的にはそうなるのだが 実際に雪合戦をして実証してみる<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"いいの<$&GobiN>！ 雪合戦するの<$&GobiN>～<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_03 [導入会話イヌ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"あら、<$&Me>？難しい顔してどうしたのかしら？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"むむ～ いまひとつわからないコトがある<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_あれれ);
+		"悩んでいるのね いったいどんなコトかしら？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_普通);
+	"実は、「連想ゲーム」というものについてなのだが、<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_そうそう);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"データが不足していて いまいち理解できないでいるのだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_あれれ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"あら？ちょうどよかった<$&GobiI>！これから<$&You2>も連想ゲームやろうかと思っていたところなんだ<$&GobiI2><CR>";
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ビックリ);
+	"おお！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"それは奇遇<$&Gobi>～<CR>";
+	"では、ぜひ一緒にやってみる<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うふふ&heart それじゃあ、一緒に楽しみましょうね！<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_04 [導入会話イヌ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_えっへん);
+	"やぁやぁ♪<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_得意げ);
+	"<$&You2> ここで何をしているのだ<$&Gobi>？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_えっへん);
+		"アンニョン・ハシムニカ、<$&Me>！";
+		WAITANIM;
+		PLAYANIM('ANIM_くすくす笑い);
+		"今一緒に参加してくれる人を探していたんだ<$&GobiI><CR>";
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"参加<$&Gobi>？ 何に参加するのだ～？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うふふ&heart そうだ<$&GobiI>！ <$&Me>、一緒に参加してくれないかしら？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_おどおど);
+	"うむ…だから…何に参加するのか聞いているのだ<$&Gobi>～！<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"それじゃあ！早速行くんだ<$&GobiI2>&heart<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_不機嫌);
+	"う、うむむ…<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"がんばって高得点ねらうんだ<$&GobiI2>！！<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_05 [導入会話カエル,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_怒り);
+		"ハァー ";
+		PAUSE(1);
+		PLAYANIM('ANIM_ビックリ);
+		"ハッ！！";
+		WAITANIM;
+		PLAYANIM('ANIM_うっとり);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"やぁやぁ！<$&You2>、何をしている<$&Gobi>？";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_えっへん);
+		"オイッス！<$&Me>、";
+		WAITANIM;
+		PLAYANIM('ANIM_得意げ);
+		"これ<$&GobiKD>か？板割りの修行をしている<$&GobiKK>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"なるほど～板割りの修行か～ ";
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"それは肉体的・精神的にどのような影響を及ぼすのだ？";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"そう<$&GobiKD>なぁ～ ";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	PAUSE(1);
+		POKEPI 2;
+		PAUSE(1);
+		PLAYANIM('ANIM_得意げ);
+		"心と体が今までの自分よりひとまわりきたえられる<$&GobiKK>！";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"うむ～、ひとまわりとは、どれほどの成長度数なのだ<$&Gobi>？";
+	PLAYANIM('ANIM_疑問);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"ふむ… 言葉で伝えるのは難しい<$&GobiKK> ";
+		PAUSE(1);
+		PLAYANIM('ANIM_そうそう);
+		"そうそう！";
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+		POKEPI 2;
+		"よかったら修行を見てみない<$&GobiKD>か？";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_くすくす笑い);
+	"ふむふむ… そうだな～";
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ならば実際に観察してみるのだ～";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"よし！それじゃあ、いく<$&GobiKK>よ！！";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_06 [導入会話カエル,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"むむ～ これはかなり_むずかしい問題だ<$&Gobi>～";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_あれれ);
+		"ケロロ？<$&Me>だなッス！ 難しい顔してどうした<$&GobiKD>か？";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"う～む、今、「山小屋と修行についての関係」を考察していた<$&Gobi>～";
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_えっへん);
+		"そう<$&GobiKD>か！ ";
+		WAITANIM;
+		PLAYANIM('ANIM_得意げ);
+		"ちょうどよかった<$&GobiKK> これから板割りの修行をしようと思っていたところ<$&GobiKD>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あっ);
+	"ほう！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"板割りの修行か～？ ";
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+	POKEPI 1;
+	"それはぜひ観察してみたい<$&Gobi>～～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"イイ<$&GobiKD>よ！ ぜひ、見てみる<$&GobiKK>～";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_うっとり);
+	"それでは よろしくたのむ<$&Gobi>～";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"了解ッス！<CR>それではいく<$&GobiKD>よぉ";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_07 [導入会話ウサギ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+	POKEPI 1;
+	PLAYANIM('ANIM_あっ);
+	"むむ？<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_疑問);
+	"そこいくウサギは <$&You2>ではないか～？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_あっ);
+		"あれ！？<CR>";
+		WAITANIM;
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"<$&Me>だ<$&GobiU>！？<CR>";
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"おお～<CR>こんなところで会うとは なかなか天文学的な確立だ<$&Gobi>～！<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"そうだね～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_質問);
+		"<$&Me>はなにしてるの<$&GobiU>？<CR>";
+		"観光？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"うむ～ 観光ではない<$&Gobi>～ 実験旅行だ<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"このあたりは<$&Me>にとってなかなか興味深い土地なのだ～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"へ～<CR>";
+		PLAYANIM('ANIM_気分良);
+		"そうなんだ～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_普通);
+		POKEPI 2;
+		PLAYANIM('ANIM_あっ);
+		"あ！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_得意げ);
+		"ねえねえ！ せっかくだから<$&You2>と一緒にゲームやんない？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	"むむ？ ゲーム<$&Gobi>？<CR>";
+		POKEPI 2;
+		PLAYANIM('ANIM_うっとり);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"それはなかなかおもしろそうだ<$&Gobi>～<CR>";
+	"是非やるのだ～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_えっへん);
+		"オッケー！！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"そうこなくちゃ！負けない<$&GobiU>～！！<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_08 [導入会話ウサギ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"あー！？ <$&Me>じゃん！！<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_普通);
+	"む？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"おお～！<$&You2>ではないか～！<CR>";
+	PLAYANIM('ANIM_質問);
+	"こんなところでなにをしてるのだ<$&Gobi>～？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"なにって ゲームしてるんだ<$&GobiU>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	"うむうむ～ それはそうか～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ウフフ&heart でも、奇遇だね～<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_質問);
+		"何か実験でもしにきたの<$&GobiU>？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"そう<$&Gobi>～<CR>雪国に実験をしに来た<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"なかなか有意義な結果が得られている<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+		"へ～そうなんだ～<CR>";
+		PLAYANIM('ANIM_あっ);
+		"あ！<CR>";
+		WAITANIM;
+	POKEPI 1;
+	PLAYANIM('ANIM_普通);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"ねえねえ！<CR>";
+		"それはともかく <$&You2>と一緒にゲームやんない？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	"ゲーム？<CR>";
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+	POKEPI 1;
+	PAUSE(1);
+	PLAYANIM('ANIM_質問);
+	"<$&Me>が勝つと分かり切っているのにやるのか？<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_不機嫌);
+		"…そんなのやってみなくちゃわからない<$&GobiU>！！<CR>";
+		PLAYANIM('ANIM_眠い);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_疑問);
+	"うむうむ～ そうか～<CR>";
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"よし それではやってみる<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"よーし！ 負けない<$&GobiU>～<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_10 [終了会話ネコ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うにゃ～ ちょっとハッスルしすぎたの<$&GobiN>～<CR>";
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"でもとってもたのしかった<$&GobiN>！<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"ふむふむ… なるほど";
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+	POKEPI 1;
+	" 雪野原と雪だまについての関係がよく理解できた<$&Gobi><CR>";
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+		"ふにゃ～ よかったの<$&GobiN>！ <$&Me>もたのしかったか<$&GobiN>？<CR>";
+		PAUSE(1);
+		PLAYANIM('ANIM_普通);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"うむ～ なかなかたのしむコトができた<$&Gobi><CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"わーい！わーい！ <$&Me>もたのしかったの<$&GobiN> またやろうね！<CR>";
+		PLAYANIM('ANIM_得意げ);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"了解<$&Gobi>～ 次までに雪野原理論を完成させる<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+		"それじゃあ またねー<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね2);
+	"また会おう さらば！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_11 [終了会話ネコ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_気分良);
+	"なるほど、雪合戦はたのしいものだな～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"だよね！だよね！雪合戦はとってもたのしいの<$&GobiN>～<CR>";
+		PLAYANIM('ANIM_くすくす笑い);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"おかげで、雪野原理論も完成に近づいた<$&Gobi><CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_うっとり);
+		"そうなの<$&GobiN>？ ";
+		PLAYANIM('ANIM_ご機嫌);
+		"よかったの<$&GobiN>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"ふむふむ… また一つ 知識を得ることができた<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"いーな！いーな！ <$&You2>もかしこくなりたい<$&GobiN>～<CR>";
+		PLAYANIM('ANIM_くすくす笑い);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"それでは、また今度、雪合戦をする<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"わーい！わーい！ また雪合戦であそぶの<$&GobiN><CR>";
+		PLAYANIM('ANIM_うっとり);
+		"そしたら かしこくなれるか<$&GobiN>？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_くすくす笑い);
+	"そうだな～ 確率８０％だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ホント？ホント？ じゃまた遊ぶの<$&GobiN>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+		POKEPI 2;
+		PLAYANIM('ANIM_じゃあね2);
+		"それじゃ またね～<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_ご機嫌);
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_12 [終了会話イヌ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"…あれれ おかしいぞ？";
+		POKEPI 2;
+		PLAYANIM('ANIM_あれれ);
+	POKEPI 1;
+	"<$&Me>の理論をもってすれば もっと正解するハズなのだが…<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"うふふ&heart そお？ 結構当たってたじゃない<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_おどおど);
+	"そうか～… <$&Me>にも不可能はあるということ<$&Gobi>…<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"ま、当たるときもあれば、はずれるときもあるんだ<$&GobiI><CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"もっとかしこく_ならなくては！";
+		POKEPI 2;
+		PLAYANIM('ANIM_そうそう);
+	POKEPI 1;
+	"では、早速データの収集に出かける<$&Gobi>！<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"頑張ってね～&heart<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね2);
+	"また会おう さらば！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_13 [終了会話イヌ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"あら？なかなか良く当たってたわね～&heart <CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"<$&Me>は超高性能ロボットだから ";
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+	POKEPI 1;
+	"これぐらいは当たって当然<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"そうねぇ、それじゃ今度はもっと難しい問題を用意して待ってるわね&heart <CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"フフフ… どんな難問も光子力学理論で解いてみせる<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+		"それじゃあ、次回を楽しみに待ってるわね<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね2);
+	"うむ、では、さらば！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"それじゃまたね&heart<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_14 [終了会話カエル,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"いやー なかなかいい修行だったッス！<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"ふむふむ… なかなか興味深い体験だった<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_うっとり);
+		"やっぱり、板割りは心身ともにきたえられる<$&GobiKK><CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"なるほど… たしかに板割り開始前より、";
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+	POKEPI 1;
+	"筋肉成長率が５％、精神統一率が１０％向上している<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"これでまた一歩、世界最強に近づいた<$&GobiKK>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"うむ～ 早速、この測定値をもとに、心頭滅却理論を完成させる<$&Gobi>！<CR>";
+		POKEPI 2;
+		PLAYANIM('ANIM_うっとり);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね2);
+	"それでは、また会おう さらば！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_あれれ);
+		"ケロロ？もう帰る<$&GobiKK>？ ";
+		PLAYANIM('ANIM_ご機嫌);
+		"ンでは、まただ<$&GobiKK>～<CR>";
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_15 [終了会話カエル,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_あれれ);
+	"ふむふむ… なるほど… なかなかいいデータが採取できた<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ケロケ～ロ♪ 山小屋での修行は、一段と身が入る<$&GobiKD>なぁ<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"その通り<$&Gobi>！ ";
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+	POKEPI 1;
+	"データでも山小屋での修行は、通常より６．７％プラスの効果がえられると、でている<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_得意げ);
+		"そう<$&GobiKD>か？ まんず、よかった<$&GobiKK>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_うっとり);
+	"うむ～ それでは早速、このデータをもとに「山小屋と修行の関係」について、理論を完成させてみせる<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌);
+		"そんじゃ、まあ、オラも、そろそろ行く<$&GobiKK>～ ンじゃ、まただ<$&GobiKK>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね);
+	"うむ～ じゃあまた さらばだ～！<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_16 [終了会話ウサギ,ミニゲーム]
+{
+	POKEPI 1;
+	PLAYANIM('ANIM_頭ガリガリ);
+	"うむ～ 体を使うゲームは苦手だ<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_疑問);
+		"え？そう？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_悲しい);
+	PAUSE(1);
+		POKEPI 2;
+		PAUSE(1);
+		PLAYANIM('ANIM_気分良);
+		"その割には ガンバってた<$&GobiU>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_あっ);
+	"そう<$&Gobi>？<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_疑問);
+	"うむ～ きっと 関節にいいオイルをさせば 動きが良くなって もっと勝てるようになるに違いない～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ほんとに～？<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～ いつかパワーアップして帰ってくるから <$&You2> また対戦する<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"オッケー！ またやろうね～！<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"うむ～ また会おう さらば！<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_じゃあね2);
+		"バイバイッ！！<CR>";
+		WAITANIM;
+		PLAYANIM('ANIM_気分良);
+		PAUSE(1);
+}
+TEMPLATE TP_ミニゲーム_17 [終了会話ウサギ,ミニゲーム]
+{
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"面白かった<$&GobiU>～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_ご機嫌);
+	"うむうむ～ なかなか有意義なゲームだった<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_気分良);
+		"よかったね～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"今回「攻撃は最大の防御」という事が証明された<$&Gobi>～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_質問);
+		"そうなの<$&GobiU>？<CR>";
+		PLAYANIM('ANIM_あれれ);
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_うっとり);
+	"防御も もちろん大切だが 攻撃あってこそなのだ～<CR>";
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_うっとり);
+		"へ～<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_得意げ);
+	"勉強になった<$&Gobi>～ <$&You2> いつかまた一緒にゲームしてくれ～<CR>";
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_くすくす笑い);
+		"ウフフ&heart 楽しみにしてる<$&GobiU>！<CR>";
+		PAUSE(1);
+	POKEPI 1;
+	PLAYANIM('ANIM_じゃあね2);
+	"うむ では さらばなのだ～<CR>";
+	WAITANIM;
+	PLAYANIM('ANIM_気分良);
+	PAUSE(1);
+		POKEPI 2;
+		PLAYANIM('ANIM_ご機嫌MAX);
+		"じゃ～ね～！！<CR>";
+		PAUSE(1);
+}
+:cs_init_mini
+{
+	&GobiU  = "ピョン";
+	&GobiU2 = "ウサ";
+	&GobiI  = "わン";
+	&GobiI2 = "わ～ン";
+	&GobiKD = "ダス";
+	&GobiKK = "ケロ";
+	&GobiK3 = "ハァ～";
+	&GobiR = "ロボ";
+	&GobiN  = "ニャ";
+	&GobiN2 = "ニャ";
+	SWITCH get_stage_name()
+	{
+	CASE "snowfield";
+		&You2 = get_pokepi_name("toro");
+	CASE "gc";
+		&You2 = get_pokepi_name("jun");
+	CASE "party";
+		&You2 = get_pokepi_name("pierre");
+	CASE "mhut";
+		&You2 = get_pokepi_name("ricky");
+	CASE "ski";
+		&You2 = get_pokepi_name("suzuki");
+	}
+	&立ち位置 = 2;
+}
+:ランダム移動
+{
+	&マーク数 = get_num_mark();
+	IF &osn_name == "gc" OR (&pokepi_type == "toro" AND &osn_name == "snowfield" AND &立ち位置 == 2) OR rand(3)
+	{
+		IF &立ち位置 == 1 AND &pokepi_type == "suzuki" AND is_mark_exist( "suzuki1" )
+		{
+			WALKTO "ANIM_歩き", "suzuki1", 300;
+		}
+		ELSE
+		{
+			WALKTO "ANIM_歩き", &立ち位置, 300;
+		}
+	}
+	ELSE
+	{
+		WALKTO "ANIM_走り", &立ち位置, 500;
+	}
+	IF &pokepi_type == "ricky"
+	{
+		IF &osn_name == "shrine" AND &立ち位置 == 3
+		{
+			PLAYANIM "ANIM_かしわで";
+			WAITANIM;
+		}
+		ELSE
+		{
+			<リッキー修行モーション>;
+		}
+	}
+	ELSE
+	{
+		IF &osn_name == "gc" AND &立ち位置 == 2
+		{
+			<UFOキャッチャーで遊ぶモーション>;
+		}
+		ELSE
+		{
+			IF &osn_name == "wakasagi" AND (&立ち位置 == 2 OR &立ち位置 == 5)
+			{
+				<わかさぎ釣りモーション>;
+			}
+			ELSE
+			{
+				SWITCH( rand(5) )
+				{
+				CASE 0;
+					PLAYANIM "ANIM_疑問";
+				CASE 1;
+					PLAYANIM "ANIM_大笑い";
+				CASE 2;
+					PLAYANIM "ANIM_拍手";
+				CASE 3;
+					PLAYANIM "ANIM_カラオケ2";
+				CASE DEFAULT;
+					PLAYANIM "ANIM_ジャンプ";
+				}
+			}
+		}
+	}
+	PAUSE 3 + rand(3);
+	WAITANIM;
+	PLAYANIM "ANIM_アイドル";
+	PAUSE (2);
+	&立ち位置 = &立ち位置 + 1;
+	IF NOT is_mark_exist( &立ち位置 )
+	{
+		&立ち位置 = 1;
+	}
+}
+:わかさぎ釣りモーション
+{
+	WAITANIM;
+	PLAYANIM "ANIM_すわる";
+	WAITANIM;
+	PAUSE 2;
+	PLAYANIM "ANIM_たつ";
+	SWITCH rand(2)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_ハンマー攻撃成功";
+		WAITANIM;
+		ROTATE_TO_CAMERA;
+		PLAYANIM "ANIM_ご機嫌MAX";
+		PAUSE 1;
+	CASE DEFAULT;
+		PLAYANIM "ANIM_考え中";
+		WAITANIM;
+		PAUSE 1;
+		ROTATE_TO_CAMERA;
+		PLAYANIM "ANIM_頭ガリガリ";
+		PAUSE 1;
+	}
+}
+:UFOキャッチャーで遊ぶモーション
+{
+	WAITANIM;
+	PLAYANIM "ANIM_ハンマー攻撃成功";
+	WAITANIM;
+	SWITCH rand(3)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_怒り";
+	CASE 1;
+		PLAYANIM "ANIM_泣き";
+	CASE 2;
+		PLAYANIM "ANIM_ご機嫌MAX";
+	}
+}
+:宴会モーション
+{
+	CLOSE_FUKIDASHI;
+	&rot = 0;
+	SWITCH rand(3)
+	{
+	CASE 0;
+		set_property( &pokepi, "begin_rotation", "6.0" );
+		UPDATE_SCENE;
+		&rot = 1;
+	CASE 1;
+		set_property( &pokepi, "begin_rotation", "-6.0" );
+		UPDATE_SCENE;
+		&rot = 1;
+	}
+	SWITCH rand(4)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_拍手";
+		PAUSE rand(3) + 2;
+	CASE 1;
+		PLAYANIM "ANIM_うっとり";
+		PAUSE rand(3) + 2;
+	CASE 2;
+		PLAYANIM "ANIM_温泉";
+		PAUSE rand(1) + 3;
+	CASE DEFAULT;
+		PLAYANIM "ANIM_ご機嫌MAX";
+		PAUSE rand(3) + 2;
+	}
+	SWITCH rand(3)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_アイドル";
+	CASE 1;
+		PLAYANIM "ANIM_照れ";
+	CASE DEFAULT;
+		PLAYANIM "ANIM_得意げ";
+	}
+	PAUSE rand(4)+2;
+	IF &rot != 0
+	{
+		<こっち向く>;
+	}
+}
+:リッキー修行モーション
+{
+	SWITCH rand(4)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_ジャンプ";
+	CASE 1;
+		PLAYANIM "ANIM_ジャンプ回転";
+		WAITANIM;
+	CASE 2;
+		PLAYANIM "ANIM_板割り打ち成功";
+		WAITANIM;
+		PLAYANIM "ANIM_板割り打ち成功";
+		WAITANIM;
+	CASE DEFAULT;
+		PLAYANIM "ANIM_板割り打ちアイドル";
+		PAUSE 2;
+	}
+}
+:温泉モーション
+{
+	CLOSE_FUKIDASHI;
+	&rot = 0;
+	SWITCH rand(3)
+	{
+	CASE 0;
+		set_property( &pokepi, "begin_rotation", "6.0" );
+		UPDATE_SCENE;
+		&rot = 1;
+	CASE 1;
+		set_property( &pokepi, "begin_rotation", "-6.0" );
+		UPDATE_SCENE;
+		&rot = 1;
+	}
+	SWITCH rand(4)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_拍手";
+		PAUSE rand(3) + 2;
+	CASE 1;
+		PLAYANIM "ANIM_うっとり";
+		PAUSE rand(3) + 2;
+	CASE 2;
+		PLAYANIM "ANIM_くすくす笑い";
+		PAUSE rand(1) + 3;
+	CASE DEFAULT;
+		PLAYANIM "ANIM_ご機嫌MAX";
+		PAUSE rand(3) + 2;
+	}
+	SWITCH rand(3)
+	{
+	CASE 0;
+		PLAYANIM "ANIM_温泉";
+	CASE 1;
+		PLAYANIM "ANIM_得意げ";
+	CASE DEFAULT;
+		PLAYANIM "ANIM_照れ";
+	}
+	PAUSE 3 + rand(5);
+	IF &rot != 0
+	{
+		<こっち向く>;
+	}
+}
+:こっち向く
+{
+	PLAYANIM "ANIM_アイドル";
+	ROTATE_TO_CAMERA;
+	PAUSE "m500";
+}
+:相手ポケピ登場
+{
+	set_property( &pokepi, "rotation", "" );
+	set_property( &pokepi2, "visible", 1 );
+	UPDATE_SCENE;
+	POKEPI 1;
+	IF &osn_name != "party"
+	{
+		WALKTO "ANIM_歩き", "mark1", 400;
+	}
+	SWITCH rand(5)
+	{
+	CASE 1;
+		PLAYANIM "ANIM_疑問";
+	CASE 2;
+		PLAYANIM "ANIM_大笑い";
+	CASE 3;
+		PLAYANIM "ANIM_おろおろ";
+	CASE 4;
+		PLAYANIM "ANIM_うっとり";
+	CASE DEFAULT;
+		PLAYANIM "ANIM_あれれ";
+	}
+	POKEPI 2;
+	WALKTO "ANIM_歩き", "mark2", 400;
+	POKEPI 1;
+}
+:相手ポケピ去る
+{
+	POKEPI 1;
+	PLAYANIM "ANIM_バイバイ";
+	POKEPI 2;
+	WALKTO "ANIM_走り", "out", 700;
+	POKEPI 1;
+}
+:main
+{
+	<cs_init_hot_start>;
+	<cs_init_mini>;
+	&stage_no = get_stage_number();
+	SWITCH &stage_no {
+	CASE 1;
+		[終了会話ネコ,ミニゲーム];
+		<相手ポケピ去る>;
+		<ランダム移動>;
+		PAUSE(3);
+		<こっち向く>;
+		[終了会話,雪野原];
+	CASE 2;
+		[終了会話カエル,ミニゲーム];
+		<相手ポケピ去る>;
+		<ランダム移動>;
+		PAUSE(3);
+		<こっち向く>;
+		[終了会話,山小屋];
+	CASE 5;
+		set_property( &pokepi, "rotation", "40" );
+		UPDATE_SCENE;
+		[終了会話イヌ,ミニゲーム];
+		<相手ポケピ去る>;
+		<こっち向く>;
+		[終了会話,宴会場];
+	CASE 7;
+		[終了会話ウサギ,ミニゲーム];
+		<相手ポケピ去る>;
+		<ランダム移動>;
+		PAUSE(3);
+		<こっち向く>;
+		[終了会話,ゲームコーナー];
+	}
+	PAUSE 3;
+}
+

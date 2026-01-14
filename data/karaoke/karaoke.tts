@@ -1,0 +1,692 @@
+//──────────────────────────────────────────
+//	カラオケモード スクリプト
+//──────────────────────────────────────────
+
+//------------------------------------------------------------------------------------
+// 開始時のポケピセリフ（岩田作成(;´д`)ｲｲﾉｶ?）
+
+TEMPLATE [カラオケ開始,toro]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"はじめるニャ～<CR>準備はいいかニャ～？<CR>";
+}
+
+TEMPLATE [カラオケ開始,jun]
+{
+	PLAYANIM 'ANIM_ご機嫌MAX;
+	"はじめるピョン～<CR>準備はいいッスか～？<CR>";
+}
+
+TEMPLATE [カラオケ開始,pierre]
+{
+	PLAYANIM 'ANIM_ご機嫌MAX;
+	"はじめるんだワン～<CR>準備はよろしいかしら～？<CR>";
+}
+
+TEMPLATE [カラオケ開始,ricky]
+{
+	PLAYANIM 'ANIM_ご機嫌MAX;
+	"はじめるケロよ～<CR>準備はいいダスか～？<CR>";
+}
+
+TEMPLATE [カラオケ開始,suzuki]
+{
+	PLAYANIM 'ANIM_ご機嫌MAX;
+	"よし、そろそろはじめるのだ～<CR>準備はいいか～？<CR>";
+}
+
+//------------------------------------------------------------------------------------
+// 成績結果が良い時の台詞
+
+TEMPLATE [カラオケ成績良,toro]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"うにゃ～ すごいの<$&Gobi>～！ とっても上手だったの<$&Gobi>～！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,toro]
+{
+	PLAYANIM('ANIM_うっとり);
+	"スゴイ<$&Gobi>！ スゴイ<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"きっと のどじまん大会にでたら優勝なの<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績良,toro]
+{
+	PLAYANIM('ANIM_うっとり);
+//	"うにゃ～&heart <$&You> とってもステキだったの<$&Gobi>～！ そんけいなの<$&Gobi>～！<CR>";
+	"うにゃ～&heart とってもステキだったの<$&Gobi>～！ そんけいなの<$&Gobi>～！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,toro]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"スゴイ<$&Gobi>～！ びっくりだ<$&Gobi>～！ 拍手なの<$&Gobi>～！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,toro]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ビックリ<$&Gobi>！ とっても上手だったの<$&Gobi>～！";
+	PLAYANIM('ANIM_くすくす笑い);
+	"本物の歌手みたいなの<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績良,jun]
+{
+	PLAYANIM('ANIM_ビックリ);
+	"ビックリ～！！";
+	WAITANIM;
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	" うまいッスね～！<$&You>～！<CR>";
+	" うまいッスね～！<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"うっとりしちゃったッスよ～<CR>";
+}
+
+TEMPLATE [カラオケ成績良,jun]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"すごい！感動した！素晴らしいッス！<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"・・・もしかしてプロの方？<CR>";
+}
+
+TEMPLATE [カラオケ成績良,jun]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"うーまーいー<$&Gobi>～！！<CR>";
+	PAUSE(1);
+	PLAYANIM('ANIM_くすくす笑い);
+//	"もしかして<$&You>・・・隠れてボイストレーニングしてる？<CR>";
+	"もしかして・・・隠れてボイストレーニングしてる？<CR>";
+}
+
+TEMPLATE [カラオケ成績良,jun]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	"<$&You>ってば すごい<$&Gobi>！";
+	"すごい<$&Gobi>！";
+	PLAYANIM('ANIM_うっとり);
+	" あの・・・ファンになっていいッスか&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績良,jun]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	"くぁ～！負けた～、アンタにゃ負けたよ <$&You>～<CR>";
+	"くぁ～！負けた～、アンタにゃ負けたよ～<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"やるね～&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績良,ricky]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ケロケ～ロ♪ やる<$&GobiD>なぁ～ オラ 聞き惚れてしまった<$&GobiD>よ～<CR>";
+}
+
+TEMPLATE [カラオケ成績良,ricky]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"ケロロ♪ いい声<$&GobiD>・・・<CR>";
+	PLAYANIM('ANIM_うっとり);
+	"オラにもひとつ 歌い方を教えてほしいもん<$&GobiD>なぁ<CR>";
+}
+
+TEMPLATE [カラオケ成績良,ricky]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"素晴らしい<$&GobiD>～！<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"でも 慢心してはいけない<$&GobiK>よー！ これからも日々精進あるのみ<$&GobiD>～！！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,ricky]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"すごい<$&GobiK>！！ もしや・・・カラオケ免許皆伝<$&GobiD>か？<CR>";
+}
+
+TEMPLATE [カラオケ成績良,ricky]
+{
+	PLAYANIM('ANIM_うっとり);
+	"すごく上手い<$&GobiD>なぁ～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"日頃 よほど歌の修行してるん<$&GobiD>な！ オラもがんばらなければ！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,pierre]
+{
+	PLAYANIM('ANIM_うっとり);
+	"ふふ～ん&heart ステキなソングだった<$&Gobi2>！ また聞かせてね&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績良,pierre]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	"とっても上手だった<$&Gobi2>！ <$&You>ってば すっごくス・テ・キ&heart<CR>";
+	"とっても上手だった<$&Gobi2>！ すっごくス・テ・キ&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績良,pierre]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+//	"うまいわね～ <$&You>～ 聞いててほれぼれしちゃった<$&Gobi2>！<CR>";
+	"うまいわね～ 聞いててほれぼれしちゃった<$&Gobi2>！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,pierre]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"すごい<$&Gobi2>！<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"・・・ねえ？ 歌手デビューしない<$&Gobi>？ きっとミリオン狙える<$&Gobi2>！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,pierre]
+{
+	PLAYANIM('ANIM_うっとり);
+//	"クゥ～ン&heart やるじゃない！<$&You>！ とろけるようなな歌声に もうメロメロだ<$&Gobi2>！<CR>";
+	"クゥ～ン&heart やるじゃない！ とろけるようなな歌声に もうメロメロだ<$&Gobi2>！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,suzuki]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	"やるな <$&You>～！ 正直ここまで上手いとは思わなかった<$&Gobi>～！！<CR>";
+	"やるな～！ 正直ここまで上手いとは思わなかった<$&Gobi>～！！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,suzuki]
+{
+	PLAYANIM('ANIM_疑問);
+//	"おお！？もしや <$&You>・・・<CR>";
+	"おお！？もしや・・・<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"絶対音感の持ち主ではないのか～！？<CR>";
+}
+
+TEMPLATE [カラオケ成績良,suzuki]
+{
+	PLAYANIM('ANIM_うっとり);
+	"素晴らしかった<$&Gobi>～！ 久しぶりにいい音波を受信することができた<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績良,suzuki]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"うむうむ～ なかなかいい歌声だった<$&Gobi>～！<CR>";
+	PLAYANIM('ANIM_ご機嫌MAX);
+//	"見直したぞ <$&You>～！<CR>";
+	"見直したぞ～！<CR>";
+}
+
+TEMPLATE [カラオケ成績良,suzuki]
+{
+	PLAYANIM('ANIM_ご機嫌MAX);
+	"おお～ 計算つくされた音程とメリハリのついた声量～ 素晴らしかった<$&Gobi>～！<CR>";
+}
+
+//------------------------------------------------------------------------------------
+// 成績結果が普通の時の台詞
+
+TEMPLATE [カラオケ成績普通_XX,toro]
+{
+	PLAYANIM('ANIM_うっとり);
+//	"うにゃ～ <$&You>って お歌 上手なの<$&Gobi>～ いい<$&Gobi>～<CR>";
+	"うにゃ～ お歌 上手なの<$&Gobi>～ いい<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通_XX,toro]
+{
+	PLAYANIM('ANIM_ご機嫌);
+	"上手だったと思う<$&Gobi>～ こんどいっしょに歌ってほしい<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,toro]
+{
+	PLAYANIM('ANIM_うっとり);
+	"あのね・・・よくわかんなかったけど・・・上手だと思うの<$&Gobi>・・・<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,toro]
+{
+	PLAYANIM('ANIM_気分良);
+	"うにゃ・・・けっこう むずかしい歌だったの<$&Gobi>・・・<CR>";
+}
+
+TEMPLATE [カラオケ成績普通_XX,toro]
+{
+	PLAYANIM('ANIM_得意げ);
+//	"にゃにゃ～ <$&You> がんばったの<$&Gobi>～ ステキだった<$&Gobi>～<CR>";
+	"にゃにゃ～ がんばったの<$&Gobi>～ ステキだった<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通_XX,jun]
+{
+	PLAYANIM('ANIM_得意げ);
+//	"なかなかよかったピョン～ <$&You> けっこうカラオケ行ってるっしょ～？<CR>";
+	"なかなかよかったピョン～ けっこうカラオケ行ってるっしょ～？<CR>";
+	PLAYANIM('ANIM_疑問);
+}
+
+TEMPLATE [カラオケ成績普通,jun]
+{
+	"うーん・・・もうちょっとテンポがあえば完璧だった<$&Gobi>！おしい！<CR>";
+	PLAYANIM('ANIM_気分良);
+}
+
+TEMPLATE [カラオケ成績普通_XX,jun]
+{
+	"けっこうウマいッスね～ ちょっと見直しちゃった<$&Gobi>！<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+}
+
+TEMPLATE [カラオケ成績普通,jun]
+{
+	"それなりにうまかったッスよ～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"・・・ま、アタクシには負けるけどねっ&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,jun]
+{
+	PLAYANIM('ANIM_疑問);
+	"うう～ん まあまあかな～？<CR>";
+	PLAYANIM('ANIM_ご機嫌);
+	"もっと上を目指してガンバ！<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,ricky]
+{
+	PLAYANIM('ANIM_気分良);
+	"なかなかの歌だった<$&GobiD>な～<CR>";
+	PLAYANIM('ANIM_得意げ);
+	"もっともっと修行すれば もっともっと上手くなるからガンバる<$&GobiD>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,ricky]
+{
+	PLAYANIM('ANIM_気分良);
+	"ケロケ～ロ♪ まあまあだった<$&GobiK>～<CR>";
+	PLAYANIM('ANIM_くすくす笑い);
+	"でも世間の荒波はキビいい<$&GobiD>！もっと頑張る<$&GobiD>よぉ～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,ricky]
+{
+	PLAYANIM('ANIM_ご機嫌);
+	"けっこう上手だった<$&GobiK>～ でも次はもっと上手くなってるトコがみたい<$&GobiD>な～ ガンバル<$&GobiK>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,ricky]
+{
+	PLAYANIM('ANIM_疑問);
+//	"ナルホド・・・<$&You>の実力がわかった<$&GobiK>～<CR>";
+	"ナルホド・・・実力はわかった<$&GobiK>～<CR>";
+	PLAYANIM('ANIM_気分良);
+	"中の中といったところ<$&GobiD>なぁ～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,ricky]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"はぁ～ なかなかやる<$&GobiD>なぁ～<CR>";
+	PLAYANIM('ANIM_疑問);
+	"でも正直 もう少し上手いと思っていた<$&GobiK>・・・<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,pierre]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"うーん まあまあの歌声ね～ もっとトレーニングすれば もっと上手になる<$&Gobi>！<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,pierre]
+{
+	PLAYANIM('ANIM_疑問);
+	"えーっと・・・そうね～";
+	PLAYANIM('ANIM_得意げ);
+	" 並って感じかしら？ 次はもっと頑張りましょうね&heart<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,pierre]
+{
+	PLAYANIM('ANIM_得意げ);
+	"もうちょっとテンポよく歌えればいいと思う<$&Gobi>！ もうちょっとね！<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,pierre]
+{
+	PLAYANIM('ANIM_疑問);
+	"うーん そうね～";
+	PLAYANIM('ANIM_気分良);
+	" 楽しく歌えてるなら それはそれでいいと思う<$&Gobi2><CR>";
+}
+
+TEMPLATE [カラオケ成績普通,pierre]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"うふふ&heart 結構イイかんじだった<$&Gobi2>！<CR>";
+	PLAYANIM('ANIM_気分良);
+	"もうひとこえすれば完璧だ<$&Gobi>！<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,suzuki]
+{
+	PLAYANIM('ANIM_ご機嫌);
+//	"うむうむ～ まあ こんなものだろう～ なかなかよかったぞ <$&You>～<CR>";
+	"うむうむ～ まあ こんなものだろう～ なかなかよかったぞ～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,suzuki]
+{
+	PLAYANIM('ANIM_気分良);
+	"なかなか上手かった<$&Gobi>～ もう少し正確に歌詞を歌えれば いい歌手になれる<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,suzuki]
+{
+	PLAYANIM('ANIM_得意げ);
+//	"まあ もっと上手に歌うことは可能だろう～ 努力するのだ～<$&You>～<CR>";
+	"まあ もっと上手に歌うことは可能だろう～ 努力するのだ～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,suzuki]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"うむ～ 人並みには歌えるようだな～ あと ひと踏ん張りだ<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績普通,suzuki]
+{
+	PLAYANIM('ANIM_得意げ);
+//	"歌詞を少し間違えたようだが なかなかよかったぞ <$&You>～ また聞かせてくれ～<CR>";
+	"歌詞を少し間違えたようだが なかなかよかったぞ～ また聞かせてくれ～<CR>";
+}
+
+//------------------------------------------------------------------------------------
+// 成績結果が悪いの時の台詞
+
+TEMPLATE [カラオケ成績悪,toro]
+{
+	PLAYANIM('ANIM_あれれ);
+//	"うにゃ・・・もしかして・・・<$&You>・・・おんち？<CR>";
+	"うにゃ・・・もしかして・・・おんち？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,toro]
+{
+	PLAYANIM('ANIM_おどおど);
+	"あれれ？ ふにゃ・・・はじめて歌った歌なのか<$&Gobi>？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,toro]
+{
+	PLAYANIM('ANIM_悲しい);
+	"うにゃ！？ ふにゃにゃ？どうしたの<$&Gobi>？ もっとがんばるの<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,toro]
+{
+	PLAYANIM('ANIM_疑問);
+//	"あれれ？ どうしちゃったの<$&Gobi> <$&You>？ おなかいたいの<$&Gobi>？<CR>";
+	"あれれ？ どうしちゃったの<$&Gobi> おなかいたいの<$&Gobi>？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,toro]
+{
+	PLAYANIM('ANIM_気分良);
+	"うみゅ～・・・楽しく歌えたならそれでいいの<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,jun]
+{
+	PLAYANIM('ANIM_不機嫌);
+	"うーん・・・ まあ それなりだった<$&Gobi>・・・<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,jun]
+{
+	PLAYANIM('ANIM_疑問);
+//	"あれ？ もしかして<$&You> 音楽の成績・・・１か２だった<$&Gobi>？<CR>";
+	"あれ？ もしかして 音楽の成績・・・１か２だった<$&Gobi>？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,jun]
+{
+	PLAYANIM('ANIM_疑問);
+	"うーん・・・そうッスね～ 音痴は直さないとね～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,jun]
+{
+	PLAYANIM('ANIM_おどおど);
+//	"あれ～？ <$&You>ってば 歌うの あんまり得意じゃない<$&Gobi>？<CR>";
+	"あれ～？ 歌うの あんまり得意じゃない<$&Gobi>？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,jun]
+{
+	PLAYANIM('ANIM_疑問);
+//	"<$&You>・・・もしかして この曲知らなかった<$&Gobi>？<CR>";
+	"・・・もしかして この曲知らなかった<$&Gobi>？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,ricky]
+{
+	PLAYANIM('ANIM_あれれ);
+	"ケロロ？ どうした<$&GobiK>？ 調子悪かった<$&GobiD>か？<CR>";
+	PLAYANIM('ANIM_普通);
+	"・・・まあ そんな日もある<$&GobiK>よ～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,ricky]
+{
+	PLAYANIM('ANIM_疑問);
+	"うーん・・・あえて言う<$&GobiD>！<CR>";
+	PLAYANIM('ANIM_頭ガリガリ);
+//	"<$&You>の歌はイマイチだ<$&GobiK>！ もっと精進！精進！だ<$&GobiK>～！<CR>";
+	"イマイチだ<$&GobiK>！ もっと精進！精進！だ<$&GobiK>～！<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,ricky]
+{
+	PLAYANIM('ANIM_不機嫌);
+//	"<$&You>は 歌の修行が足りないようだ<$&GobiK>・・・<CR>";
+	"歌の修行が足りないようだ<$&GobiK>・・・<CR>";
+	PLAYANIM('ANIM_頭ガリガリ);
+	"これから毎日 修行をする<$&GobiD>！！<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,ricky]
+{
+	PLAYANIM('ANIM_疑問);
+	"ケロケ～ロ・・・ちょっとイマイチだった<$&GobiK>～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,ricky]
+{
+	PLAYANIM('ANIM_眠い);
+	"どうした<$&GobiD>？ 調子悪い<$&GobiD>か？<CR>";
+	PLAYANIM('ANIM_疑問);
+//	"うむむ・・・<$&You>は 一から出直したほうがよさそうだ<$&GobiK>・・・<CR>";
+	"うむむ・・・一から出直したほうがよさそうだ<$&GobiK>・・・<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,pierre]
+{
+	PLAYANIM('ANIM_不機嫌);
+	"う～ん・・・もう！期待はずれだった<$&Gobi>！ もっとガンバって歌う<$&Gobi>！<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,pierre]
+{
+	PLAYANIM('ANIM_疑問);
+	"そうね・・・可もなく不可もなくってところかしら？<CR>";
+	PLAYANIM('ANIM_普通);
+	"次は期待してる<$&Gobi>～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,pierre]
+{
+	PLAYANIM('ANIM_疑問);
+//	"あらら？・・・<$&You>の実力はそんなもんじゃないはず<$&Gobi>！ もっとがんばる<$&Gobi>！<CR>";
+	"あらら？・・・そんなもんじゃないはず<$&Gobi>！ もっとがんばる<$&Gobi>！<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,pierre]
+{
+	PLAYANIM('ANIM_疑問);
+	"そうね 調子悪い時は誰にもあるものだ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_眠い);
+	"ちょっと休んだ方がいいかもしれない<$&Gobi2>～？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,pierre]
+{
+	PLAYANIM('ANIM_くすくす笑い);
+	"くすくすっ&heart どうした<$&Gobi>？ ふざけて歌ってたのかしら？<CR>";
+	PLAYANIM('ANIM_おどおど);
+	"・・・って 実はもしかして・・・音痴？<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,suzuki]
+{
+	PLAYANIM('ANIM_疑問);
+//	"むむ～ どうした～？ <$&You>の実力はその程度か～<CR>";
+	"むむ～ どうした～？ その程度か～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,suzuki]
+{
+	PLAYANIM('ANIM_疑問);
+//	"・・・うーむ 正直なところ 及第点だ<$&Gobi>～<CR>";	// ん？及第点でいいのでしょうか？(Iwata)
+	"・・・うーむ 正直なところ 落第点だ<$&Gobi>～<CR>";
+	PLAYANIM('ANIM_おどおど);
+//	"もっとガンバるのだ<$&You>～<CR>";
+	"もっとガンバるのだ～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,suzuki]
+{
+	PLAYANIM('ANIM_不機嫌);
+//	"うむ～ <$&You>には失望した<$&Gobi>～ もっと歌の勉強をするのだ～<CR>";
+	"うむ～ 失望した<$&Gobi>～ もっと歌の勉強をするのだ～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,suzuki]
+{
+	PLAYANIM('ANIM_疑問);
+//	"・・・<$&You>にはちょっとレベルが高かったか～？<CR>";
+	"・・・ちょっとレベルが高かったか～？<CR>";
+	PLAYANIM('ANIM_眠い);
+	"もっと簡単な曲を歌うのだ～<CR>";
+}
+
+TEMPLATE [カラオケ成績悪,suzuki]
+{
+	PLAYANIM('ANIM_おろおろ);
+//	"曲を覚えるまで歌いこむのだ<$&You>～<CR>";
+	"曲を覚えるまで歌いこむのだ～<CR>";
+	PLAYANIM('ANIM_おどおど);
+	"ガンバレー！期待しているぞ～<CR>";
+}
+
+//------------------------------------------------------------------------------------
+:main
+{
+	<初期化>;
+	
+	PAUSE 3;
+	
+	[カラオケ開始,&pokepi_type];
+	WAIT;
+	
+	IF rand(2) == 1
+	{
+		PLAYANIM 'ANIM_カラオケ;
+	}
+	ELSE
+	{
+		PLAYANIM 'ANIM_カラオケ2;
+	}
+
+	PAUSE 1;
+	KARAOKE;
+
+	IF && >= 90
+	{
+		PLAYSOUND "se_jin_a";
+		[カラオケ成績良,&pokepi_type];
+	}
+	ELSE
+	{
+		IF && >= 80
+		{
+			PLAYSOUND "se_jin_b";
+			[カラオケ成績良,&pokepi_type];
+		}
+		ELSE
+		{
+			IF && >= 60
+			{
+				PLAYSOUND "se_jin_c";
+				[カラオケ成績普通,&pokepi_type];
+			}
+			ELSE
+			{
+				IF && >= 40
+				{
+					PLAYSOUND "se_jin_d";
+					IF && >= 50
+					{
+						[カラオケ成績普通,&pokepi_type];
+					}
+					ELSE
+					{
+						[カラオケ成績悪,&pokepi_type];
+					}
+				}
+				ELSE
+				{
+					PLAYSOUND "se_jin_e";
+					[カラオケ成績悪,&pokepi_type];
+				}
+			}
+		}
+	}
+
+	WAIT;
+}
+
+:初期化
+{
+	&Me		= master_petname;
+	&You	= master_name;
+
+	SWITCH &pokepi_type
+	{
+	CASE "toro";
+		&Gobi	= "ニャ";
+		&Gobi2	= "ニャ";
+	
+	CASE "jun";
+		&Gobi	= "ピョン";
+		&Gobi2	= "ウサ";
+	
+	CASE "pierre";
+		&Gobi	= "わン";
+		&Gobi2	= "わ～ン";
+	
+	CASE "ricky";
+		&GobiD	= "ダス";
+		&GobiK	= "ケロ";
+		&Gobi3	= "ハァ～";
+	
+	CASE "suzuki";
+		&Gobi	= "ロボ";
+	}
+}

@@ -1,0 +1,238 @@
+//──────────────────────────────────────────
+//	マップ画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder	= "ohanashi/map/";
+	&pokepi_folder	= "common/pokepi/";
+
+	&pokepi_type = master_pettypename();
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// 3D 設定（ダミー）
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	// 背景
+	set_property( &scene, "BG", &data_folder + "map_bg.jpg" );
+	set_property( &scene, "BGM", "frontend/BGM_02.wav" );
+
+	set_property( &scene, "fade_color", "0 0 0" );	// ブラックアウト
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&menu	= create_object( "Menu" );
+		&btn_bar		= create_object( "Button" );
+		&btn_gc			= create_object( "Button" );
+		&btn_idle		= create_object( "Button" );
+		&btn_lake		= create_object( "Button" );
+		&btn_mhut		= create_object( "Button" );
+		&btn_mount		= create_object( "Button" );
+		&btn_party		= create_object( "Button" );
+		&btn_ski		= create_object( "Button" );
+		&btn_snow		= create_object( "Button" );
+		&btn_onsen		= create_object( "Button" );
+		&btn_res_toro	= create_object( "Button" );
+		&btn_res_jun	= create_object( "Button" );
+		&btn_res_pierre	= create_object( "Button" );
+		&btn_res_ricky	= create_object( "Button" );
+		&btn_res_suzuki	= create_object( "Button" );
+		add_child( &menu, &btn_bar );
+		add_child( &menu, &btn_gc );
+		add_child( &menu, &btn_idle );
+		add_child( &menu, &btn_lake );
+		add_child( &menu, &btn_mhut );
+		add_child( &menu, &btn_mount );
+		add_child( &menu, &btn_party );
+		add_child( &menu, &btn_ski );
+		add_child( &menu, &btn_snow );
+		add_child( &menu, &btn_onsen );
+		add_child( &menu, &btn_res_toro );
+		add_child( &menu, &btn_res_jun );
+		add_child( &menu, &btn_res_pierre );
+		add_child( &menu, &btn_res_ricky );
+		add_child( &menu, &btn_res_suzuki );
+
+	add_child( &scene, &menu );
+
+	&fader	= create_object("Fader");
+	&popup	= create_object("Sprite");
+	add_child( &scene, &fader );
+	add_child( &scene, &popup );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	// メニュー
+	set_property( &menu, "name", "menu" );
+	set_property( &menu, "focus", 0 );
+
+	&button_width	= 128;
+	&button_height	= 128;
+
+	set_property( &btn_bar, "name", "bar" );
+	set_property( &btn_bar, "visible", 0 );
+	set_property( &btn_bar, "texture_normal", &data_folder + "bar_a.png" );
+	set_property( &btn_bar, "texture_focus",  &data_folder + "bar_b.png" );
+	set_property( &btn_bar, "x", 516 );
+	set_property( &btn_bar, "y", 288 );
+	set_property( &btn_bar, "width",  &button_width );
+	set_property( &btn_bar, "height", &button_height );
+
+	set_property( &btn_gc, "name", "gc" );
+	set_property( &btn_gc, "visible", 0 );
+	set_property( &btn_gc, "texture_normal", &data_folder + "gc_a.png" );
+	set_property( &btn_gc, "texture_focus",  &data_folder + "gc_b.png" );
+	set_property( &btn_gc, "x", 455 );
+	set_property( &btn_gc, "y", 348 );
+	set_property( &btn_gc, "width",  &button_width );
+	set_property( &btn_gc, "height", &button_height );
+
+	set_property( &btn_idle, "name", "hotel" );
+	set_property( &btn_idle, "visible", 0 );
+	set_property( &btn_idle, "texture_normal", &data_folder + "hotel_a.png" );
+	set_property( &btn_idle, "texture_focus",  &data_folder + "hotel_b.png" );
+	set_property( &btn_idle, "x", 365 );
+	set_property( &btn_idle, "y", 285 );
+	set_property( &btn_idle, "width",  &button_width );
+	set_property( &btn_idle, "height", &button_height );
+
+	set_property( &btn_lake, "name", "lake" );
+	set_property( &btn_lake, "visible", 0 );
+	set_property( &btn_lake, "texture_normal", &data_folder + "lake_a.png" );
+	set_property( &btn_lake, "texture_focus",  &data_folder + "lake_b.png" );
+	set_property( &btn_lake, "x", 109 );
+	set_property( &btn_lake, "y", 352 );
+	set_property( &btn_lake, "width",  &button_width );
+	set_property( &btn_lake, "height", &button_height );
+
+	set_property( &btn_mhut, "name", "mhut" );
+	set_property( &btn_mhut, "visible", 0 );
+	set_property( &btn_mhut, "texture_normal", &data_folder + "mhut_a.png" );
+	set_property( &btn_mhut, "texture_focus",  &data_folder + "mhut_b.png" );
+	set_property( &btn_mhut, "x", 469 );
+	set_property( &btn_mhut, "y", 123 );
+	set_property( &btn_mhut, "width",  &button_width );
+	set_property( &btn_mhut, "height", &button_height );
+
+	set_property( &btn_mount, "name", "mountain" );
+	set_property( &btn_mount, "visible", 0 );
+	set_property( &btn_mount, "texture_normal", &data_folder + "mountain_a.png" );
+	set_property( &btn_mount, "texture_focus",  &data_folder + "mountain_b.png" );
+	set_property( &btn_mount, "x", 483 );
+	set_property( &btn_mount, "y", 21 );
+	set_property( &btn_mount, "width",  &button_width );
+	set_property( &btn_mount, "height", &button_height );
+
+	set_property( &btn_party, "name", "party" );
+	set_property( &btn_party, "visible", 0 );
+	set_property( &btn_party, "texture_normal", &data_folder + "party_a.png" );
+	set_property( &btn_party, "texture_focus",  &data_folder + "party_b.png" );
+	set_property( &btn_party, "x", 494 );
+	set_property( &btn_party, "y", 219 );
+	set_property( &btn_party, "width",  &button_width );
+	set_property( &btn_party, "height", &button_height );
+
+	set_property( &btn_ski, "name", "ski" );
+	set_property( &btn_ski, "visible", 0 );
+	set_property( &btn_ski, "texture_normal", &data_folder + "ski_a.png" );
+	set_property( &btn_ski, "texture_focus",  &data_folder + "ski_b.png" );
+	set_property( &btn_ski, "x", 288 );
+	set_property( &btn_ski, "y", 67 );
+	set_property( &btn_ski, "width",  &button_width );
+	set_property( &btn_ski, "height", &button_height );
+
+	set_property( &btn_snow, "name", "snowfield" );
+	set_property( &btn_snow, "visible", 0 );
+	set_property( &btn_snow, "texture_normal", &data_folder + "snowfield_a.png" );
+	set_property( &btn_snow, "texture_focus",  &data_folder + "snowfield_b.png" );
+	set_property( &btn_snow, "x", 126 );
+	set_property( &btn_snow, "y", 78 );
+	set_property( &btn_snow, "width",  &button_width );
+	set_property( &btn_snow, "height", &button_height );
+
+	set_property( &btn_onsen, "name", "spa" );
+	set_property( &btn_onsen, "visible", 0 );
+	set_property( &btn_onsen, "texture_normal", &data_folder + "spa_a.png" );
+	set_property( &btn_onsen, "texture_focus",  &data_folder + "spa_b.png" );
+	set_property( &btn_onsen, "x", 24 );
+	set_property( &btn_onsen, "y", 42 );
+	set_property( &btn_onsen, "width",  &button_width );
+	set_property( &btn_onsen, "height", &button_height );
+
+	set_property( &btn_res_toro, "name", "wakasagi" );
+	set_property( &btn_res_toro, "visible", 0 );
+	set_property( &btn_res_toro, "texture_normal", &data_folder + "wakasagi_a.png" );
+	set_property( &btn_res_toro, "texture_focus",  &data_folder + "wakasagi_b.png" );
+	set_property( &btn_res_toro, "x", 375 );
+	set_property( &btn_res_toro, "y", 182 );
+	set_property( &btn_res_toro, "width",  &button_width );
+	set_property( &btn_res_toro, "height", &button_height );
+
+	set_property( &btn_res_jun, "name", "noodle" );
+	set_property( &btn_res_jun, "visible", 0 );
+	set_property( &btn_res_jun, "texture_normal", &data_folder + "noodle_a.png" );
+	set_property( &btn_res_jun, "texture_focus",  &data_folder + "noodle_b.png" );
+	set_property( &btn_res_jun, "x", 248 );
+	set_property( &btn_res_jun, "y", 338 );
+	set_property( &btn_res_jun, "width",  &button_width );
+	set_property( &btn_res_jun, "height", &button_height );
+
+	set_property( &btn_res_ricky, "name", "shrine" );
+	set_property( &btn_res_ricky, "visible", 0 );
+	set_property( &btn_res_ricky, "texture_normal", &data_folder + "shrine_a.png" );
+	set_property( &btn_res_ricky, "texture_focus",  &data_folder + "shrine_b.png" );
+	set_property( &btn_res_ricky, "x", 153 );
+	set_property( &btn_res_ricky, "y", 239 );
+	set_property( &btn_res_ricky, "width",  &button_width );
+	set_property( &btn_res_ricky, "height", &button_height );
+
+	set_property( &btn_res_pierre, "name", "shop" );
+	set_property( &btn_res_pierre, "visible", 0 );
+	set_property( &btn_res_pierre, "texture_normal", &data_folder + "shop_a.png" );
+	set_property( &btn_res_pierre, "texture_focus",  &data_folder + "shop_b.png" );
+	set_property( &btn_res_pierre, "x", 257 );
+	set_property( &btn_res_pierre, "y", 184 );
+	set_property( &btn_res_pierre, "width",  &button_width );
+	set_property( &btn_res_pierre, "height", &button_height );
+
+	set_property( &btn_res_suzuki, "name", "cave" );
+	set_property( &btn_res_suzuki, "visible", 0 );
+	set_property( &btn_res_suzuki, "texture_normal", &data_folder + "cave_a.png" );
+	set_property( &btn_res_suzuki, "texture_focus",  &data_folder + "cave_b.png" );
+	set_property( &btn_res_suzuki, "x", 59 );
+	set_property( &btn_res_suzuki, "y", 171 );
+	set_property( &btn_res_suzuki, "width",  &button_width );
+	set_property( &btn_res_suzuki, "height", &button_height );
+
+	// フェーダ
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "color", "1 1 1" );	// 白
+	set_property( &fader, "alpha", 65 );
+	set_property( &fader, "visible", 0 );
+
+	// ポップアップメニュー
+	set_property( &popup, "name", "popup" );
+	set_property( &popup, "filename", &data_folder + "popup.png" );
+	set_property( &popup, "x", 64 );
+	set_property( &popup, "y", 200 );
+	set_property( &popup, "width",  512 );
+	set_property( &popup, "height", 64 );
+	set_property( &popup, "visible", 0 );
+}

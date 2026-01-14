@@ -1,0 +1,7 @@
+BG bar.jpg
+MASK bar_mask_l.png bar_mask_r.png
+PROJ 40 1.33333 1 1000
+CAMERA 0 0.4 3 0 0.4 0
+LIGHT 0.6 0.6 0.6 1 0 -0.099504 -0.995037
+AMBIENT 0.6 0.6 0.6 1
+MARK 1 -0.329999 -0.224 1.171 3.5 300 16 1

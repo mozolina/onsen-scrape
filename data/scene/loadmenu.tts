@@ -1,0 +1,467 @@
+//──────────────────────────────────────────
+//	ロードメニュー画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "frontend/loadmenu/";
+	&common_tex_folder	= "common/texture/";
+	&pokepi_folder		= "common/pokepi/";
+	&font_folder		= "common/font/";
+	
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// 3D 設定（ダミー）
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	set_property( &scene, "BG", &data_folder + "load_bg.jpg" );
+	set_property( &scene, "BGM", "frontend/BGM_02.wav" );
+
+	set_property( &scene, "fade_color", "0 0 0" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&label_esc	= create_object( "Sprite" );
+	&label_sel	= create_object( "Sprite" );
+	&label_del	= create_object( "Sprite" );
+	
+	&panel_lt	= create_object( "Sprite" );
+	&panel_rt	= create_object( "Sprite" );
+	&panel_lb	= create_object( "Sprite" );
+	&panel_rb	= create_object( "Sprite" );
+
+	&menu		= create_object( "Menu" );
+		&btn_1		= create_object( "Button" );
+		&btn_2		= create_object( "Button" );
+		&btn_3		= create_object( "Button" );
+		&btn_4		= create_object( "Button" );
+		add_child( &menu, &btn_1 );
+		add_child( &menu, &btn_2 );
+		add_child( &menu, &btn_3 );
+		add_child( &menu, &btn_4 );
+	
+	&tbox_number1	= create_object( "TextBox" );
+	&tbox_number2	= create_object( "TextBox" );
+	&tbox_number3	= create_object( "TextBox" );
+	&tbox_number4	= create_object( "TextBox" );
+
+	&tbox_name1		= create_object( "TextBox" );
+	&tbox_name2		= create_object( "TextBox" );
+	&tbox_name3		= create_object( "TextBox" );
+	&tbox_name4		= create_object( "TextBox" );
+
+	&tbox_pokepi1	= create_object( "TextBox" );
+	&tbox_pokepi2	= create_object( "TextBox" );
+	&tbox_pokepi3	= create_object( "TextBox" );
+	&tbox_pokepi4	= create_object( "TextBox" );
+	
+	&tbox_keika1	= create_object( "TextBox" );
+	&tbox_keika2	= create_object( "TextBox" );
+	&tbox_keika3	= create_object( "TextBox" );
+	&tbox_keika4	= create_object( "TextBox" );
+	
+	&tbox_savetime1	= create_object( "TextBox" );
+	&tbox_savetime2	= create_object( "TextBox" );
+	&tbox_savetime3	= create_object( "TextBox" );
+	&tbox_savetime4	= create_object( "TextBox" );
+	
+	// ダイアログボックス
+	&dlg	 	= create_object( "Sprite" );
+	&dlgtxt		= create_object( "TextBox" );
+	&dlgmenu	= create_object( "Menu" );
+		&btn_yes	= create_object( "Button" );
+		&btn_no		= create_object( "Button" );
+		add_child( &dlgmenu, &btn_yes );
+		add_child( &dlgmenu, &btn_no );
+
+	add_child( &scene, &label_esc );
+	add_child( &scene, &label_sel );
+	add_child( &scene, &label_del );
+	add_child( &scene, &panel_lt );
+	add_child( &scene, &panel_rt );
+	add_child( &scene, &panel_lb );
+	add_child( &scene, &panel_rb );
+	add_child( &scene, &menu );
+	add_child( &scene, &tbox_number1 );
+	add_child( &scene, &tbox_number2 );
+	add_child( &scene, &tbox_number3 );
+	add_child( &scene, &tbox_number4 );
+	add_child( &scene, &tbox_name1 );
+	add_child( &scene, &tbox_name2 );
+	add_child( &scene, &tbox_name3 );
+	add_child( &scene, &tbox_name4 );
+	add_child( &scene, &tbox_pokepi1 );
+	add_child( &scene, &tbox_pokepi2 );
+	add_child( &scene, &tbox_pokepi3 );
+	add_child( &scene, &tbox_pokepi4 );
+	add_child( &scene, &tbox_keika1 );
+	add_child( &scene, &tbox_keika2 );
+	add_child( &scene, &tbox_keika3 );
+	add_child( &scene, &tbox_keika4 );
+	add_child( &scene, &tbox_savetime1 );
+	add_child( &scene, &tbox_savetime2 );
+	add_child( &scene, &tbox_savetime3 );
+	add_child( &scene, &tbox_savetime4 );
+	add_child( &scene, &dlg );
+	add_child( &scene, &dlgtxt );
+	add_child( &scene, &dlgmenu );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	<パネルと説明ラベル設定>;
+	<メニュー設定>;
+	<ダイアログ設定>;
+}
+
+//------------------------------------------------------------------------------------
+:パネルと説明ラベル設定
+{
+	// ラベル
+	set_property( &label_esc, "name", "label_esc" );
+	set_property( &label_esc, "filename", &data_folder + "label_back.png" );
+	set_property( &label_esc, "x", 500 );
+	set_property( &label_esc, "y", 0 );
+	set_property( &label_esc, "width",  128 );
+	set_property( &label_esc, "height", 128 );
+
+	set_property( &label_sel, "name", "label_sel" );
+	set_property( &label_sel, "filename", &data_folder + "label_seldata.png" );
+	set_property( &label_sel, "x", 500 );
+	set_property( &label_sel, "y", 100 );
+	set_property( &label_sel, "width",  128 );
+	set_property( &label_sel, "height", 128 );
+
+	set_property( &label_del, "name", "label_del" );
+	set_property( &label_del, "filename", &data_folder + "label_delete.png" );
+	set_property( &label_del, "x", 500 );
+	set_property( &label_del, "y", 200 );
+	set_property( &label_del, "width",  128 );
+	set_property( &label_del, "height", 128 );
+
+	// パネル
+	set_property( &panel_lt, "name", "plate_lt" );
+	set_property( &panel_lt, "filename", &data_folder + "plate_lt.png" );
+	set_property( &panel_lt, "x", 0 );
+	set_property( &panel_lt, "y", 0 );
+	set_property( &panel_lt, "width",  256 );
+	set_property( &panel_lt, "height", 256 );
+
+	set_property( &panel_rt, "name", "plate_rt" );
+	set_property( &panel_rt, "filename", &data_folder + "plate_rt.png" );
+	set_property( &panel_rt, "x", 256 );
+	set_property( &panel_rt, "y", 0 );
+	set_property( &panel_rt, "width",  256 );
+	set_property( &panel_rt, "height", 256 );
+
+	set_property( &panel_lb, "name", "plate_lb" );
+	set_property( &panel_lb, "filename", &data_folder + "plate_lb.png" );
+	set_property( &panel_lb, "x", 0 );
+	set_property( &panel_lb, "y", 256 );
+	set_property( &panel_lb, "width",  256 );
+	set_property( &panel_lb, "height", 256 );
+
+	set_property( &panel_rb, "name", "plate_rb" );
+	set_property( &panel_rb, "filename", &data_folder + "plate_rb.png" );
+	set_property( &panel_rb, "x", 256 );
+	set_property( &panel_rb, "y", 256 );
+	set_property( &panel_rb, "width",  256 );
+	set_property( &panel_rb, "height", 256 );
+}
+
+//------------------------------------------------------------------------------------
+:メニュー設定
+{
+	set_property( &menu, "name", "menu" );
+	set_property( &menu, "focus", 0 );
+
+	&button_width	= 512;
+	&button_height	= 60;
+
+	&x		= 63;
+	&y		= 158;
+	&dy		= 75;
+	&name_x	= 60;
+	&time_x	= 300;
+
+	// １
+	set_property( &btn_1, "name", "btn1" );
+	set_property( &btn_1, "texture_normal", "" );
+	set_property( &btn_1, "texture_focus",  &data_folder + "btn.png" );
+	set_property( &btn_1, "x", &x );
+	set_property( &btn_1, "y", &y );
+	set_property( &btn_1, "width", &button_width );
+	set_property( &btn_1, "height", &button_height );
+
+	set_property( &tbox_number1, "name", "tbox_number1" );
+	set_property( &tbox_number1, "x", &x+4 );
+	set_property( &tbox_number1, "y", &y+2 );
+	set_property( &tbox_number1, "width", &button_width );
+	set_property( &tbox_number1, "height", &button_height );
+	set_property( &tbox_number1, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &tbox_number1, "font_height", 48 );
+	set_property( &tbox_number1, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_name1, "name", "tbox_name1" );
+	set_property( &tbox_name1, "x", &x + &name_x );
+	set_property( &tbox_name1, "y", &y + 2 );
+	set_property( &tbox_name1, "width",  &button_width );
+	set_property( &tbox_name1, "height", &button_height/2 );
+	set_property( &tbox_name1, "font", "" );
+	set_property( &tbox_name1, "font_height", 20 );
+	set_property( &tbox_name1, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_pokepi1, "name", "tbox_pokepi1" );
+	set_property( &tbox_pokepi1, "x", &x + &name_x );
+	set_property( &tbox_pokepi1, "y", &y + 26 );
+	set_property( &tbox_pokepi1, "width",  &button_width );
+	set_property( &tbox_pokepi1, "height", &button_height/2 );
+	set_property( &tbox_pokepi1, "font", "" );
+	set_property( &tbox_pokepi1, "font_height", 20 );
+	set_property( &tbox_pokepi1, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_keika1, "name", "tbox_keika1" );
+	set_property( &tbox_keika1, "x", &x + &time_x );
+	set_property( &tbox_keika1, "y", &y + 2 );
+	set_property( &tbox_keika1, "width",  &button_width );
+	set_property( &tbox_keika1, "height", &button_height/2 );
+	set_property( &tbox_keika1, "font", "" );
+	set_property( &tbox_keika1, "font_height", 20 );
+	set_property( &tbox_keika1, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_savetime1, "name", "tbox_savetime1" );
+	set_property( &tbox_savetime1, "x", &x + &time_x );
+	set_property( &tbox_savetime1, "y", &y + 26 );
+	set_property( &tbox_savetime1, "width",  &button_width );
+	set_property( &tbox_savetime1, "height", &button_height/2 );
+	set_property( &tbox_savetime1, "font", "" );
+	set_property( &tbox_savetime1, "font_height", 20 );
+	set_property( &tbox_savetime1, "font_color", "0.05 0.05 0.05" );
+	
+	// ２
+	set_property( &btn_2, "name", "btn2" );
+	set_property( &btn_2, "texture_normal", "" );
+	set_property( &btn_2, "texture_focus",  &data_folder + "btn.png" );
+	set_property( &btn_2, "x", &x );
+	set_property( &btn_2, "y", &y+&dy );
+	set_property( &btn_2, "width", &button_width );
+	set_property( &btn_2, "height", &button_height );
+
+	set_property( &tbox_number2, "name", "tbox_number2" );
+	set_property( &tbox_number2, "x", &x+4 );
+	set_property( &tbox_number2, "y", &y+&dy+2 );
+	set_property( &tbox_number2, "width", &button_width );
+	set_property( &tbox_number2, "height", &button_height );
+	set_property( &tbox_number2, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &tbox_number2, "font_height", 48 );
+	set_property( &tbox_number2, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_name2, "name", "tbox_name2" );
+	set_property( &tbox_name2, "x", &x+&name_x );
+	set_property( &tbox_name2, "y", &y+&dy+2 );
+	set_property( &tbox_name2, "width", &button_width );
+	set_property( &tbox_name2, "height", &button_height/2 );
+	set_property( &tbox_name2, "font", "" );
+	set_property( &tbox_name2, "font_height", 20 );
+	set_property( &tbox_name2, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_pokepi2, "name", "tbox_pokepi2" );
+	set_property( &tbox_pokepi2, "x", &x+&name_x );
+	set_property( &tbox_pokepi2, "y", &y+&dy+26 );
+	set_property( &tbox_pokepi2, "width", &button_width );
+	set_property( &tbox_pokepi2, "height", &button_height/2 );
+	set_property( &tbox_pokepi2, "font", "" );
+	set_property( &tbox_pokepi2, "font_height", 20 );
+	set_property( &tbox_pokepi2, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_keika2, "name", "tbox_keika2" );
+	set_property( &tbox_keika2, "x", &x + &time_x );
+	set_property( &tbox_keika2, "y", &y + &dy + 2 );
+	set_property( &tbox_keika2, "width",  &button_width );
+	set_property( &tbox_keika2, "height", &button_height/2 );
+	set_property( &tbox_keika2, "font", "" );
+	set_property( &tbox_keika2, "font_height", 20 );
+	set_property( &tbox_keika2, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_savetime2, "name", "tbox_savetime2" );
+	set_property( &tbox_savetime2, "x", &x + &time_x );
+	set_property( &tbox_savetime2, "y", &y + &dy + 26 );
+	set_property( &tbox_savetime2, "width",  &button_width );
+	set_property( &tbox_savetime2, "height", &button_height/2 );
+	set_property( &tbox_savetime2, "font", "" );
+	set_property( &tbox_savetime2, "font_height", 20 );
+	set_property( &tbox_savetime2, "font_color", "0.05 0.05 0.05" );
+	
+	// ３
+	set_property( &btn_3, "name", "btn3" );
+	set_property( &btn_3, "texture_normal", "" );
+	set_property( &btn_3, "texture_focus",  &data_folder + "btn.png" );
+	set_property( &btn_3, "x", &x );
+	set_property( &btn_3, "y", &y+&dy*2 );
+	set_property( &btn_3, "width", &button_width );
+	set_property( &btn_3, "height", &button_height );
+
+	set_property( &tbox_number3, "name", "tbox_number3" );
+	set_property( &tbox_number3, "x", &x+4 );
+	set_property( &tbox_number3, "y", &y+&dy*2+2 );
+	set_property( &tbox_number3, "width", &button_width );
+	set_property( &tbox_number3, "height", &button_height );
+	set_property( &tbox_number3, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &tbox_number3, "font_height", 48 );
+	set_property( &tbox_number3, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_name3, "name", "tbox_name3" );
+	set_property( &tbox_name3, "x", &x+&name_x );
+	set_property( &tbox_name3, "y", &y+&dy*2+2 );
+	set_property( &tbox_name3, "width", &button_width );
+	set_property( &tbox_name3, "height", &button_height/2 );
+	set_property( &tbox_name3, "font", "" );
+	set_property( &tbox_name3, "font_height", 20 );
+	set_property( &tbox_name3, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_pokepi3, "name", "tbox_pokepi3" );
+	set_property( &tbox_pokepi3, "x", &x+&name_x );
+	set_property( &tbox_pokepi3, "y", &y+&dy*2+26 );
+	set_property( &tbox_pokepi3, "width", &button_width );
+	set_property( &tbox_pokepi3, "height", &button_height/2 );
+	set_property( &tbox_pokepi3, "font", "" );
+	set_property( &tbox_pokepi3, "font_height", 20 );
+	set_property( &tbox_pokepi3, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_keika3, "name", "tbox_keika3" );
+	set_property( &tbox_keika3, "x", &x + &time_x );
+	set_property( &tbox_keika3, "y", &y + &dy*2 + 2 );
+	set_property( &tbox_keika3, "width",  &button_width );
+	set_property( &tbox_keika3, "height", &button_height/2 );
+	set_property( &tbox_keika3, "font", "" );
+	set_property( &tbox_keika3, "font_height", 20 );
+	set_property( &tbox_keika3, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_savetime3, "name", "tbox_savetime3" );
+	set_property( &tbox_savetime3, "x", &x + &time_x );
+	set_property( &tbox_savetime3, "y", &y + &dy*2 + 26 );
+	set_property( &tbox_savetime3, "width",  &button_width );
+	set_property( &tbox_savetime3, "height", &button_height/2 );
+	set_property( &tbox_savetime3, "font", "" );
+	set_property( &tbox_savetime3, "font_height", 20 );
+	set_property( &tbox_savetime3, "font_color", "0.05 0.05 0.05" );
+	
+	// ４
+	set_property( &btn_4, "name", "btn4" );
+	set_property( &btn_4, "texture_normal", "" );
+	set_property( &btn_4, "texture_focus",  &data_folder + "btn.png" );
+	set_property( &btn_4, "x", &x );
+	set_property( &btn_4, "y", &y+&dy*3 );
+	set_property( &btn_4, "width", &button_width );
+	set_property( &btn_4, "height", &button_height );
+
+	set_property( &tbox_number4, "name", "tbox_number4" );
+	set_property( &tbox_number4, "x", &x+4 );
+	set_property( &tbox_number4, "y", &y+&dy*3+2 );
+	set_property( &tbox_number4, "width", &button_width );
+	set_property( &tbox_number4, "height", &button_height );
+	set_property( &tbox_number4, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &tbox_number4, "font_height", 48 );
+	set_property( &tbox_number4, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_name4, "name", "tbox_name4" );
+	set_property( &tbox_name4, "x", &x+&name_x );
+	set_property( &tbox_name4, "y", &y+&dy*3+2 );
+	set_property( &tbox_name4, "width", &button_width );
+	set_property( &tbox_name4, "height", &button_height/2 );
+	set_property( &tbox_name4, "font", "" );
+	set_property( &tbox_name4, "font_height", 20 );
+	set_property( &tbox_name4, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_pokepi4, "name", "tbox_pokepi4" );
+	set_property( &tbox_pokepi4, "x", &x+&name_x );
+	set_property( &tbox_pokepi4, "y", &y+&dy*3+26 );
+	set_property( &tbox_pokepi4, "width", &button_width );
+	set_property( &tbox_pokepi4, "height", &button_height/2 );
+	set_property( &tbox_pokepi4, "font", "" );
+	set_property( &tbox_pokepi4, "font_height", 20 );
+	set_property( &tbox_pokepi4, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_keika4, "name", "tbox_keika4" );
+	set_property( &tbox_keika4, "x", &x + &time_x );
+	set_property( &tbox_keika4, "y", &y + &dy*3 + 2 );
+	set_property( &tbox_keika4, "width",  &button_width );
+	set_property( &tbox_keika4, "height", &button_height/2 );
+	set_property( &tbox_keika4, "font", "" );
+	set_property( &tbox_keika4, "font_height", 20 );
+	set_property( &tbox_keika4, "font_color", "0.05 0.05 0.05" );
+
+	set_property( &tbox_savetime4, "name", "tbox_savetime4" );
+	set_property( &tbox_savetime4, "x", &x + &time_x );
+	set_property( &tbox_savetime4, "y", &y + &dy*3 + 26 );
+	set_property( &tbox_savetime4, "width",  &button_width );
+	set_property( &tbox_savetime4, "height", &button_height/2 );
+	set_property( &tbox_savetime4, "font", "" );
+	set_property( &tbox_savetime4, "font_height", 20 );
+	set_property( &tbox_savetime4, "font_color", "0.05 0.05 0.05" );
+	
+}
+
+//------------------------------------------------------------------------------------
+:ダイアログ設定
+{
+	&w = 256;
+	&h = 128;
+	&x = (640-&w)/2;
+	&y = (480-&h)/2;
+	&button_width  = 64;
+	&button_height = 32;
+	
+	set_property( &dlg, "name", "dlg" );
+	set_property( &dlg, "visible", 0 );
+	set_property( &dlg, "filename", &common_tex_folder + "panel_mini.png" );
+	set_property( &dlg, "x", &x );
+	set_property( &dlg, "y", &y );
+	set_property( &dlg, "width",  &w );
+	set_property( &dlg, "height", &h );
+	
+	set_property( &dlgtxt, "name", "dlgtxt" );
+	set_property( &dlgtxt, "visible", 0 );
+	set_property( &dlgtxt, "font", "" );
+	set_property( &dlgtxt, "font_height", 20 );
+	set_property( &dlgtxt, "font_color", "1.0 0.5 0.5" );
+	set_property( &dlgtxt, "x", &x+16 );
+	set_property( &dlgtxt, "y", &y+16 );
+	set_property( &dlgtxt, "width",  &w-16*2 );
+	set_property( &dlgtxt, "height", &h-24 );
+
+	set_property( &dlgmenu, "name", "dlgmenu" );
+	set_property( &dlgmenu, "focus", 0 );
+	set_property( &dlgmenu, "visible", 0 );
+
+	set_property( &btn_yes, "name", "btn_yes" );
+	set_property( &btn_yes, "texture_normal", &common_tex_folder + "btn_yes_a.png" );
+	set_property( &btn_yes, "texture_focus",  &common_tex_folder + "btn_yes_b.png" );
+	set_property( &btn_yes, "x", &x + 40 );
+	set_property( &btn_yes, "y", &y + &h - &button_height - 24 );
+	set_property( &btn_yes, "width", &button_width );
+	set_property( &btn_yes, "height", &button_height );
+
+	set_property( &btn_no, "name", "btn_no" );
+	set_property( &btn_no, "texture_normal", &common_tex_folder + "btn_no_a.png" );
+	set_property( &btn_no, "texture_focus",  &common_tex_folder + "btn_no_b.png" );
+	set_property( &btn_no, "x", &x + &w - &button_width - 40 );
+	set_property( &btn_no, "y", &y + &h - &button_height - 24 );
+	set_property( &btn_no, "width", &button_width );
+	set_property( &btn_no, "height", &button_height );
+}

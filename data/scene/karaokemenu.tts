@@ -1,0 +1,390 @@
+//──────────────────────────────────────────
+//	カラオケメニュー画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "karaoke/";
+	&song_folder		= "karaoke/songs/";
+	&common_tex_folder	= "common/texture/";
+	&pokepi_folder		= "common/pokepi/";
+	&font_folder		= "common/font/";
+	
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// 3D 設定（ダミー）
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	set_property( &scene, "BG", &data_folder + "karaoke.jpg" );
+	set_property( &scene, "BGM", "frontend/BGM_02.wav" );
+
+	set_property( &scene, "fade_color", "0 0 0" );
+	
+	// 曲名データベース
+	set_property( &scene, "songs_db", &song_folder + "songs.txt" );
+	
+	// ページをめくるときの音
+	set_property( &scene, "page_snd", &data_folder + "S12.wav" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&fader		= create_object( "Fader" );
+	
+	&panel		= create_object( "Sprite" );
+	&genre		= create_object( "Sprite" );	// ジャンル表示
+
+	&label_nextpage	= create_object( "Sprite" );
+	&label_prevpage	= create_object( "Sprite" );
+	&label_esc		= create_object( "Sprite" );
+	
+	&remocon	= create_object( "Sprite" );
+	&push_0		= create_object( "Sprite" );
+	&push_1		= create_object( "Sprite" );
+	&push_2		= create_object( "Sprite" );
+	&push_3		= create_object( "Sprite" );
+	&push_4		= create_object( "Sprite" );
+	&push_5		= create_object( "Sprite" );
+	&push_6		= create_object( "Sprite" );
+	&push_7		= create_object( "Sprite" );
+	&push_8		= create_object( "Sprite" );
+	&push_9		= create_object( "Sprite" );
+	&push_enter	= create_object( "Sprite" );
+	&push_bs	= create_object( "Sprite" );
+
+	&dig_l1		= create_object( "Sprite" );
+	&dig_l2		= create_object( "Sprite" );
+	&dig_l3		= create_object( "Sprite" );
+	&dig_l4		= create_object( "Sprite" );
+	&dig_l5		= create_object( "Sprite" );
+
+	add_child( &scene, &fader );
+	add_child( &scene, &panel );
+	add_child( &scene, &genre );
+	add_child( &scene, &label_nextpage );
+	add_child( &scene, &label_prevpage );
+	add_child( &scene, &label_esc );
+	add_child( &scene, &remocon );
+	add_child( &scene, &push_0 );
+	add_child( &scene, &push_1 );
+	add_child( &scene, &push_2 );
+	add_child( &scene, &push_3 );
+	add_child( &scene, &push_4 );
+	add_child( &scene, &push_5 );
+	add_child( &scene, &push_6 );
+	add_child( &scene, &push_7 );
+	add_child( &scene, &push_8 );
+	add_child( &scene, &push_9 );
+	add_child( &scene, &push_enter );
+	add_child( &scene, &push_bs );
+	add_child( &scene, &dig_l1 );
+	add_child( &scene, &dig_l2 );
+	add_child( &scene, &dig_l3 );
+	add_child( &scene, &dig_l4 );
+	add_child( &scene, &dig_l5 );
+
+	<メニュー作成>;
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	// ---------- フェーダ
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "visible", 1 );
+	set_property( &fader, "color", "0 0 0" );
+	set_property( &fader, "alpha", 50 );
+	
+	<ラベル設定>;
+	<パネル設定>;
+	<リモコン設定>;
+}
+
+//------------------------------------------------------------------------------------
+:ラベル設定
+{
+	set_property( &label_nextpage, "name", "label_nextpage" );
+	set_property( &label_nextpage, "filename", &data_folder + "label_nextp.png" );
+	set_property( &label_nextpage, "x", 503 );
+	set_property( &label_nextpage, "y", 125 );
+	set_property( &label_nextpage, "width",  128 );
+	set_property( &label_nextpage, "height", 128 );
+
+	set_property( &label_prevpage, "name", "label_prevpage" );
+	set_property( &label_prevpage, "filename", &data_folder + "label_prevp.png" );
+	set_property( &label_prevpage, "x", 503 );
+	set_property( &label_prevpage, "y", 56 );
+	set_property( &label_prevpage, "width",  128 );
+	set_property( &label_prevpage, "height", 128 );
+
+	set_property( &label_esc, "name", "label_esc" );
+	set_property( &label_esc, "filename", &data_folder + "label_esc.png" );
+	set_property( &label_esc, "x", 503 );
+	set_property( &label_esc, "y", -20 );
+	set_property( &label_esc, "width",  128 );
+	set_property( &label_esc, "height", 128 );
+}
+
+//------------------------------------------------------------------------------------
+:メニュー作成
+{
+	&y		= 80;
+	&dy		= 57;
+
+	&index = 1;
+	WHILE &index <= 6
+	{
+		// 名前テキスト
+		&tb_name	= create_object( "TextBox" );
+		add_child( &scene, &tb_name );
+
+		set_property( &tb_name, "name", "tbox_name" + &index );
+		set_property( &tb_name, "x", 120 + 4 );
+		set_property( &tb_name, "y", &y + &dy * (&index-1) + 2 );
+		set_property( &tb_name, "width",  326 );
+		set_property( &tb_name, "height", 23 );
+		set_property( &tb_name, "font", "" );
+		set_property( &tb_name, "font_height", 20 );
+		set_property( &tb_name, "font_color", "0.3 0.3 0.05" );
+
+		// 番号テキスト
+		&tb_number	= create_object( "TextBox" );
+		add_child( &scene, &tb_number );
+
+		set_property( &tb_number, "name", "tbox_number" + &index );
+		set_property( &tb_number, "x", 39 + 4 );
+		set_property( &tb_number, "y", &y + &dy * (&index-1) + 2 );
+		set_property( &tb_number, "width",  68+16 );
+		set_property( &tb_number, "height", 23 );
+		set_property( &tb_number, "font", "" );
+		set_property( &tb_number, "font_height", 20 );
+		set_property( &tb_number, "font_color", "0.9 0.05 0.05" );
+		
+		// 得点テキスト
+		&tb_point	= create_object( "TextBox" );
+		add_child( &scene, &tb_point );
+
+		set_property( &tb_point, "name", "tbox_point" + &index );
+		set_property( &tb_point, "x", 128 + 4 );
+		set_property( &tb_point, "y", &y + &dy * (&index-1) + 27 + 2 );
+		set_property( &tb_point, "width",  76+16 );
+		set_property( &tb_point, "height", 23 );
+		set_property( &tb_point, "font", "" );
+		set_property( &tb_point, "font_height", 20 );
+		set_property( &tb_point, "font_color", "0.05 0.05 0.90" );
+
+		// 平均点テキスト
+		&tb_avg		= create_object( "TextBox" );
+		add_child( &scene, &tb_avg );
+
+		set_property( &tb_avg, "name", "tbox_average" + &index );
+		set_property( &tb_avg, "x", 253 + 4 );
+		set_property( &tb_avg, "y", &y + &dy * (&index-1) + 27 + 2 );
+		set_property( &tb_avg, "width",  76+16 );
+		set_property( &tb_avg, "height", 23 );
+		set_property( &tb_avg, "font", "" );
+		set_property( &tb_avg, "font_height", 20 );
+		set_property( &tb_avg, "font_color", "0.05 0.05 0.90" );
+
+		// 最高点テキスト
+		&tb_max		= create_object( "TextBox" );
+		add_child( &scene, &tb_max );
+
+		set_property( &tb_max, "name", "tbox_maxpoint" + &index );
+		set_property( &tb_max, "x", 378 + 4 );
+		set_property( &tb_max, "y", &y + &dy * (&index-1) + 27 + 2 );
+		set_property( &tb_max, "width",  76+16 );
+		set_property( &tb_max, "height", 23 );
+		set_property( &tb_max, "font", "" );
+		set_property( &tb_max, "font_height", 20 );
+		set_property( &tb_max, "font_color", "0.05 0.05 0.90" );
+
+		&index++;
+	}
+}
+
+//------------------------------------------------------------------------------------
+:パネル設定
+{
+	set_property( &panel, "name", "plate" );
+	set_property( &panel, "filename", &data_folder + "book.png" );
+	set_property( &panel, "x", 0 );
+	set_property( &panel, "y", 0 );
+	set_property( &panel, "width",  512 );
+	set_property( &panel, "height", 512 );
+
+	set_property( &genre, "name", "genre" );
+	set_property( &genre, "filename", &data_folder + "easy.png" );
+	set_property( &genre, "x", 34 );
+	set_property( &genre, "y", 32 );
+	set_property( &genre, "width",  256 );
+	set_property( &genre, "height", 32 );
+	//set_property( &genre, "visible", 0 );
+}
+
+//------------------------------------------------------------------------------------
+:リモコン設定
+{
+	&x = 503;
+	&y = 224;
+
+	set_property( &remocon, "name", "remocon" );
+	set_property( &remocon, "filename", &data_folder + "remocon.png" );
+	set_property( &remocon, "x", &x );
+	set_property( &remocon, "y", &y );
+	set_property( &remocon, "width",  128 );
+	set_property( &remocon, "height", 256 );
+
+	// ---------- ボタン
+
+	set_property( &push_0, "name", "push_0" );
+	set_property( &push_0, "visible", 0 );
+	set_property( &push_0, "filename", &data_folder + "push_0.png" );
+	set_property( &push_0, "x", &x + 8 );
+	set_property( &push_0, "y", &y + 219 );
+	set_property( &push_0, "width",  32 );
+	set_property( &push_0, "height", 32 );
+
+	set_property( &push_1, "name", "push_1" );
+	set_property( &push_1, "visible", 0 );
+	set_property( &push_1, "filename", &data_folder + "push_1.png" );
+	set_property( &push_1, "x", &x + 8 );
+	set_property( &push_1, "y", &y + 181 );
+	set_property( &push_1, "width",  32 );
+	set_property( &push_1, "height", 32 );
+
+	set_property( &push_2, "name", "push_2" );
+	set_property( &push_2, "visible", 0 );
+	set_property( &push_2, "filename", &data_folder + "push_2.png" );
+	set_property( &push_2, "x", &x + 48 );
+	set_property( &push_2, "y", &y + 181 );
+	set_property( &push_2, "width",  32 );
+	set_property( &push_2, "height", 32 );
+
+	set_property( &push_3, "name", "push_3" );
+	set_property( &push_3, "visible", 0 );
+	set_property( &push_3, "filename", &data_folder + "push_3.png" );
+	set_property( &push_3, "x", &x + 88 );
+	set_property( &push_3, "y", &y + 181 );
+	set_property( &push_3, "width",  32 );
+	set_property( &push_3, "height", 32 );
+
+	set_property( &push_4, "name", "push_4" );
+	set_property( &push_4, "visible", 0 );
+	set_property( &push_4, "filename", &data_folder + "push_4.png" );
+	set_property( &push_4, "x", &x + 8 );
+	set_property( &push_4, "y", &y + 143 );
+	set_property( &push_4, "width",  32 );
+	set_property( &push_4, "height", 32 );
+
+	set_property( &push_5, "name", "push_5" );
+	set_property( &push_5, "visible", 0 );
+	set_property( &push_5, "filename", &data_folder + "push_5.png" );
+	set_property( &push_5, "x", &x + 48 );
+	set_property( &push_5, "y", &y + 143 );
+	set_property( &push_5, "width",  32 );
+	set_property( &push_5, "height", 32 );
+
+	set_property( &push_6, "name", "push_6" );
+	set_property( &push_6, "visible", 0 );
+	set_property( &push_6, "filename", &data_folder + "push_6.png" );
+	set_property( &push_6, "x", &x + 88 );
+	set_property( &push_6, "y", &y + 143 );
+	set_property( &push_6, "width",  32 );
+	set_property( &push_6, "height", 32 );
+
+	set_property( &push_7, "name", "push_7" );
+	set_property( &push_7, "visible", 0 );
+	set_property( &push_7, "filename", &data_folder + "push_7.png" );
+	set_property( &push_7, "x", &x + 8 );
+	set_property( &push_7, "y", &y + 105 );
+	set_property( &push_7, "width",  32 );
+	set_property( &push_7, "height", 32 );
+
+	set_property( &push_8, "name", "push_8" );
+	set_property( &push_8, "visible", 0 );
+	set_property( &push_8, "filename", &data_folder + "push_8.png" );
+	set_property( &push_8, "x", &x + 48 );
+	set_property( &push_8, "y", &y + 105 );
+	set_property( &push_8, "width",  32 );
+	set_property( &push_8, "height", 32 );
+
+	set_property( &push_9, "name", "push_9" );
+	set_property( &push_9, "visible", 0 );
+	set_property( &push_9, "filename", &data_folder + "push_9.png" );
+	set_property( &push_9, "x", &x + 88 );
+	set_property( &push_9, "y", &y + 105 );
+	set_property( &push_9, "width",  32 );
+	set_property( &push_9, "height", 32 );
+
+	set_property( &push_enter, "name", "push_enter" );
+	set_property( &push_enter, "visible", 0 );
+	set_property( &push_enter, "filename", &data_folder + "push_enter.png" );
+	set_property( &push_enter, "x", &x + 47 );
+	set_property( &push_enter, "y", &y + 219 );
+	set_property( &push_enter, "width",  64 );
+	set_property( &push_enter, "height", 32 );
+	
+	set_property( &push_bs, "name", "push_bs" );
+	set_property( &push_bs, "visible", 0 );
+	set_property( &push_bs, "filename", &data_folder + "push_bs.png" );
+	set_property( &push_bs, "x", &x + 84 );
+	set_property( &push_bs, "y", &y + 219 );
+	set_property( &push_bs, "width",  64 );
+	set_property( &push_bs, "height", 32 );
+	
+	// ---------- 液晶
+
+	set_property( &dig_l1, "name", "dig_l1" );
+	set_property( &dig_l1, "visible", 0 );
+	set_property( &dig_l1, "filename", &data_folder + "dig_0.png" );
+	set_property( &dig_l1, "x", &x + 19 );
+	set_property( &dig_l1, "y", &y + 42 );
+	set_property( &dig_l1, "width",  16 );
+	set_property( &dig_l1, "height", 32 );
+
+	set_property( &dig_l2, "name", "dig_l2" );
+	set_property( &dig_l2, "visible", 0 );
+	set_property( &dig_l2, "filename", &data_folder + "dig_0.png" );
+	set_property( &dig_l2, "x", &x + 37 );
+	set_property( &dig_l2, "y", &y + 42 );
+	set_property( &dig_l2, "width",  16 );
+	set_property( &dig_l2, "height", 32 );
+
+	set_property( &dig_l3, "name", "dig_l3" );
+	set_property( &dig_l3, "visible", 0 );
+	set_property( &dig_l3, "filename", &data_folder + "dig_0.png" );
+	set_property( &dig_l3, "x", &x + 55 );
+	set_property( &dig_l3, "y", &y + 42 );
+	set_property( &dig_l3, "width",  16 );
+	set_property( &dig_l3, "height", 32 );
+
+	set_property( &dig_l4, "name", "dig_l4" );
+	set_property( &dig_l4, "visible", 0 );
+	set_property( &dig_l4, "filename", &data_folder + "dig_0.png" );
+	set_property( &dig_l4, "x", &x + 73 );
+	set_property( &dig_l4, "y", &y + 42 );
+	set_property( &dig_l4, "width",  16 );
+	set_property( &dig_l4, "height", 32 );
+
+	set_property( &dig_l5, "name", "dig_l5" );
+	set_property( &dig_l5, "visible", 0 );
+	set_property( &dig_l5, "filename", &data_folder + "dig_0.png" );
+	set_property( &dig_l5, "x", &x + 91 );
+	set_property( &dig_l5, "y", &y + 42 );
+	set_property( &dig_l5, "width",  16 );
+	set_property( &dig_l5, "height", 32 );
+}

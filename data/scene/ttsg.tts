@@ -1,0 +1,146 @@
+//──────────────────────────────────────────
+//	TTSG シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder	= "ohanashi/";
+	&pokepi_folder	= "common/pokepi/";
+	&scene_folder	= &data_folder + "osn/";
+	&script_folder	= &data_folder + "script/";
+	&bg_folder		= &data_folder + "bg/";
+
+	&pokepi_type = "toro";
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+//	<追加オブジェクト階層作成>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// .osn
+	set_property( &scene, "scene_file", &scene_folder + "wakasagi.osn" );
+	set_property( &scene, "bg_folder", &bg_folder );
+
+	// メインスクリプト
+	set_property( &scene, "tts", "$test$/jump.tts" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&pokepi		= create_object( "Pokepi" );
+	&bg_mask	= create_object( "BGMask" );
+	&input		= create_object( "InputBox" );
+	&wordsel	= create_object( "WordSelectBox" );
+	add_child( &scene, &pokepi );
+	add_child( &scene, &bg_mask );
+	add_child( &scene, &input );
+	add_child( &scene, &wordsel );
+	<ポケピ設定>;
+	<ラインエディタ設定>;
+	<単語窓設定>;
+}
+:ポケピ設定
+{
+	&_pokepi = &pokepi;
+	&name = "pokepi1";
+	&ptype = &pokepi_type;
+	&fukidashi_file = "fukidashi.png";
+	&fukidashi_x = 32;
+	<_ポケピ設定>;
+}
+:_ポケピ設定
+{
+	set_property( &_pokepi, "name", &name );
+	set_property( &_pokepi, "type", &ptype );
+	set_property( &_pokepi, "filename", &pokepi_folder + &ptype + ".tro" );
+	set_property( &_pokepi, "dictionary", &pokepi_folder + &ptype + ".pdc" );
+	set_property( &_pokepi, "trs", &pokepi_folder + &ptype + ".trs" );
+	set_property( &_pokepi, "position_mark", "1" );
+	set_property( &_pokepi, "animation_db", &pokepi_folder + "ANIM.txt" );
+	set_property( &_pokepi, "animation", "ANIM_アイドル" );
+	<フキダシ設定>;
+	set_property( &_pokepi, "fukidashi", &fukidashi );
+}
+:フキダシ設定
+{
+	&fukidashi	= create_object( "Fukidashi" );
+	set_property( &fukidashi, "name", "fukidashi" );
+	set_property( &fukidashi, "visible", 0 );
+	set_property( &fukidashi, "filename", &data_folder + &fukidashi_file );
+	set_property( &fukidashi, "filename2", &data_folder + "fukidashi3.png" );
+	set_property( &fukidashi, "x", &fukidashi_x );
+	set_property( &fukidashi, "y", 64 );
+	set_property( &fukidashi, "width", 256 );
+	set_property( &fukidashi, "height", 128 );
+	<フキダシ用テキストボックス設定>;
+	set_property( &fukidashi, "textbox", &tbox_fukidashi );
+}
+:フキダシ用テキストボックス設定
+{
+	&tbox_fukidashi = create_object( "TextBox" );
+	set_property( &tbox_fukidashi, "font", "" );
+	set_property( &tbox_fukidashi, "font_height", 20 );
+	set_property( &tbox_fukidashi, "font_color", "0.4 0.15 0.1" );
+}
+:ラインエディタ設定
+{
+	set_property( &input, "name", "input" );
+	set_property( &input, "visible", 0 );
+	set_property( &input, "x", 0 );
+	set_property( &input, "y", 480-32 );
+	set_property( &input, "width", 640 );
+	set_property( &input, "height", 32 );
+	set_property( &input, "auto_ime", 1 );
+	set_property( &input, "filename", "inpframe.png" );
+}
+:単語窓設定
+{
+	set_property( &wordsel, "name", "wordsel" );
+	set_property( &wordsel, "visible", 0 );
+	set_property( &wordsel, "filename", &data_folder + "wordsel.png" );
+	set_property( &wordsel, "x", 32 );
+	set_property( &wordsel, "y", 16 );
+	set_property( &wordsel, "width", 256 );
+	set_property( &wordsel, "height", 64 );
+	<単語窓用テキストボックス設定>;
+	set_property( &wordsel, "textbox", &tbox_wordsel );
+}
+:単語窓用テキストボックス設定
+{
+	&tbox_wordsel = create_object( "TextBox" );
+	set_property( &tbox_wordsel, "font", "" );
+	set_property( &tbox_wordsel, "font_height", 20 );
+	set_property( &tbox_wordsel, "font_color", "0.4 0.15 0.1" );
+}
+
+:追加オブジェクト階層作成
+{
+	&pokepi2	= create_object( "Pokepi" );
+	add_child( &scene, &pokepi2 );
+	&_pokepi = &pokepi2;
+	&name = "pokepi2";
+	&ptype = "jun";
+	&fukidashi_file = "fukidashi2.png";
+	&fukidashi_x = 332;
+	<_ポケピ設定>;
+	set_property( &pokepi, "position_mark", "mark1" );
+	set_property( &pokepi2, "position_mark", "mark2" );
+
+
+//	&gtimer = create_object( "GTimer" );
+//	add_child( &scene, &gtimer );
+//	set_property( &gtimer, "x", 300 );
+//	set_property( &gtimer, "y", 16 );
+//	set_property( &gtimer, "width", 200 );
+//	set_property( &gtimer, "height", 24 );
+//	set_property( &gtimer, "filename", "ohanashi/minigame/bar.png" );
+//	set_property( &gtimer, "time_limit", 5000 );
+}
+

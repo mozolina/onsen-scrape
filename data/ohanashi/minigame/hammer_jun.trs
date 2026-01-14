@@ -1,0 +1,7 @@
+PICO_HIT.wav
+PICO_BOUGYO.wav
+PICO_FURI.wav
+
+hammer_jun_df02 0 PICO_BOUGYO.wav -5 22050
+hammer_jun_of01 400 PICO_FURI.wav -5 22050
+hammer_jun_of02 0 PICO_HIT.wav -5 22050

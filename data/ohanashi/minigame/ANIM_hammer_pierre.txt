@@ -1,0 +1,5 @@
+ANIM_アイドル			hammer_pierre_idling	0	/L
+ANIM_ハンマー攻撃成功	hammer_pierre_of01		267		hammer_pierre_of02		0	/S
+ANIM_ハンマー攻撃失敗	hammer_pierre_of01		267		hammer_pierre_of03		0	/S
+ANIM_鍋防御成功			hammer_pierre_df01		267		hammer_pierre_df02		0	/S
+ANIM_鍋防御失敗			hammer_pierre_df01		267		hammer_pierre_df03		0	/S

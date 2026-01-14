@@ -1,0 +1,566 @@
+//──────────────────────────────────────────
+//	おはなしモード シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder	= "ohanashi/";
+	&karaoke_folder	= "karaoke/";
+	&pokepi_folder	= "common/pokepi/";
+	&scene_folder	= &data_folder + "osn/";
+	&script_folder	= &data_folder + "script/";
+	&bg_folder		= &data_folder + "bg/";
+	&se_folder		= &data_folder + "se/";
+
+	&pokepi_type	= master_pettypename();
+	&scene_name		= get_scene_name();
+
+	// ミニゲーム面での相手ポケピ
+	&pokepi_type2 = "";
+	SWITCH get_stage_name()
+	{
+	CASE "snowfield";
+		IF &pokepi_type != "toro"	{ &pokepi_type2 = "toro"; }
+	CASE "gc";
+		IF &pokepi_type != "jun"	{ &pokepi_type2 = "jun"; }
+	CASE "party";
+		IF &pokepi_type != "pierre"	{ &pokepi_type2 = "pierre"; }
+	CASE "mhut";
+		IF &pokepi_type != "ricky"	{ &pokepi_type2 = "ricky"; }
+	CASE "ski";
+		IF &pokepi_type != "suzuki"	{ &pokepi_type2 = "suzuki"; }
+	}
+
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+	<環境音設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	IF &scene_name == "main" OR &scene_name == "after_minigame"
+	{
+		// メインステージの場合
+		&osn_name = get_stage_name();
+	}
+	ELSE
+	{
+		// イントロやお部屋などの場合
+		&osn_name = &scene_name;
+	}
+	
+	// .osn 設定ファイル
+	set_property( &scene, "scene_file", &scene_folder + &osn_name + ".osn" );
+	set_property( &scene, "bg_folder", &bg_folder );
+	
+	IF &scene_name == "karaoke"
+	{
+		// 曲データフォルダ
+		set_property( &scene, "song_folder", &karaoke_folder + "songs/" );
+		set_property( &scene, "pic_folder",  &karaoke_folder + "pic/" );
+		set_property( &scene, "song_ar", "karaoke" );
+
+		set_property( &scene, "tts", &karaoke_folder + "karaoke.tts" );	
+	}
+	ELSE
+	{
+		// メインスクリプト
+		set_property( &scene, "tts", &script_folder + &pokepi_type + "_" + &scene_name + ".tts" );	
+
+		// 環境音
+		set_property( &scene, "ambi_folder", &se_folder + &osn_name );	
+	}
+	
+	// ジングル
+	SWITCH &scene_name
+	{
+	CASE "intro";
+		set_property( &scene, "jingle", &se_folder + "JIN_01.wav" );
+
+	CASE "room";
+		set_property( &scene, "jingle", &se_folder + "JIN_02.wav" );
+	
+	CASE "onsen";
+		set_property( &scene, "jingle", &se_folder + "JIN_03.wav" );
+
+	CASE "ending";
+		set_property( &scene, "jingle", &se_folder + "JIN_04.wav" );
+	}
+	
+	// フェード色
+	set_property( &scene, "fade_color", "0 0 0" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&pokepi		= create_object( "Pokepi" );
+	&bg_mask	= create_object( "BGMask" );
+	&input		= create_object( "InputBox" );
+	&wordsel	= create_object( "WordSelectBox" );
+
+	add_child( &scene, &pokepi );
+	IF &pokepi_type2 != ""
+	{
+		// 相手のポケピあり
+		&pokepi2	= create_object( "Pokepi" );
+		add_child( &scene, &pokepi2 );
+	}
+	
+	add_child( &scene, &bg_mask );
+	
+	add_child( &scene, &input );
+	add_child( &scene, &wordsel );
+	
+	IF &scene_name == "karaoke"
+	{
+		<カラオケ画像設定>;
+		<カラオケテキスト設定>;
+		<カラオケ得点ボード設定>;
+		<カラオケ結果ジングル設定>;
+	}
+
+	// ヘルプパネル
+	&fader				= create_object( "Fader" );
+	&help_input			= create_object( "Sprite" );
+	add_child( &scene, &fader );
+	add_child( &scene, &help_input );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	<ポケピ設定>;
+	<ラインエディタ設定>;
+	<単語窓設定>;
+	<ヘルプ設定>;
+}
+
+//------------------------------------------------------------------------------------
+:ポケピ設定
+{
+	set_property( &pokepi, "name", "pokepi1" );
+	set_property( &pokepi, "type", &pokepi_type );
+	set_property( &pokepi, "filename",		&pokepi_folder + &pokepi_type + ".tro" );
+	set_property( &pokepi, "dictionary",	&pokepi_folder + &pokepi_type + ".pdc" );
+	set_property( &pokepi, "trs",			&pokepi_folder + &pokepi_type + ".trs" );
+	set_property( &pokepi, "animation_db",	&pokepi_folder + "ANIM.txt" );
+
+	// 立ち位置
+	SWITCH &scene_name
+	{
+	CASE "intro";
+		set_property( &pokepi, "position_mark", "2" );
+	
+	CASE "onsen";
+		// 温泉の場合、キャラによって立ち位置（温泉につかる深さ）が違う
+		set_property( &pokepi, "position_mark", &pokepi_type );
+	
+	CASE "room";
+		set_property( &pokepi, "position_mark", &pokepi_type );
+	
+	CASE "after_minigame";
+		IF &osn_name == "party"
+		{
+			set_property( &pokepi, "position_mark", &pokepi_type );
+		}
+		ELSE
+		{
+			set_property( &pokepi, "position_mark", "mark1" );
+		}
+		
+	CASE "karaoke";
+		set_property( &pokepi, "position_mark", &pokepi_type );
+		
+	CASE DEFAULT;
+		IF &osn_name == "shop" OR &osn_name == "gc" OR &osn_name == "shrine" OR &osn_name == "mhut"
+			OR &osn_name == "snowfield"
+		{
+			set_property( &pokepi, "position_mark", "in" );
+		}
+		ELSE
+		{
+			IF &osn_name == "party"
+			{
+				set_property( &pokepi, "position_mark", &pokepi_type );
+			}
+			ELSE
+			{
+				set_property( &pokepi, "position_mark", "1" );
+			}
+		}
+	}
+	
+	// 初期 ANIM
+	IF &scene_name == "room"
+	{
+		set_property( &pokepi, "animation", "ANIM_熟睡普通" );
+	}
+	ELSE
+	{
+		set_property( &pokepi, "animation", "ANIM_アイドル" );
+	}
+	
+	<フキダシ設定>;
+	set_property( &pokepi, "fukidashi", &fukidashi );
+	
+	IF &scene_name == "onsen"
+	{
+		<湯気設定>;
+	}
+		
+	IF &pokepi_type2 != ""
+	{
+		// 相手ポケピの設定
+		set_property( &pokepi2, "name", "pokepi2" );
+		set_property( &pokepi2, "type", &pokepi_type2 );
+		set_property( &pokepi2, "filename",		&pokepi_folder + &pokepi_type2 + ".tro" );
+		set_property( &pokepi2, "dictionary",	&pokepi_folder + &pokepi_type2 + ".pdc" );
+		set_property( &pokepi2, "trs",			&pokepi_folder + &pokepi_type2 + ".trs" );
+		set_property( &pokepi2, "animation_db", &pokepi_folder + "ANIM.txt" );
+		set_property( &pokepi2, "animation", "ANIM_アイドル" );
+		
+		IF &scene_name == "after_minigame"
+		{
+			set_property( &pokepi2, "position_mark", "mark2" );
+			set_property( &pokepi2, "visible", 1 );
+		}
+		ELSE
+		{
+			set_property( &pokepi2, "position_mark", "out" );
+			set_property( &pokepi2, "visible", 0 );
+		}
+		
+		<相手フキダシ設定>;
+		set_property( &pokepi2, "fukidashi", &fukidashi2 );
+	}
+}
+
+//------------------------------------------------------------------------------------
+:フキダシ設定
+{
+	&fukidashi	= create_object( "Fukidashi" );
+	
+	set_property( &fukidashi, "name", "fukidashi" );
+	set_property( &fukidashi, "visible", 0 );
+	
+	set_property( &fukidashi, "filename",  &data_folder + "fukidashi.png" );
+	set_property( &fukidashi, "filename2", &data_folder + "fukidashi3.png" );
+	
+	set_property( &fukidashi, "x", 32 );
+	set_property( &fukidashi, "y", 64 );
+	set_property( &fukidashi, "width", 256 );
+	set_property( &fukidashi, "height", 128 );
+
+	<フキダシ用テキストボックス設定>;
+	set_property( &fukidashi, "textbox", &tbox_fukidashi );
+}
+
+:フキダシ用テキストボックス設定
+{
+	&tbox_fukidashi = create_object( "TextBox" );
+	
+	set_property( &tbox_fukidashi, "font", "" );
+	set_property( &tbox_fukidashi, "font_height", 20 );
+	set_property( &tbox_fukidashi, "font_color", "0.4 0.15 0.1" );
+}
+
+:相手フキダシ設定
+{
+	&fukidashi2	= create_object( "Fukidashi" );
+
+	set_property( &fukidashi2, "name", "fukidashi" );
+	set_property( &fukidashi2, "visible", 0 );
+	set_property( &fukidashi2, "filename",  &data_folder + "fukidashi2.png" );
+	set_property( &fukidashi2, "filename2", &data_folder + "fukidashi4.png" );
+	
+	set_property( &fukidashi2, "x", 64 );
+	set_property( &fukidashi2, "y", 64 );
+	set_property( &fukidashi2, "width", 256 );
+	set_property( &fukidashi2, "height", 128 );
+
+	<相手フキダシ用テキストボックス設定>;
+	set_property( &fukidashi2, "textbox", &tbox_fukidashi2 );
+}
+
+:相手フキダシ用テキストボックス設定
+{
+	&tbox_fukidashi2 = create_object( "TextBox" );
+
+	set_property( &tbox_fukidashi2, "font", "" );
+	set_property( &tbox_fukidashi2, "font_height", 20 );
+	set_property( &tbox_fukidashi2, "font_color", "0.4 0.15 0.1" );
+}
+
+//------------------------------------------------------------------------------------
+:ラインエディタ設定
+{
+	set_property( &input, "name", "input" );
+	set_property( &input, "visible", 0 );
+	
+	set_property( &input, "x", 0 );
+	set_property( &input, "y", 480-32 );
+	set_property( &input, "width", 640 );
+	set_property( &input, "height", 32 );
+
+	set_property( &input, "auto_ime", 1 );
+	set_property( &input, "filename", "inpframe.png" );
+}
+
+//------------------------------------------------------------------------------------
+:単語窓設定
+{
+	set_property( &wordsel, "name", "wordsel" );
+	set_property( &wordsel, "visible", 0 );
+	
+	set_property( &wordsel, "filename", &data_folder + "wordsel.png" );
+
+	set_property( &wordsel, "x", 32 );
+	set_property( &wordsel, "y", 32 );
+	set_property( &wordsel, "width", 256 );
+	set_property( &wordsel, "height", 64 );
+
+	<単語窓用テキストボックス設定>;
+	set_property( &wordsel, "textbox", &tbox_wordsel );
+}
+
+:単語窓用テキストボックス設定
+{
+	&tbox_wordsel = create_object( "TextBox" );
+	
+	set_property( &tbox_wordsel, "font", "" );
+	set_property( &tbox_wordsel, "font_height", 20 );
+	set_property( &tbox_wordsel, "font_color", "0.4 0.15 0.1" );
+}
+
+//------------------------------------------------------------------------------------
+:ヘルプ設定
+{
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "visible", 0 );
+	set_property( &fader, "color", "0 0 0" );	// 白
+	set_property( &fader, "alpha", 50 );		// 50%
+
+	set_property( &help_input, "name", "help_input" );
+	set_property( &help_input, "filename", &data_folder + "help_input.png" );
+	set_property( &help_input, "x", 64 );
+	set_property( &help_input, "y", 208 );
+	set_property( &help_input, "width", 512 );
+	set_property( &help_input, "height", 64 );
+	set_property( &help_input, "visible", 0 );
+}
+
+//------------------------------------------------------------------------------------
+:湯気設定
+{
+	&yuge = create_object( "Yuge" );
+	
+	// Ｚオーダーの関係上、湯気はポケピのプロパティとする
+	set_property( &pokepi, "yuge", &yuge );
+
+	set_property( &yuge, "name", "yuge" );
+
+	set_property( &yuge, "x", 0 );
+	set_property( &yuge, "y", 0 );
+	set_property( &yuge, "width",  640 );
+	set_property( &yuge, "height", 380 );
+
+	set_property( &yuge, "folder", &data_folder + "yuge/" );
+}
+
+//------------------------------------------------------------------------------------
+:カラオケテキスト設定
+{
+	&x		= 37;
+	&y		= 76+188-20-8;
+	&width	= 250;
+	&height	= 188;
+
+	&phrase_back = create_object( "Sprite" );
+	add_child( &scene, &phrase_back );
+
+	set_property( &phrase_back, "name", "phrase_back" );
+	set_property( &phrase_back, "visible", 0 );
+	set_property( &phrase_back, "filename", &karaoke_folder + "text_back.png" );
+	set_property( &phrase_back, "x", &x + 8 );
+	set_property( &phrase_back, "y", &y - 4 );
+	set_property( &phrase_back, "width",  &width - 8*2 );
+	set_property( &phrase_back, "height", 28 );
+
+
+	&tbox = create_object( "TextBox" );
+	add_child( &scene, &tbox );
+	
+	set_property( &tbox, "name", "tbox_phrase" );
+	set_property( &tbox, "visible", 0 );
+	set_property( &tbox, "x", &x );
+	set_property( &tbox, "y", &y );
+	set_property( &tbox, "width",  &width );
+	set_property( &tbox, "height", 20 );
+	set_property( &tbox, "font", "" );
+	set_property( &tbox, "font_height", 20 );
+	set_property( &tbox, "font_color", "1 1 1" );
+	set_property( &tbox, "align", "center" );
+}
+
+:カラオケ画像設定
+{
+	&karaoke_pic = create_object( "Sprite" );
+	add_child( &scene, &karaoke_pic );
+
+	set_property( &karaoke_pic, "name", "pic" );
+	set_property( &karaoke_pic, "visible", 0 );
+	set_property( &karaoke_pic, "filename", "" );
+	set_property( &karaoke_pic, "x", 37 );
+	set_property( &karaoke_pic, "y", 76 );
+	set_property( &karaoke_pic, "width",  256 );
+	set_property( &karaoke_pic, "height", 256 );
+}
+
+:カラオケ得点ボード設定
+{
+	&karaoke_ptplate  = create_object( "Sprite" );
+	&karaoke_pt100	  = create_object( "Sprite" );
+	&karaoke_pt10	  = create_object( "Sprite" );
+	&karaoke_pt1	  = create_object( "Sprite" );
+	add_child( &scene, &karaoke_ptplate );
+	add_child( &scene, &karaoke_pt100 );
+	add_child( &scene, &karaoke_pt10 );
+	add_child( &scene, &karaoke_pt1 );
+
+	set_property( &karaoke_ptplate, "name", "ptplate" );
+	set_property( &karaoke_ptplate, "filename", &karaoke_folder + "point_panel.png" );
+	set_property( &karaoke_ptplate, "visible", 0 );
+	set_property( &karaoke_ptplate, "x", 37 );
+	set_property( &karaoke_ptplate, "y", 76 );
+	set_property( &karaoke_ptplate, "width",  256 );
+	set_property( &karaoke_ptplate, "height", 256 );
+
+	set_property( &karaoke_pt100, "name", "point100" );
+	set_property( &karaoke_pt100, "filename", &karaoke_folder + "l0.png" );
+	set_property( &karaoke_pt100, "visible", 0 );
+	set_property( &karaoke_pt100, "x", 107 );
+	set_property( &karaoke_pt100, "y", 152 );
+	set_property( &karaoke_pt100, "width",  32 );
+	set_property( &karaoke_pt100, "height", 64 );
+
+	set_property( &karaoke_pt10, "name", "point10" );
+	set_property( &karaoke_pt10, "filename", &karaoke_folder + "l0.png" );
+	set_property( &karaoke_pt10, "visible", 0 );
+	set_property( &karaoke_pt10, "x", 144 );
+	set_property( &karaoke_pt10, "y", 152 );
+	set_property( &karaoke_pt10, "width",  32 );
+	set_property( &karaoke_pt10, "height", 64 );
+
+	set_property( &karaoke_pt1, "name", "point1" );
+	set_property( &karaoke_pt1, "filename", &karaoke_folder + "l0.png" );
+	set_property( &karaoke_pt1, "visible", 0 );
+	set_property( &karaoke_pt1, "x", 181 );
+	set_property( &karaoke_pt1, "y", 152 );
+	set_property( &karaoke_pt1, "width",  32 );
+	set_property( &karaoke_pt1, "height", 64 );
+}
+
+:カラオケ結果ジングル設定
+{
+	&se_jin_a	= create_object( "SE" );
+	add_child( &scene, &se_jin_a );
+	set_property( &se_jin_a, "name", "se_jin_a" );
+	set_property( &se_jin_a, "filename", &karaoke_folder + "JIN_KARA_01.wav" );
+
+	&se_jin_b	= create_object( "SE" );
+	add_child( &scene, &se_jin_b );
+	set_property( &se_jin_b, "name", "se_jin_b" );
+	set_property( &se_jin_b, "filename", &karaoke_folder + "JIN_KARA_02.wav" );
+
+	&se_jin_c	= create_object( "SE" );
+	add_child( &scene, &se_jin_c );
+	set_property( &se_jin_c, "name", "se_jin_c" );
+	set_property( &se_jin_c, "filename", &karaoke_folder + "JIN_KARA_03.wav" );
+
+	&se_jin_d	= create_object( "SE" );
+	add_child( &scene, &se_jin_d );
+	set_property( &se_jin_d, "name", "se_jin_d" );
+	set_property( &se_jin_d, "filename", &karaoke_folder + "JIN_KARA_04.wav" );
+
+	&se_jin_e	= create_object( "SE" );
+	add_child( &scene, &se_jin_e );
+	set_property( &se_jin_e, "name", "se_jin_e" );
+	set_property( &se_jin_e, "filename", &karaoke_folder + "JIN_KARA_05.wav" );
+}
+
+//------------------------------------------------------------------------------------
+:環境音設定
+{
+	SWITCH &osn_name
+	{
+	CASE "intro";
+		&ambi	= "HOME_AMBI.wav";
+	
+	CASE "room";
+		&ambi	= "JISITU_AMBI.wav";
+
+	CASE "onsen";
+		&ambi	= "ONSEN_AMBI.wav";
+
+	CASE "ending";
+		&ambi	= "EKI_AMBI.wav";
+	
+	CASE "snowfield";
+		&ambi	= "SETUGEN_AMBI.wav";
+		
+	CASE "lake";
+		&ambi	= "KOHAN_AMBI.wav";
+		
+	CASE "wakasagi";
+		&ambi	= "HYOUJYOU_AMBI.wav";
+		
+	CASE "gc";
+		&ambi	= "GE-SEN_AMBI.wav";
+
+	CASE "hotel";
+		&ambi	= "HOTERUMAE_AMBI.wav";
+	
+	CASE "noodle";
+		&ambi	= "RA-MENYA_AMBI.wav";
+	
+	CASE "party";
+		&ambi	= "ENKAIJYOU_AMBI.wav";
+		
+	CASE "bar";
+		//&ambi	= "BAR_AMBI.wav";
+		&ambi	= "BGM_09.wav";
+		
+	CASE "shop";
+		&ambi	= "MINGEI_AMBI.wav";
+		
+	CASE "ski";
+		&ambi	= "SKI_AMBI.wav";
+		
+	CASE "spa";
+		&ambi	= "SIRANE_AMBI.wav";
+		
+	CASE "cave";
+		&ambi	= "CAVE_AMBI.wav";
+		
+	CASE "mhut";
+		&ambi	= "KOYA_AMBI.wav";
+		
+	CASE "mountain";
+		&ambi	= "YUKIYAMA_AMBI.wav";
+		
+	CASE "shrine";
+		&ambi	= "JINJYA_AMBI.wav";
+		
+	CASE DEFAULT;
+		EXIT;	// 環境音なし
+	}
+
+	set_property( &scene, "BGM", &se_folder + &osn_name + "/" + &ambi );
+}

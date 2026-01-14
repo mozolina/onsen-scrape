@@ -1,0 +1,5 @@
+ANIM_アイドル			hammer_toro_idling	0	/L
+ANIM_ハンマー攻撃成功	hammer_toro_of01		267		hammer_toro_of02		0	/S
+ANIM_ハンマー攻撃失敗	hammer_toro_of01		267		hammer_toro_of03		0	/S
+ANIM_鍋防御成功			hammer_toro_df01		267		hammer_toro_df02		0	/S
+ANIM_鍋防御失敗			hammer_toro_df01		267		hammer_toro_df03		0	/S

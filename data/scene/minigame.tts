@@ -1,0 +1,1098 @@
+//──────────────────────────────────────────
+//	ミニゲーム シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "ohanashi/";
+	&pokepi_folder		= "common/pokepi/";
+	&font_folder		= "common/font/";
+	&common_tex_folder	= "common/texture/";
+	&scene_folder		= &data_folder + "osn/";
+	&script_folder		= &data_folder + "script/";
+	&bg_folder			= &data_folder + "bg/";
+	&mg_folder			= &data_folder + "minigame/";
+	&abmi_folder		= &data_folder + "se/";
+
+	&pokepi_type	= master_pettypename();
+	&stage_name		= get_stage_name();
+
+	// ミニゲーム面での相手ポケピ
+	SWITCH &stage_name
+	{
+	CASE "snowfield";
+		&pokepi_type2 = "toro";
+	CASE "gc";
+		&pokepi_type2 = "jun";
+	CASE "party";
+		&pokepi_type2 = "pierre";
+	CASE "mhut";
+		&pokepi_type2 = "ricky";
+	CASE "ski";
+		&pokepi_type2 = "suzuki";
+	}
+
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+	
+	<サウンド設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// .osn 設定ファイル
+	set_property( &scene, "scene_file", &scene_folder + &stage_name + "_mg.osn" );
+	set_property( &scene, "bg_folder", &bg_folder );
+	
+	// 環境音フォルダ
+//	IF &stage_name != "gc"	// ゲームコーナーの環境SEは紛らわしいので入れない
+//	{
+//		set_property( &scene, "ambi_folder", &abmi_folder + &stage_name );
+//	}
+		
+	// メインスクリプト
+	set_property( &scene, "tts", &script_folder + "minigame_" + &pokepi_type2 + ".tts" );
+
+	// フェード色
+	set_property( &scene, "fade_color", "0 0 0" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&pokepi		= create_object( "Pokepi" );
+	&pokepi2	= create_object( "Pokepi" );
+	&bg_mask	= create_object( "BGMask" );
+	&input		= create_object( "InputBox" );
+	&wordsel	= create_object( "WordSelectBox" );
+
+	add_child( &scene, &pokepi );
+	add_child( &scene, &pokepi2 );
+	
+	// 同期アニメーションさせるオブジェクトを作成
+	SWITCH &pokepi_type2
+	{
+	CASE "toro";
+		&yuki_s	= create_object( "Pokepi" );
+		&yuki_m	= create_object( "Pokepi" );
+		&yuki_l	= create_object( "Pokepi" );
+		add_child( &scene, &yuki_s );	// 同期不要
+		add_child( &scene, &yuki_m );	// 同期不要
+		add_child( &scene, &yuki_l );	// 同期不要
+		
+	CASE "jun";
+		&obj1 = create_object( "Pokepi" );
+		add_child( &pokepi, &obj1 );
+	
+		&obj2 = create_object( "Pokepi" );
+		add_child( &pokepi2, &obj2 );
+		
+	CASE "pierre";
+		&dai = create_object( "Pokepi" );
+		add_child( &scene, &dai );	// 同期不要
+
+	CASE "ricky";
+		&ita = create_object( "Pokepi" );
+		add_child( &pokepi, &ita );			// ポケピに同期
+
+		&ita_dummy = create_object( "Pokepi" );
+		add_child( &scene, &ita_dummy );	// ダミー板は同期しない
+	}
+	
+	add_child( &scene, &bg_mask );
+	add_child( &scene, &input );
+	add_child( &scene, &wordsel );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	<ポケピ設定>;
+	<ラインエディタ設定>;
+	<単語窓設定>;
+	<サブオブジェクト設定>;
+	<ミニゲームステージ設定>;
+	<ポップアップメニュー設定>;
+}
+
+//------------------------------------------------------------------------------------
+:ポケピ設定
+{
+	// 自ポケピ
+	set_property( &pokepi, "name", "pokepi1" );
+	set_property( &pokepi, "type", &pokepi_type );
+	set_property( &pokepi, "filename",		&pokepi_folder + &pokepi_type + ".tro" );
+	set_property( &pokepi, "dictionary",	&pokepi_folder + &pokepi_type + ".pdc" );
+	set_property( &pokepi, "trs",			&pokepi_folder + &pokepi_type + ".trs" );
+	set_property( &pokepi, "animation_db",	&pokepi_folder + "ANIM.txt" );
+	set_property( &pokepi, "animation", "ANIM_アイドル" );
+
+//	IF &pokepi_type2 == "pierre" AND &pokepi_type == "suzuki"
+//	{
+//		// 連想ゲームのスズキはフキダシ位置が違う
+//		set_property( &pokepi, "position_mark", "mark1_suzuki" );
+//	}
+//	ELSE
+//	{
+		set_property( &pokepi, "position_mark", "mark1" );
+//	}
+	
+	<フキダシ設定>;
+	set_property( &pokepi, "fukidashi", &fukidashi );
+	
+	
+	// 相手ポケピの設定
+	set_property( &pokepi2, "name", "pokepi2" );
+	set_property( &pokepi2, "type", &pokepi_type2 );
+	set_property( &pokepi2, "filename",		&pokepi_folder + &pokepi_type2 + ".tro" );
+	set_property( &pokepi2, "dictionary",	&pokepi_folder + &pokepi_type2 + ".pdc" );
+	set_property( &pokepi2, "trs",			&pokepi_folder + &pokepi_type2 + ".trs" );
+	set_property( &pokepi2, "animation_db", &pokepi_folder + "ANIM.txt" );
+	set_property( &pokepi2, "position_mark", "mark2" );
+	set_property( &pokepi2, "animation", "ANIM_アイドル" );
+	
+	<相手フキダシ設定>;
+	set_property( &pokepi2, "fukidashi", &fukidashi2 );
+}
+
+//------------------------------------------------------------------------------------
+:フキダシ設定
+{
+	&fukidashi	= create_object( "Fukidashi" );
+	
+	set_property( &fukidashi, "name", "fukidashi" );
+	set_property( &fukidashi, "visible", 0 );
+	set_property( &fukidashi, "filename",  &data_folder + "fukidashi.png" );
+	set_property( &fukidashi, "filename2", &data_folder + "fukidashi3.png" );
+
+	set_property( &fukidashi, "x", 32 );
+	set_property( &fukidashi, "y", 64 );
+	set_property( &fukidashi, "width", 256 );
+	set_property( &fukidashi, "height", 128 );
+
+	<フキダシ用テキストボックス設定>;
+	set_property( &fukidashi, "textbox", &tbox_fukidashi );
+}
+
+:フキダシ用テキストボックス設定
+{
+	&tbox_fukidashi = create_object( "TextBox" );
+	
+	set_property( &tbox_fukidashi, "font", "" );
+	set_property( &tbox_fukidashi, "font_height", 20 );
+	set_property( &tbox_fukidashi, "font_color", "0.4 0.15 0.1" );
+}
+
+:相手フキダシ設定
+{
+	&fukidashi2	= create_object( "Fukidashi" );
+
+	set_property( &fukidashi2, "name", "fukidashi" );
+	set_property( &fukidashi2, "visible", 0 );
+
+	set_property( &fukidashi2, "filename",  &data_folder + "fukidashi2.png" );
+	set_property( &fukidashi2, "filename2", &data_folder + "fukidashi4.png" );
+	
+	set_property( &fukidashi2, "x", 64 );
+	set_property( &fukidashi2, "y", 64 );
+	set_property( &fukidashi2, "width", 256 );
+	set_property( &fukidashi2, "height", 128 );
+
+	<相手フキダシ用テキストボックス設定>;
+	set_property( &fukidashi2, "textbox", &tbox_fukidashi2 );
+}
+
+:相手フキダシ用テキストボックス設定
+{
+	&tbox_fukidashi2 = create_object( "TextBox" );
+
+	set_property( &tbox_fukidashi2, "font", "" );
+	set_property( &tbox_fukidashi2, "font_height", 20 );
+	set_property( &tbox_fukidashi2, "font_color", "0.4 0.15 0.1" );
+}
+
+//------------------------------------------------------------------------------------
+:ラインエディタ設定
+{
+	set_property( &input, "name", "input" );
+	set_property( &input, "visible", 0 );
+	
+	set_property( &input, "x", 0 );
+	set_property( &input, "y", 480-32 );
+	set_property( &input, "width", 640 );
+	set_property( &input, "height", 32 );
+
+	set_property( &input, "auto_ime", 1 );
+	set_property( &input, "filename", "inpframe.png" );
+}
+
+//------------------------------------------------------------------------------------
+:単語窓設定
+{
+	set_property( &wordsel, "name", "wordsel" );
+	set_property( &wordsel, "visible", 0 );
+	
+	set_property( &wordsel, "filename", &data_folder + "wordsel.png" );
+
+	set_property( &wordsel, "x", 32 );
+	set_property( &wordsel, "y", 16 );
+	set_property( &wordsel, "width", 256 );
+	set_property( &wordsel, "height", 64 );
+
+	<単語窓用テキストボックス設定>;
+	set_property( &wordsel, "textbox", &tbox_wordsel );
+}
+
+:単語窓用テキストボックス設定
+{
+	&tbox_wordsel = create_object( "TextBox" );
+	
+	set_property( &tbox_wordsel, "font", "" );
+	set_property( &tbox_wordsel, "font_height", 20 );
+	set_property( &tbox_wordsel, "font_color", "0.4 0.15 0.1" );
+}
+
+//------------------------------------------------------------------------------------
+:サブオブジェクト設定
+{
+	SWITCH &pokepi_type2
+	{
+	CASE "toro";
+		// 雪球
+		set_property( &yuki_s, "name", "yuki_s" );
+		set_property( &yuki_s, "type", "yuki_s" );
+		set_property( &yuki_s, "filename", &mg_folder + "yuki_s_obj.tro" );
+		set_property( &yuki_s, "shadow", 0 );
+		set_property( &yuki_s, "visible", 0 );
+		
+		set_property( &yuki_m, "name", "yuki_m" );
+		set_property( &yuki_m, "type", "yuki_m" );
+		set_property( &yuki_m, "filename", &mg_folder + "yuki_m_obj.tro" );
+		set_property( &yuki_m, "shadow", 0 );
+		set_property( &yuki_m, "visible", 0 );
+
+		set_property( &yuki_l, "name", "yuki_l" );
+		set_property( &yuki_l, "type", "yuki_l" );
+		set_property( &yuki_l, "filename", &mg_folder + "yuki_l_obj.tro" );
+		set_property( &yuki_l, "shadow", 0 );
+		set_property( &yuki_l, "visible", 0 );
+
+	CASE "jun";
+		// ハンマーセット
+		set_property( &obj1, "name", "obj1" );
+		set_property( &obj1, "type", "hammer" );
+		set_property( &obj1, "filename", &mg_folder + "hammer_" + &pokepi_type + "_obj.tro" );
+		set_property( &obj1, "position_mark", get_property( &pokepi, "position_mark") );
+		set_property( &obj1, "animation_db", &mg_folder + "ANIM_hammer_" + &pokepi_type + ".txt" );
+		set_property( &obj1, "animation", "ANIM_アイドル" );
+		set_property( &obj1, "trs", &mg_folder + "hammer_" + &pokepi_type + ".trs" );
+		set_property( &obj1, "shadow", 0 );
+		
+		set_property( &obj2, "name", "obj2" );
+		set_property( &obj2, "type", "hammer" );
+		set_property( &obj2, "filename", &mg_folder + "hammer_" + &pokepi_type2 + "_obj.tro" );
+		set_property( &obj2, "position_mark", get_property( &pokepi2, "position_mark") );
+		set_property( &obj2, "animation_db", &mg_folder + "ANIM_hammer_" + &pokepi_type2 + ".txt" );
+		set_property( &obj2, "animation", "ANIM_アイドル" );
+		set_property( &obj2, "trs", &mg_folder + "hammer_" + &pokepi_type2 + ".trs" );
+		set_property( &obj2, "shadow", 0 );
+		
+	CASE "pierre";
+		// 台
+		set_property( &dai, "name", "dai" );
+		set_property( &dai, "type", "dai" );
+		set_property( &dai, "filename", &mg_folder + "ren_" + &pokepi_type + "_obj.tro" );
+		set_property( &dai, "position_mark", "mark1" );
+		set_property( &dai, "animation_db", &mg_folder + "ANIM_dai_" + &pokepi_type + ".txt" );
+		set_property( &dai, "animation", "ANIM_アイドル" );
+		set_property( &dai, "shadow", 0 );
+
+	CASE "ricky";
+		// 板
+		set_property( &ita, "name", "ita" );
+		set_property( &ita, "type", "ita" );
+		set_property( &ita, "filename", &mg_folder + "ita_" + &pokepi_type + "_obj.tro" );
+		set_property( &ita, "position_mark", "mark1" );
+		set_property( &ita, "animation_db", &mg_folder + "ANIM_ita_" + &pokepi_type + ".txt" );
+		set_property( &ita, "animation", "ANIM_アイドル" );
+		set_property( &ita, "trs", &mg_folder + "ita_" + &pokepi_type + ".trs" );
+		set_property( &ita, "shadow", 0 );
+		
+		// ダミー板
+		set_property( &ita_dummy, "name", "ita_dummy" );
+		set_property( &ita_dummy, "type", "ita" );
+		set_property( &ita_dummy, "filename", &mg_folder + "ita_" + &pokepi_type + "_dummy.tro" );
+		set_property( &ita_dummy, "position_mark", "mark1" );
+		set_property( &ita_dummy, "animation_db", &mg_folder + "ANIM_ita_" + &pokepi_type + ".txt" );
+		set_property( &ita_dummy, "animation", "ANIM_アイドル" );
+		set_property( &ita_dummy, "shadow", 0 );
+	}
+}
+
+//------------------------------------------------------------------------------------
+:ミニゲームステージ設定
+{
+	SWITCH &pokepi_type2
+	{
+	CASE "toro";
+		<トロミニゲーム設定>;
+	CASE "jun";
+		<ジュンミニゲーム設定>;
+	CASE "pierre";
+		<ピエールミニゲーム設定>;
+	CASE "ricky";
+		<リッキーミニゲーム設定>;
+	CASE "suzuki";
+		<スズキミニゲーム設定>;
+	}
+}
+
+//------------------------------------------------------------------------------------
+:トロミニゲーム設定
+{
+	&得点ボード_自ポケピ		= create_object( "Sprite" );
+	&得点テキスト_自ポケピ		= create_object( "TextBox" );
+	&得点ボード_相手ポケピ		= create_object( "Sprite" );
+	&得点テキスト_相手ポケピ	= create_object( "TextBox" );
+	add_child( &scene, &得点ボード_自ポケピ );
+	add_child( &scene, &得点テキスト_自ポケピ );
+	add_child( &scene, &得点ボード_相手ポケピ );
+	add_child( &scene, &得点テキスト_相手ポケピ );
+
+	<トロ_得点ボード設定>;
+	<共通_タイマーウィンドウ設定>;
+}
+
+:トロ_得点ボード設定
+{
+	&x	= 16;
+	&y	= 343;
+	&width	= 64;
+	&height	= 64;
+
+	set_property( &得点ボード_自ポケピ, "name", "PtB1" );
+	set_property( &得点ボード_自ポケピ, "filename", &mg_folder + "ptpanel.png" );
+	set_property( &得点ボード_自ポケピ, "x", &x );
+	set_property( &得点ボード_自ポケピ, "y", &y );
+	set_property( &得点ボード_自ポケピ, "width",  &width );
+	set_property( &得点ボード_自ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_自ポケピ, "name", "PtT1" );
+	set_property( &得点テキスト_自ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_自ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_自ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_自ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_自ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_自ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_自ポケピ, "font_color", "0.8 0.8 1.0" );
+	set_property( &得点テキスト_自ポケピ, "align",   "center" );
+	set_property( &得点テキスト_自ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_自ポケピ, "text",  "" );
+
+	&x	= 640 - &width - &x;
+
+	set_property( &得点ボード_相手ポケピ, "name", "PtB2" );
+	set_property( &得点ボード_相手ポケピ, "filename", &mg_folder + "ptpanel.png" );
+	set_property( &得点ボード_相手ポケピ, "x", &x );
+	set_property( &得点ボード_相手ポケピ, "y", &y );
+	set_property( &得点ボード_相手ポケピ, "width",  &width );
+	set_property( &得点ボード_相手ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_相手ポケピ, "name", "PtT2" );
+	set_property( &得点テキスト_相手ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_相手ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_相手ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_相手ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_相手ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_相手ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_相手ポケピ, "font_color", "1.0 1.0 0.8" );
+	set_property( &得点テキスト_相手ポケピ, "align",   "center" );
+	set_property( &得点テキスト_相手ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_相手ポケピ, "text",  "" );
+}
+
+//------------------------------------------------------------------------------------
+:ジュンミニゲーム設定
+{
+	&QuestionBord1		= create_object( "Sprite" );
+	&QuestionText1		= create_object( "TextBox" );
+	&QuestionBord2		= create_object( "Sprite" );
+	&QuestionText2		= create_object( "TextBox" );
+	&FukidashiMini		= create_object( "Sprite" );
+	&FukidashiMiniText	= create_object( "TextBox" );
+	add_child( &scene, &QuestionBord1 );
+	add_child( &scene, &QuestionText1 );
+	add_child( &scene, &QuestionBord2 );
+	add_child( &scene, &QuestionText2 );
+	add_child( &scene, &FukidashiMini );
+	add_child( &scene, &FukidashiMiniText );
+	
+	&得点ボード_自ポケピ		= create_object( "Sprite" );
+	&得点テキスト_自ポケピ		= create_object( "TextBox" );
+	&得点ボード_相手ポケピ		= create_object( "Sprite" );
+	&得点テキスト_相手ポケピ	= create_object( "TextBox" );
+	add_child( &scene, &得点ボード_自ポケピ );
+	add_child( &scene, &得点テキスト_自ポケピ );
+	add_child( &scene, &得点ボード_相手ポケピ );
+	add_child( &scene, &得点テキスト_相手ポケピ );
+
+	<ジュン_問題ボード設定>;
+	<ジュン_得点ボード設定>;
+	<ジュン_ミニフキダシ設定>;
+}
+
+:ジュン_問題ボード設定
+{
+	&x	= 30;
+	&y	= 16;
+	&width	= 256;
+	&height	= 32;
+
+	set_property( &QuestionBord1, "name", "Qb1" );
+	set_property( &QuestionBord1, "filename", &mg_folder + "panel.png" );
+	set_property( &QuestionBord1, "x", &x );
+	set_property( &QuestionBord1, "y", &y );
+	set_property( &QuestionBord1, "width", 	&width );
+	set_property( &QuestionBord1, "height", &height );
+	set_property( &QuestionBord1, "visible", 1 );
+	
+	set_property( &QuestionBord2, "name", "Qb2" );
+	set_property( &QuestionBord2, "filename", &mg_folder + "panel.png" );
+	set_property( &QuestionBord2, "x", &x + 320 );
+	set_property( &QuestionBord2, "y", &y );
+	set_property( &QuestionBord2, "width",  &width );
+	set_property( &QuestionBord2, "height", &height );
+	set_property( &QuestionBord2, "visible", 1 );
+	
+	set_property( &QuestionText1,"name", "Qt1" );
+	set_property( &QuestionText1,"x", &x + 10 );
+	set_property( &QuestionText1,"y", &y + 4 );
+	set_property( &QuestionText1,"width",  &width  - 20 );
+	set_property( &QuestionText1,"height", &height - 8 );
+	set_property( &QuestionText1,"font", "" );
+	set_property( &QuestionText1,"font_height", 20 );
+	set_property( &QuestionText1,"font_color", "0.05 0.05 0.05" );
+	set_property( &QuestionText1,"visible", 1 );
+	
+	set_property( &QuestionText2,"name", "Qt2" );
+	set_property( &QuestionText2,"x", &x + 320 + 10 );
+	set_property( &QuestionText2,"y", &y + 4 );
+	set_property( &QuestionText2,"width",  &width  - 20 );
+	set_property( &QuestionText2,"height", &height - 8 );
+	set_property( &QuestionText2,"font", "" );
+	set_property( &QuestionText2,"font_height", 20 );
+	set_property( &QuestionText2,"font_color", "0.05 0.05 0.05" );
+	set_property( &QuestionText2,"visible", 1 );
+}
+
+:ジュン_得点ボード設定
+{
+	&x	= 4;
+	&y	= 295;
+	&width	= 64;
+	&height	= 64;
+
+	set_property( &得点ボード_自ポケピ, "name", "PtB1" );
+	set_property( &得点ボード_自ポケピ, "filename", &mg_folder + "ptpanel2.png" );
+	set_property( &得点ボード_自ポケピ, "x", &x );
+	set_property( &得点ボード_自ポケピ, "y", &y );
+	set_property( &得点ボード_自ポケピ, "width",  &width );
+	set_property( &得点ボード_自ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_自ポケピ, "name", "PtT1" );
+	set_property( &得点テキスト_自ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_自ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_自ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_自ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_自ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_自ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_自ポケピ, "font_color", "0.2 0.2 1.0" );
+	set_property( &得点テキスト_自ポケピ, "align",   "center" );
+	set_property( &得点テキスト_自ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_自ポケピ, "text",  "" );
+
+	&x	= 640 - &width - &x;
+
+	set_property( &得点ボード_相手ポケピ, "name", "PtB2" );
+	set_property( &得点ボード_相手ポケピ, "filename", &mg_folder + "ptpanel2.png" );
+	set_property( &得点ボード_相手ポケピ, "x", &x );
+	set_property( &得点ボード_相手ポケピ, "y", &y );
+	set_property( &得点ボード_相手ポケピ, "width",  &width );
+	set_property( &得点ボード_相手ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_相手ポケピ, "name", "PtT2" );
+	set_property( &得点テキスト_相手ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_相手ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_相手ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_相手ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_相手ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_相手ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_相手ポケピ, "font_color", "1.0 0.1 0.1" );
+	set_property( &得点テキスト_相手ポケピ, "align",   "center" );
+	set_property( &得点テキスト_相手ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_相手ポケピ, "text",  "" );
+}
+
+:ジュン_ミニフキダシ設定
+{
+	&x	= 380;
+	&y	= 95;
+	&width	= 256;
+	&height	= 64;
+
+	set_property( &FukidashiMini, "name", "FukidashiMini" );
+	set_property( &FukidashiMini, "filename", &mg_folder + "fukidashi_mini.png" );
+	set_property( &FukidashiMini, "x", &x );
+	set_property( &FukidashiMini, "y", &y );
+	set_property( &FukidashiMini, "width", 	&width );
+	set_property( &FukidashiMini, "height", &height );
+	set_property( &FukidashiMini, "visible", 0 );
+	
+	set_property( &FukidashiMiniText,"name", "FukidashiMiniText" );
+	set_property( &FukidashiMiniText,"x", &x + 16 );
+	set_property( &FukidashiMiniText,"y", &y + 6 );
+	set_property( &FukidashiMiniText,"width",  &width  - 32 );
+	set_property( &FukidashiMiniText,"height", 22 );
+	set_property( &FukidashiMiniText,"font", "" );
+	set_property( &FukidashiMiniText,"font_height", 20 );
+	set_property( &FukidashiMiniText,"font_color", "0.4 0.15 0.1" );
+	set_property( &FukidashiMiniText,"visible", 0 );
+	
+}
+
+//------------------------------------------------------------------------------------
+:ピエールミニゲーム設定
+{
+	&Panel1			= create_object( "Sprite" );
+	&Text1			= create_object( "TextBox" );
+	&Panel2			= create_object( "Sprite" );
+	&Text2			= create_object( "TextBox" );
+	&Panel3			= create_object( "Sprite" );
+	&Text3			= create_object( "TextBox" );
+	&Panel4			= create_object( "Sprite" );
+	&Text4			= create_object( "TextBox" );
+	&Panel5			= create_object( "Sprite" );
+	&Text5			= create_object( "TextBox" );
+	
+	&得点ボード_自ポケピ	= create_object( "Sprite" );
+	&得点テキスト_自ポケピ	= create_object( "TextBox" );
+
+	add_child( &scene, &Panel1 );
+	add_child( &scene, &Text1 );
+	add_child( &scene, &Panel2 );
+	add_child( &scene, &Text2 );
+	add_child( &scene, &Panel3 );
+	add_child( &scene, &Text3 );
+	add_child( &scene, &Panel4 );
+	add_child( &scene, &Text4 );
+	add_child( &scene, &Panel5 );
+	add_child( &scene, &Text5 );
+	
+	add_child( &scene, &得点ボード_自ポケピ );
+	add_child( &scene, &得点テキスト_自ポケピ );
+
+	<ピエール_選択パネル設定>;
+	<ピエール_得点ボード設定>;
+	<共通_タイマーウィンドウ設定>;
+}
+
+:ピエール_選択パネル設定
+{
+	&x	= 230;
+	&y	= 30;
+
+	set_property( &Panel1 , "name", "kakugenp" );
+	set_property( &Panel1 , "filename", &mg_folder + "panel.png" );
+	set_property( &Panel1 , "x", &x );
+	set_property( &Panel1 , "y", &y );
+	set_property( &Panel1 , "width", 200 );
+	set_property( &Panel1 , "height", 30 );
+	set_property( &Panel1 , "visible", 0 );
+	
+	set_property( &Panel2 , "name", "kakugenp" );
+	set_property( &Panel2 , "filename", &mg_folder + "panel.png" );
+	set_property( &Panel2 , "x", &x );
+	set_property( &Panel2 , "y", &y + 30*1 );
+	set_property( &Panel2 , "width", 200 );
+	set_property( &Panel2 , "height", 30 );
+	set_property( &Panel2 , "visible", 0 );
+
+	set_property( &Panel3 , "name", "kakugenp" );
+	set_property( &Panel3 , "filename", &mg_folder + "panel.png" );
+	set_property( &Panel3 , "x", &x );
+	set_property( &Panel3 , "y", &y + 30*2 );
+	set_property( &Panel3 , "width", 200 );
+	set_property( &Panel3 , "height", 30 );
+	set_property( &Panel3 , "visible", 0 );
+
+	set_property( &Panel4 , "name", "kakugenp" );
+	set_property( &Panel4 , "filename", &mg_folder + "panel.png" );
+	set_property( &Panel4 , "x", &x );
+	set_property( &Panel4 , "y", &y + 30*3 );
+	set_property( &Panel4 , "width", 200 );
+	set_property( &Panel4 , "height", 30 );
+	set_property( &Panel4 , "visible", 0 );
+
+	set_property( &Panel5 , "name", "kakugenp" );
+	set_property( &Panel5 , "filename", &mg_folder + "panel.png" );
+	set_property( &Panel5 , "x", &x );
+	set_property( &Panel5 , "y", &y + 30*4 );
+	set_property( &Panel5 , "width", 200 );
+	set_property( &Panel5 , "height", 30 );
+	set_property( &Panel5 , "visible", 0 );
+
+	set_property( &Text1, "name", "selecttext" );
+	set_property( &Text1, "x", &x + 16 );
+	set_property( &Text1, "y", &y );
+	set_property( &Text1, "width", 200 );
+	set_property( &Text1, "height", 30 );
+	set_property( &Text1, "font", "" );
+	set_property( &Text1, "font_height", 20 );
+	set_property( &Text1, "font_color", "0.05 0.05 0.05" );
+	set_property( &Text1, "visible", 0 );
+	set_property( &Text1, "valign", "center" );
+
+	set_property( &Text2, "name", "selecttext" );
+	set_property( &Text2, "x", &x + 16  );
+	set_property( &Text2, "y", &y + 30*1 );
+	set_property( &Text2, "width", 200 );
+	set_property( &Text2, "height", 30 );
+	set_property( &Text2, "font", "" );
+	set_property( &Text2, "font_height", 20 );
+	set_property( &Text2, "font_color", "0.05 0.05 0.05" );
+	set_property( &Text2, "visible", 0 );
+	set_property( &Text2, "valign", "center" );
+
+	set_property( &Text3, "name", "selecttext" );
+	set_property( &Text3, "x", &x + 16 );
+	set_property( &Text3, "y", &y + 30*2 );
+	set_property( &Text3, "width", 200 );
+	set_property( &Text3, "height", 30 );
+	set_property( &Text3, "font", "" );
+	set_property( &Text3, "font_height", 20 );
+	set_property( &Text3, "font_color", "0.05 0.05 0.05" );
+	set_property( &Text3, "visible", 0 );
+	set_property( &Text3, "valign", "center" );
+
+	set_property( &Text4, "name", "selecttext" );
+	set_property( &Text4, "x", &x + 16 );
+	set_property( &Text4, "y", &y + 30*3 );
+	set_property( &Text4, "width", 200 );
+	set_property( &Text4, "height", 30 );
+	set_property( &Text4, "font", "" );
+	set_property( &Text4, "font_height", 20 );
+	set_property( &Text4, "font_color", "0.05 0.05 0.05" );
+	set_property( &Text4, "visible", 0 );
+	set_property( &Text4, "valign", "center" );
+
+	set_property( &Text5, "name", "selecttext" );
+	set_property( &Text5, "x", &x + 16 );
+	set_property( &Text5, "y", &y + 30*4 );
+	set_property( &Text5, "width", 200 );
+	set_property( &Text5, "height", 30 );
+	set_property( &Text5, "font", "" );
+	set_property( &Text5, "font_height", 20 );
+	set_property( &Text5, "font_color", "0.05 0.05 0.05" );
+	set_property( &Text5, "valign", "center" );
+	set_property( &Text5, "visible", 0 );
+}
+
+:ピエール_得点ボード設定
+{
+	&x	= 16;
+	&y	= 16;
+	&width	= 64;
+	&height	= 64;
+
+	set_property( &得点ボード_自ポケピ, "name", "PtB1" );
+	set_property( &得点ボード_自ポケピ, "filename", &mg_folder + "ptpanel2.png" );
+	set_property( &得点ボード_自ポケピ, "x", &x );
+	set_property( &得点ボード_自ポケピ, "y", &y );
+	set_property( &得点ボード_自ポケピ, "width",  &width );
+	set_property( &得点ボード_自ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_自ポケピ, "name", "PtT1" );
+	set_property( &得点テキスト_自ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_自ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_自ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_自ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_自ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_自ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_自ポケピ, "font_color", "0.2 0.2 1.0" );
+	set_property( &得点テキスト_自ポケピ, "align",   "center" );
+	set_property( &得点テキスト_自ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_自ポケピ, "text",  "" );
+}
+
+//------------------------------------------------------------------------------------
+// 板割り
+
+:リッキーミニゲーム設定
+{
+	&KanaPanel		= create_object( "Sprite" );
+	&KanaText		= create_object( "TextBox" );
+	add_child( &scene, &KanaPanel );
+	add_child( &scene, &KanaText);
+
+	&得点ボード_自ポケピ	= create_object( "Sprite" );
+	&得点テキスト_自ポケピ	= create_object( "TextBox" );
+	add_child( &scene, &得点ボード_自ポケピ );
+	add_child( &scene, &得点テキスト_自ポケピ );
+
+	<リッキー_かなパネル設定>;
+	<リッキー_得点ボード設定>;
+	<共通_タイマーウィンドウ設定>;
+}
+
+:リッキー_かなパネル設定
+{
+	&x		= 275;
+	&y		= 100;
+	&width	= 90;
+	
+	set_property( &KanaPanel , "name", "kana" );
+	set_property( &KanaPanel , "filename", &mg_folder + "KanaPanel.png" );
+	set_property( &KanaPanel , "x", &x );
+	set_property( &KanaPanel , "y", &y );
+	set_property( &KanaPanel , "width",  &width );
+	set_property( &KanaPanel , "height", &width );
+	set_property( &KanaPanel , "visible", 0 );
+	
+	// かなテキスト
+//	&width = &width - 10*2;
+	
+	set_property( &KanaText, "name", "kanat" );
+	set_property( &KanaText, "x", &x );
+	set_property( &KanaText, "y", &y );
+	set_property( &KanaText, "width",  &width );
+	set_property( &KanaText, "height", &width );
+	set_property( &KanaText, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &KanaText, "font_height", &width - 20 );
+	set_property( &KanaText, "font_color", "0.05 0.05 0.05" );
+	set_property( &KanaText, "align",  "center" );
+	set_property( &KanaText, "valign", "center" );
+	set_property( &KanaText, "visible", 0 );
+}
+
+:リッキー_得点ボード設定
+{
+	&x	= 16;
+	&y	= 60;
+	&width	= 64;
+	&height	= 64;
+
+	set_property( &得点ボード_自ポケピ, "name", "PtB1" );
+	set_property( &得点ボード_自ポケピ, "filename", &mg_folder + "ptpanel2.png" );
+	set_property( &得点ボード_自ポケピ, "x", &x );
+	set_property( &得点ボード_自ポケピ, "y", &y );
+	set_property( &得点ボード_自ポケピ, "width",  &width );
+	set_property( &得点ボード_自ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_自ポケピ, "name", "PtT1" );
+	set_property( &得点テキスト_自ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_自ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_自ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_自ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_自ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_自ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_自ポケピ, "font_color", "0.2 0.2 1.0" );
+	set_property( &得点テキスト_自ポケピ, "align",   "center" );
+	set_property( &得点テキスト_自ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_自ポケピ, "text",  "" );
+}
+
+//------------------------------------------------------------------------------------
+:スズキミニゲーム設定
+{
+	&格言パネル				= create_object( "Sprite" );
+	&格言テキスト			= create_object( "TextBox" );
+	&得点ボード_自ポケピ	= create_object( "Sprite" );
+	&得点テキスト_自ポケピ	= create_object( "TextBox" );
+
+	add_child( &scene, &格言パネル );
+	add_child( &scene, &格言テキスト );
+	add_child( &scene, &得点ボード_自ポケピ );
+	add_child( &scene, &得点テキスト_自ポケピ );
+
+	<スズキ_格言パネル設定>;
+	<スズキ_得点ボード設定>;
+	<共通_タイマーウィンドウ設定>;
+}
+
+:スズキ_格言パネル設定
+{
+	&width	= 512;
+	&height	= 128;
+	&x		= (640-&width)/2;
+	&y		= 120;
+	
+	set_property( &格言パネル, "name", "kakugenp" );
+	set_property( &格言パネル, "filename", &mg_folder + "kakugen.png" );
+	set_property( &格言パネル, "x", &x );
+	set_property( &格言パネル, "y", &y );
+	set_property( &格言パネル, "width",	&width );
+	set_property( &格言パネル, "height", &height );
+	set_property( &格言パネル, "visible", 0 );
+
+	set_property( &格言テキスト, "name", "kakugent" );
+	set_property( &格言テキスト, "x", &x + 101 );
+	set_property( &格言テキスト, "y", &y + 21 );
+	set_property( &格言テキスト, "width",  306 );
+	set_property( &格言テキスト, "height", 82 );
+	set_property( &格言テキスト, "font", "" );
+	set_property( &格言テキスト, "font_height", 20 );
+	set_property( &格言テキスト, "font_color", "0.05 0.05 0.05" );
+	set_property( &格言テキスト, "align", "center" );	// 横中央
+	set_property( &格言テキスト, "valign", "center" );	// 縦中央
+	set_property( &格言テキスト, "visible", 0 );
+}
+
+:スズキ_得点ボード設定
+{
+	&x	= 16;
+	&y	= 343;
+	&width	= 64;
+	&height	= 64;
+
+	set_property( &得点ボード_自ポケピ, "name", "PtB1" );
+	set_property( &得点ボード_自ポケピ, "filename", &mg_folder + "ptpanel2.png" );
+	set_property( &得点ボード_自ポケピ, "x", &x );
+	set_property( &得点ボード_自ポケピ, "y", &y );
+	set_property( &得点ボード_自ポケピ, "width",  &width );
+	set_property( &得点ボード_自ポケピ, "height", &height );
+	
+	set_property( &得点テキスト_自ポケピ, "name", "PtT1" );
+	set_property( &得点テキスト_自ポケピ, "x", &x - 4 );
+	set_property( &得点テキスト_自ポケピ, "y", &y + 4 );
+	set_property( &得点テキスト_自ポケピ, "width",  &width  + 8 );
+	set_property( &得点テキスト_自ポケピ, "height", &height - 8 );
+	set_property( &得点テキスト_自ポケピ, "font", &font_folder + "dokoitsu48_kana.tfn" );
+	set_property( &得点テキスト_自ポケピ, "font_height", 48 );
+	set_property( &得点テキスト_自ポケピ, "font_color", "0.2 0.2 1.0" );
+	set_property( &得点テキスト_自ポケピ, "align",   "center" );
+	set_property( &得点テキスト_自ポケピ, "valign",  "center" );
+	set_property( &得点テキスト_自ポケピ, "text",  "" );
+}
+
+//------------------------------------------------------------------------------------
+:共通_タイマーウィンドウ設定
+{
+	&TimerWindow	= create_object( "Sprite" );
+	&TimerBar		= create_object( "Sprite" );
+	add_child( &scene, &TimerWindow);
+	add_child( &scene, &TimerBar);
+
+	&x = 0;
+	&y = 410;
+	&バーの最大長	= 193;
+	
+	set_property( &TimerWindow, "name", "timerwindow" );
+	set_property( &TimerWindow, "filename", &mg_folder + "TimerWindow.png" );
+	set_property( &TimerWindow, "x", &x );
+	set_property( &TimerWindow, "y", &y );
+	set_property( &TimerWindow, "width",  250 );
+	set_property( &TimerWindow, "height", 50  );
+	set_property( &TimerWindow, "visible", 0 );
+	
+	set_property( &TimerBar, "name", "timerwindow" );
+	set_property( &TimerBar, "filename", &mg_folder + "TimerBar.png" );
+	set_property( &TimerBar, "x", &x + 4 );
+	set_property( &TimerBar, "y", &y + 17 );
+	set_property( &TimerBar, "width",  &バーの最大長 );
+	set_property( &TimerBar, "height", 18 );
+	set_property( &TimerBar, "visible", 0 );
+}
+
+//------------------------------------------------------------------------------------
+:サウンド設定
+{
+	&mg_se_folder = &mg_folder + &pokepi_type2 + "_se/";
+	
+	SWITCH &pokepi_type2
+	{
+	CASE "toro";
+		// 雪合戦
+		&se_enter	= create_object( "SE" );
+		add_child( &scene, &se_enter );
+		set_property( &se_enter, "name", "se_enter" );
+		set_property( &se_enter, "filename", &mg_se_folder + "YUKI_ENTER.wav" );
+		
+		&se_nage	= create_object( "SE" );
+		add_child( &scene, &se_nage );
+		set_property( &se_nage, "name", "se_nage" );
+		set_property( &se_nage, "filename", &mg_se_folder + "YUKI_NAGE.wav" );
+
+	CASE "jun";
+		// ピコハンマー
+		&se_enter	= create_object( "SE" );
+		add_child( &scene, &se_enter );
+		set_property( &se_enter, "name", "se_enter" );
+		set_property( &se_enter, "filename", &mg_se_folder + "PICO_ENTER.wav" );
+
+		&se_show	= create_object( "SE" );
+		add_child( &scene, &se_show );
+		set_property( &se_show, "name", "se_show" );
+		set_property( &se_show, "filename", &mg_se_folder + "PICO_PANE_OP.wav" );
+		
+	CASE "pierre";
+		// 連想ゲーム
+		&se_enter	= create_object( "SE" );
+		add_child( &scene, &se_enter );
+		set_property( &se_enter, "name", "se_enter" );
+		set_property( &se_enter, "filename", &mg_se_folder + "REN_ENTER.wav" );
+
+		&se_o		= create_object( "SE" );
+		add_child( &scene, &se_o );
+		set_property( &se_o, "name", "se_o" );
+		set_property( &se_o, "filename", &mg_se_folder + "REN_SEIKAI.wav" );
+
+		&se_x		= create_object( "SE" );
+		add_child( &scene, &se_x );
+		set_property( &se_x, "name", "se_x" );
+		set_property( &se_x, "filename", &mg_se_folder + "REN_NG.wav" );
+
+		&se_show	= create_object( "SE" );
+		add_child( &scene, &se_show );
+		set_property( &se_show, "name", "se_show" );
+		set_property( &se_show, "filename", &mg_se_folder + "REN_SYUTSU.wav" );
+			
+	CASE "ricky";
+		// 板割り
+		&se_enter	= create_object( "SE" );
+		add_child( &scene, &se_enter );
+		set_property( &se_enter, "name", "se_enter" );
+		set_property( &se_enter, "filename", &mg_se_folder + "ITA_ENTER.wav" );
+
+		&se_show	= create_object( "SE" );
+		add_child( &scene, &se_show );
+		set_property( &se_show, "name", "se_show" );
+		set_property( &se_show, "filename", &mg_se_folder + "ITA_PANE_OP.wav" );
+			
+	CASE "suzuki";
+		// 格言
+		&se_enter	= create_object( "SE" );
+		add_child( &scene, &se_enter );
+		set_property( &se_enter, "name", "se_enter" );
+		set_property( &se_enter, "filename", &mg_se_folder + "KAKU_ENTER.wav" );
+
+		&se_o		= create_object( "SE" );
+		add_child( &scene, &se_o );
+		set_property( &se_o, "name", "se_o" );
+		set_property( &se_o, "filename", &mg_se_folder + "KAKU_SEIKAI.wav" );
+
+		&se_x		= create_object( "SE" );
+		add_child( &scene, &se_x );
+		set_property( &se_x, "name", "se_x" );
+		set_property( &se_x, "filename", &mg_se_folder + "KAKU_NG.wav" );
+
+		&se_show	= create_object( "SE" );
+		add_child( &scene, &se_show );
+		set_property( &se_show, "name", "se_show" );
+		set_property( &se_show, "filename", &mg_se_folder + "KAKU_SYUTSU.wav" );
+	}
+	
+	<環境音設定>;
+}
+
+:環境音設定
+{
+	SWITCH &stage_name
+	{
+	CASE "snowfield";
+		&ambi	= "BGM_04.wav";
+		
+	CASE "gc";
+		&ambi	= "BGM_05.wav";
+
+	CASE "party";
+		&ambi	= "BGM_06.wav";
+		
+	CASE "ski";
+		&ambi	= "BGM_07.wav";
+		
+	CASE "mhut";
+		&ambi	= "BGM_08.wav";
+		
+	CASE DEFAULT;
+		EXIT;	// 環境音なし
+	}
+
+	set_property( &scene, "BGM", &mg_folder + &ambi );
+}
+
+//------------------------------------------------------------------------------------
+:ポップアップメニュー設定
+{
+	// ダイアログボックス
+	&fader		= create_object( "Fader" );
+	&dlg	 	= create_object( "Sprite" );
+	&dlgtxt		= create_object( "TextBox" );
+	&dlgmenu	= create_object( "Menu" );
+		&btn_yes	= create_object( "Button" );
+		&btn_no		= create_object( "Button" );
+		add_child( &dlgmenu, &btn_yes );
+		add_child( &dlgmenu, &btn_no );
+
+	add_child( &scene, &fader );
+	add_child( &scene, &dlg );
+	add_child( &scene, &dlg );
+	add_child( &scene, &dlgtxt );
+	add_child( &scene, &dlgmenu );
+
+	// フェーダ
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "visible", 0 );
+	set_property( &fader, "color", "0 0 0" );
+	set_property( &fader, "alpha", 50 );
+
+	&w = 256;
+	&h = 128;
+	&x = (640-&w)/2;
+	&y = (480-&h)/2;
+	&button_width  = 64;
+	&button_height = 32;
+	
+	set_property( &dlg, "name", "dlg" );
+	set_property( &dlg, "visible", 0 );
+	set_property( &dlg, "filename", &common_tex_folder + "panel_mini.png" );
+	set_property( &dlg, "x", &x );
+	set_property( &dlg, "y", &y );
+	set_property( &dlg, "width",  &w );
+	set_property( &dlg, "height", &h );
+	
+	set_property( &dlgtxt, "name", "dlgtxt" );
+	set_property( &dlgtxt, "visible", 0 );
+	set_property( &dlgtxt, "font", "" );
+	set_property( &dlgtxt, "font_height", 20 );
+	set_property( &dlgtxt, "font_color", "1.0 0.5 0.5" );
+	set_property( &dlgtxt, "x", &x+16 );
+	set_property( &dlgtxt, "y", &y+16 );
+	set_property( &dlgtxt, "width",  &w-16*2 );
+	set_property( &dlgtxt, "height", &h-24 );
+
+	set_property( &dlgmenu, "name", "dlgmenu" );
+	set_property( &dlgmenu, "focus", 0 );
+	set_property( &dlgmenu, "visible", 0 );
+
+	set_property( &btn_yes, "name", "btn_yes" );
+	set_property( &btn_yes, "texture_normal", &common_tex_folder + "btn_yes_a.png" );
+	set_property( &btn_yes, "texture_focus",  &common_tex_folder + "btn_yes_b.png" );
+	set_property( &btn_yes, "x", &x + 40 );
+	set_property( &btn_yes, "y", &y + &h - &button_height - 24 );
+	set_property( &btn_yes, "width", &button_width );
+	set_property( &btn_yes, "height", &button_height );
+
+	set_property( &btn_no, "name", "btn_no" );
+	set_property( &btn_no, "texture_normal", &common_tex_folder + "btn_no_a.png" );
+	set_property( &btn_no, "texture_focus",  &common_tex_folder + "btn_no_b.png" );
+	set_property( &btn_no, "x", &x + &w - &button_width - 40 );
+	set_property( &btn_no, "y", &y + &h - &button_height - 24 );
+	set_property( &btn_no, "width", &button_width );
+	set_property( &btn_no, "height", &button_height );
+}

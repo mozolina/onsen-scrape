@@ -1,0 +1,283 @@
+//──────────────────────────────────────────
+//	ミニゲームメニュー画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "frontend/mgmenu/";
+	&pokepi_folder		= "common/pokepi/";
+	&common_tex_folder	= "common/texture/";
+
+	&scene = create_object( "Scene" );
+
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// ダミー3D設定
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	set_property( &scene, "BG", &data_folder + "mgmenu_bg.jpg" );
+	set_property( &scene, "BGM", "frontend/BGM_02.wav" );
+	set_property( &scene, "hatena", &data_folder + "hatena.png" );
+
+	set_property( &scene, "fadein_color", "1 1 1" );	// ホワイトアウト
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&panel_lt	= create_object( "Sprite" );
+	&panel_rt	= create_object( "Sprite" );
+	&panel_lb	= create_object( "Sprite" );
+	&panel_rb	= create_object( "Sprite" );
+
+	&title			= create_object( "Sprite" );
+	&label_cursor	= create_object( "Sprite" );
+	&label_esc		= create_object( "Sprite" );
+	
+	&menu			= create_object( "Menu" );
+		&btn_yuki		= create_object( "Button" );
+		&btn_pico		= create_object( "Button" );
+		&btn_renso		= create_object( "Button" );
+		&btn_ita		= create_object( "Button" );
+		&btn_kakugen	= create_object( "Button" );
+		add_child( &menu, &btn_yuki );
+		add_child( &menu, &btn_pico );
+		add_child( &menu, &btn_renso );
+		add_child( &menu, &btn_ita );
+		add_child( &menu, &btn_kakugen );
+
+	add_child( &scene, &panel_lt );
+	add_child( &scene, &panel_rt );
+	add_child( &scene, &panel_lb );
+	add_child( &scene, &panel_rb );
+
+	add_child( &scene, &title );
+	add_child( &scene, &label_cursor );
+	add_child( &scene, &label_esc );
+
+	add_child( &scene, &menu );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	<パネルと説明ラベル設定>;
+	<メニュー設定>;
+}
+
+//------------------------------------------------------------------------------------
+:パネルと説明ラベル設定
+{
+	// パネル
+	set_property( &panel_lt, "name", "plate_lt" );
+	set_property( &panel_lt, "filename", &data_folder + "plate_lt.png" );
+	set_property( &panel_lt, "x", 0 );
+	set_property( &panel_lt, "y", 0 );
+	set_property( &panel_lt, "width",  256 );
+	set_property( &panel_lt, "height", 256 );
+
+	set_property( &panel_rt, "name", "plate_rt" );
+	set_property( &panel_rt, "filename", &data_folder + "plate_rt.png" );
+	set_property( &panel_rt, "x", 256 );
+	set_property( &panel_rt, "y", 0 );
+	set_property( &panel_rt, "width",  256 );
+	set_property( &panel_rt, "height", 256 );
+
+	set_property( &panel_lb, "name", "plate_lb" );
+	set_property( &panel_lb, "filename", &data_folder + "plate_lb.png" );
+	set_property( &panel_lb, "x", 0 );
+	set_property( &panel_lb, "y", 256 );
+	set_property( &panel_lb, "width",  256 );
+	set_property( &panel_lb, "height", 256 );
+
+	set_property( &panel_rb, "name", "plate_rb" );
+	set_property( &panel_rb, "filename", &data_folder + "plate_rb.png" );
+	set_property( &panel_rb, "x", 256 );
+	set_property( &panel_rb, "y", 256 );
+	set_property( &panel_rb, "width",  256 );
+	set_property( &panel_rb, "height", 256 );
+	
+	// タイトル
+	set_property( &title, "name", "title" );
+	set_property( &title, "filename", &data_folder + "title_mgmenu.png" );
+	set_property( &title, "x", 20 );
+	set_property( &title, "y", 94 );
+	set_property( &title, "width",  256 );
+	set_property( &title, "height", 64 );
+	
+	// 説明ラベル
+	set_property( &label_cursor, "name", "label_cursor" );
+	set_property( &label_cursor, "filename", &data_folder + "label_cursor.png" );
+	set_property( &label_cursor, "x", 500 );
+	set_property( &label_cursor, "y", 110 );
+	set_property( &label_cursor, "width",  128 );
+	set_property( &label_cursor, "height", 128 );
+
+	set_property( &label_esc, "name", "label_esc" );
+	set_property( &label_esc, "filename", &data_folder + "label_esc.png" );
+	set_property( &label_esc, "x", 500 );
+	set_property( &label_esc, "y", 0 );
+	set_property( &label_esc, "width",  128 );
+	set_property( &label_esc, "height", 128 );
+}
+
+//------------------------------------------------------------------------------------
+:メニュー設定
+{
+	set_property( &menu, "name", "menu" );
+	
+	&x				= 45;
+	&y				= 170;
+	&button_width	= 128;
+	&button_height	= 128;
+	&dw				= 133;
+	&frame_time		= 500;
+
+	&btn = &btn_yuki;
+	&btn_name = "btn_yuki";
+
+	// 雪合戦
+	&anim_yuki = create_object( "SpriteAnim" );
+		&anim_yuki_1 = create_object( "Sprite" );
+		&anim_yuki_2 = create_object( "Sprite" );
+		add_child( &anim_yuki, &anim_yuki_1 );
+		add_child( &anim_yuki, &anim_yuki_2 );
+
+	set_property( &anim_yuki, "frame_time", &frame_time );
+	set_property( &anim_yuki_1, "filename", &data_folder + "btn_yuki_b1.png" );
+	set_property( &anim_yuki_1, "x", &x );
+	set_property( &anim_yuki_1, "y", &y );
+	set_property( &anim_yuki_1, "width", &button_width );
+	set_property( &anim_yuki_1, "height", &button_height );
+	set_property( &anim_yuki_2, "filename", &data_folder + "btn_yuki_b2.png" );
+	set_property( &anim_yuki_2, "x", &x );
+	set_property( &anim_yuki_2, "y", &y );
+	set_property( &anim_yuki_2, "width", &button_width );
+	set_property( &anim_yuki_2, "height", &button_height );
+
+	set_property( &btn_yuki, "name", "btn_yuki" );
+	set_property( &btn_yuki, "texture_normal", &data_folder + "btn_yuki_a.png" );
+	set_property( &btn_yuki, "anim_focus",  &anim_yuki );
+	set_property( &btn_yuki, "x", &x );
+	set_property( &btn_yuki, "y", &y );
+	set_property( &btn_yuki, "width", &button_width );
+	set_property( &btn_yuki, "height", &button_height );
+
+	// ピコハンマー
+	&anim_pico = create_object( "SpriteAnim" );
+		&anim_pico_1 = create_object( "Sprite" );
+		&anim_pico_2 = create_object( "Sprite" );
+		add_child( &anim_pico, &anim_pico_1 );
+		add_child( &anim_pico, &anim_pico_2 );
+
+	set_property( &anim_pico, "frame_time", &frame_time );
+	set_property( &anim_pico_1, "filename", &data_folder + "btn_pico_b1.png" );
+	set_property( &anim_pico_1, "x", &x + &dw );
+	set_property( &anim_pico_1, "y", &y );
+	set_property( &anim_pico_1, "width", &button_width );
+	set_property( &anim_pico_1, "height", &button_height );
+	set_property( &anim_pico_2, "filename", &data_folder + "btn_pico_b2.png" );
+	set_property( &anim_pico_2, "x", &x + &dw );
+	set_property( &anim_pico_2, "y", &y );
+	set_property( &anim_pico_2, "width", &button_width );
+	set_property( &anim_pico_2, "height", &button_height );
+
+	set_property( &btn_pico, "name", "btn_pico" );
+	set_property( &btn_pico, "texture_normal", &data_folder + "btn_pico_a.png" );
+	set_property( &btn_pico, "anim_focus",  &anim_pico );
+	set_property( &btn_pico, "x", &x + &dw );
+	set_property( &btn_pico, "y", &y );
+	set_property( &btn_pico, "width", &button_width );
+	set_property( &btn_pico, "height", &button_height );
+
+	// 連想ゲーム
+	&anim_renso = create_object( "SpriteAnim" );
+		&anim_renso_1 = create_object( "Sprite" );
+		&anim_renso_2 = create_object( "Sprite" );
+		add_child( &anim_renso, &anim_renso_1 );
+		add_child( &anim_renso, &anim_renso_2 );
+
+	set_property( &anim_renso, "frame_time", &frame_time );
+	set_property( &anim_renso_1, "filename", &data_folder + "btn_renso_b1.png" );
+	set_property( &anim_renso_1, "x", &x + &dw * 2 );
+	set_property( &anim_renso_1, "y", &y );
+	set_property( &anim_renso_1, "width", &button_width );
+	set_property( &anim_renso_1, "height", &button_height );
+	set_property( &anim_renso_2, "filename", &data_folder + "btn_renso_b2.png" );
+	set_property( &anim_renso_2, "x", &x + &dw * 2 );
+	set_property( &anim_renso_2, "y", &y );
+	set_property( &anim_renso_2, "width", &button_width );
+	set_property( &anim_renso_2, "height", &button_height );
+
+	set_property( &btn_renso, "name", "btn_renso" );
+	set_property( &btn_renso, "texture_normal", &data_folder + "btn_renso_a.png" );
+	set_property( &btn_renso, "anim_focus",  &anim_renso );
+	set_property( &btn_renso, "x", &x + &dw * 2 );
+	set_property( &btn_renso, "y", &y );
+	set_property( &btn_renso, "width", &button_width );
+	set_property( &btn_renso, "height", &button_height );
+
+	// 板割り
+	&anim_ita = create_object( "SpriteAnim" );
+		&anim_ita_1 = create_object( "Sprite" );
+		&anim_ita_2 = create_object( "Sprite" );
+		add_child( &anim_ita, &anim_ita_1 );
+		add_child( &anim_ita, &anim_ita_2 );
+
+	set_property( &anim_ita, "frame_time", &frame_time );
+	set_property( &anim_ita_1, "filename", &data_folder + "btn_ita_b1.png" );
+	set_property( &anim_ita_1, "x", &x );
+	set_property( &anim_ita_1, "y", &y + &dw );
+	set_property( &anim_ita_1, "width", &button_width );
+	set_property( &anim_ita_1, "height", &button_height );
+	set_property( &anim_ita_2, "filename", &data_folder + "btn_ita_b2.png" );
+	set_property( &anim_ita_2, "x", &x );
+	set_property( &anim_ita_2, "y", &y + &dw );
+	set_property( &anim_ita_2, "width", &button_width );
+	set_property( &anim_ita_2, "height", &button_height );
+
+	set_property( &btn_ita, "name", "btn_ita" );
+	set_property( &btn_ita, "texture_normal", &data_folder + "btn_ita_a.png" );
+	set_property( &btn_ita, "anim_focus",  &anim_ita );
+	set_property( &btn_ita, "x", &x );
+	set_property( &btn_ita, "y", &y + &dw );
+	set_property( &btn_ita, "width", &button_width );
+	set_property( &btn_ita, "height", &button_height );
+
+	// 格言
+	&anim_kakugen = create_object( "SpriteAnim" );
+		&anim_kakugen_1 = create_object( "Sprite" );
+		&anim_kakugen_2 = create_object( "Sprite" );
+		add_child( &anim_kakugen, &anim_kakugen_1 );
+		add_child( &anim_kakugen, &anim_kakugen_2 );
+
+	set_property( &anim_kakugen, "frame_time", &frame_time );
+	set_property( &anim_kakugen_1, "filename", &data_folder + "btn_kakugen_b1.png" );
+	set_property( &anim_kakugen_1, "x", &x + &dw );
+	set_property( &anim_kakugen_1, "y", &y + &dw );
+	set_property( &anim_kakugen_1, "width", &button_width );
+	set_property( &anim_kakugen_1, "height", &button_height );
+	set_property( &anim_kakugen_2, "filename", &data_folder + "btn_kakugen_b2.png" );
+	set_property( &anim_kakugen_2, "x", &x + &dw );
+	set_property( &anim_kakugen_2, "y", &y + &dw );
+	set_property( &anim_kakugen_2, "width", &button_width );
+	set_property( &anim_kakugen_2, "height", &button_height );
+
+	set_property( &btn_kakugen, "name", "btn_kakugen" );
+	set_property( &btn_kakugen, "texture_normal", &data_folder + "btn_kakugen_a.png" );
+	set_property( &btn_kakugen, "anim_focus",  &anim_kakugen );
+	set_property( &btn_kakugen, "x", &x + &dw );
+	set_property( &btn_kakugen, "y", &y + &dw );
+	set_property( &btn_kakugen, "width", &button_width );
+	set_property( &btn_kakugen, "height", &button_height );
+}

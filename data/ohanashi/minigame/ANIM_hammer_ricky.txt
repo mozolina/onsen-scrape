@@ -1,0 +1,5 @@
+ANIM_アイドル			hammer_ricky_idling	0	/L
+ANIM_ハンマー攻撃成功	hammer_ricky_of01		267		hammer_ricky_of02		0	/S
+ANIM_ハンマー攻撃失敗	hammer_ricky_of01		267		hammer_ricky_of03		0	/S
+ANIM_鍋防御成功			hammer_ricky_df01		267		hammer_ricky_df02		0	/S
+ANIM_鍋防御失敗			hammer_ricky_df01		267		hammer_ricky_df03		0	/S

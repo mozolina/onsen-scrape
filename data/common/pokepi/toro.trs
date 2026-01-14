@@ -1,0 +1,52 @@
+N1.wav
+N2.wav
+N3V.wav
+N4V.wav
+N5V.wav
+N6.wav
+N7.wav
+N13V.wav
+N14V.wav
+N21V.wav
+N24V.wav
+C4.wav
+C16-2.wav
+C17.wav
+YUKI_ATARI.wav
+
+clap01 100 N7.wav -5 22050
+clap02 450 N7.wav -5 22050
+dance 200 N7.wav -5 22050
+dance 1000 N7.wav -5 22050
+dance 1400 N21V.wav -5 22050
+dance 1800 N21V.wav -5 22050
+dance 2200 N21V.wav -5 22050
+dance 2600 N21V.wav -5 22050
+dance 3000 N7.wav -5 22050
+dance 3400 N7.wav -5 22050
+dance 3800 N7.wav -5 22050
+dance 4067 N21V.wav -5 22050
+dance 4867 N21V.wav -5 22050
+dance 5533 N21V.wav -5 22050
+dance 6133 N6.wav -5 22050
+dance 6666 N1.wav -5 22050
+jump02 333 N2.wav -9 23150
+jump02 667 N2.wav -5 17200
+jump01 333 N2.wav -7 23150
+jump01 667 N2.wav -5 17200
+korobu 400 C4.wav -5 22050
+run 300 N2.wav -5 0
+run 700 N2.wav -5 0
+sd_a03 600 N1.wav -5 22050
+sleep02a 0   N24V.wav -15 0
+sleep02a 820 N3V.wav  -15 0
+sleep02b 1333 N4V.wav -5 22050
+sleep03b 200 N6.wav -5 22050
+sleep03b 3667 N14V.wav -5 22050
+talk08 399 C17.wav -5 22050
+te07 66 C16-2.wav -5 22050
+te11 500 N13V.wav -5 17200
+te12 667 N14V.wav -5 17200
+walk 380  N1.wav -5 0
+walk 1040 N1.wav -5 0
+yuki_04 580 YUKI_ATARI.wav 0 22050

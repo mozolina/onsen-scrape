@@ -1,0 +1,11 @@
+BG onsen.jpg
+MASK onsen_mask_l.png onsen_mask_r.png
+PROJ 40 1.33333 1 1000
+CAMERA 0 0.6 3 0 0.6 0
+LIGHT 0.6 0.6 0.6 1 0 -0.099504 -0.995037
+AMBIENT 0.6 0.6 0.6 1
+MARK pierre 0 -0.362 -0.186 0 32 64 2
+MARK ricky 0 -0.3 -0.186 0 32 64 2
+MARK suzuki 0 -0.387 -0.186 0 32 64 2
+MARK toro 0 -0.3 -0.186 0 32 64 2
+MARK jun 0 -0.22 -0.186 0 32 64 2

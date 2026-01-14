@@ -1,0 +1,17 @@
+// システム定数定義スクリプト
+//		このファイルを修正することで、メインプログラムが参照する各種フォルダ名等をカスタマイズできます。
+:main
+{
+	&POKEPI_FOLDER			= "common/pokepi/";		// ポケピフォルダ
+	&TEXTURE_FOLDER			= "common/texture/";	// 共通テクスチャフォルダ
+	&FONT_FOLDER			= "common/font/";		// ビットマップフォントフォルダ
+	&COMMON_SE_FOLDER		= "common/se/";			// 共通ＳＥフォルダ
+	
+	&SCENE_SCRIPT_FOLDER	= "scene/";				// シーン設定スクリプトフォルダ
+	&SAVE_FOLDER			= "save/";				// セーブフォルダ
+	
+	&SAVE_FILENAME			= "save";				// セーブファイル名
+	&COMMON_SAVE_FILE		= "$Common$";			// 共通セーブファイルのファイル名
+	
+	&VERSION			= "2003_11_13.174.25";
+}

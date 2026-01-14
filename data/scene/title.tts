@@ -1,0 +1,224 @@
+//──────────────────────────────────────────
+//	タイトル画面 シーン設定スクリプト
+//──────────────────────────────────────────
+:main
+{
+	&data_folder		= "frontend/title/";
+	&common_tex_folder	= "common/texture/";
+	&pokepi_folder		= "common/pokepi/";
+
+	&scene = create_object( "Scene" );
+	
+	<シーンプロパティ設定>;
+	<オブジェクト階層作成>;
+	<オブジェクトプロパティ設定>;
+
+	<エラーダイアログ設定>;
+
+	UPDATE_SCENE;
+}
+
+//------------------------------------------------------------------------------------
+:シーンプロパティ設定
+{
+	// ダミー3D設定
+	set_property( &scene, "camera", "0.0 0.5 5.0 0.0 0.0 0.0" );
+	set_property( &scene, "projection", "40 1.333333 1.0 1000.0" );
+	set_property( &scene, "ambient", "0.5 0.5 0.5" );
+	set_property( &scene, "light", "0.6 0.6 0.6 0.0 -1.0 -10.0" );
+
+	set_property( &scene, "BG", &data_folder + "title_bg.jpg" );
+	set_property( &scene, "BGM", &data_folder + "OPENING.wav" );
+
+	// ホワイトアウト
+	set_property( &scene, "fade_color", "1 1 1" );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクト階層作成
+{
+	&logo		= create_object( "Sprite" );
+	&subtitle	= create_object( "Sprite" );
+	
+	&fader		= create_object( "Fader" );
+
+	&menu1			= create_object( "VibrateMenu" );
+		&ohanashi_btn	= create_object( "Button" );
+		&karaoke_btn	= create_object( "Button" );
+		&minigame_btn	= create_object( "Button" );
+		&exit_btn		= create_object( "Button" );
+		add_child( &menu1, &ohanashi_btn );
+		add_child( &menu1, &karaoke_btn );
+		add_child( &menu1, &minigame_btn );
+		add_child( &menu1, &exit_btn );
+
+	&menu2		= create_object( "VibrateMenu" );
+		&start_btn		= create_object( "Button" );
+		&cont_btn		= create_object( "Button" );
+		add_child( &menu2, &start_btn );
+		add_child( &menu2, &cont_btn );
+
+	&version	= create_object( "TextBox" );
+
+	add_child( &scene, &fader );
+
+	add_child( &scene, &logo );
+	add_child( &scene, &subtitle );
+
+	add_child( &scene, &menu1 );
+	add_child( &scene, &menu2 );
+	add_child( &scene, &version );
+}
+
+//------------------------------------------------------------------------------------
+:オブジェクトプロパティ設定
+{
+	// ---------- ロゴ等
+	
+	set_property( &logo, "name", "logo" );
+	set_property( &logo, "filename", &data_folder + "logo.png" );
+	set_property( &logo, "x", 362 );
+	set_property( &logo, "y", 13 );
+	set_property( &logo, "width",  256 );
+	set_property( &logo, "height", 256 );
+
+	set_property( &subtitle, "name", "subtitle" );
+	set_property( &subtitle, "filename", &data_folder + "subtitle.png" );
+	set_property( &subtitle, "x", 4 );
+	set_property( &subtitle, "y", 12 );
+	set_property( &subtitle, "width",  512 );
+	set_property( &subtitle, "height", 32 );
+	
+	// ---------- フェーダ
+	
+	set_property( &fader, "name", "fader" );
+	set_property( &fader, "visible", 0 );
+	set_property( &fader, "color", "1 1 1" );	// 白
+	set_property( &fader, "alpha", 50 );		// 50%
+	
+	// ---------- タイトルメニュー設定
+	
+	&button_width	= 256;
+	&button_height	= 32;
+	&x = 23;
+	&y = 267;
+	&d = 40;
+	
+	set_property( &menu1, "name", "menu1" );
+	set_property( &menu1, "focus", 0 );
+	set_property( &menu1, "vib_amplitude", 8 );
+	set_property( &menu1, "vib_period", 300 );
+
+	set_property( &ohanashi_btn, "name", "ohanashi" );
+	set_property( &ohanashi_btn, "texture_normal", &data_folder + "btn_ohanashi_a.png" );
+	set_property( &ohanashi_btn, "texture_focus",  &data_folder + "btn_ohanashi_b.png" );
+	set_property( &ohanashi_btn, "x", &x );
+	set_property( &ohanashi_btn, "y", &y );
+	set_property( &ohanashi_btn, "width", &button_width );
+	set_property( &ohanashi_btn, "height", &button_height );
+
+	set_property( &karaoke_btn, "name", "karaoke" );
+	set_property( &karaoke_btn, "texture_normal", &data_folder + "btn_karaoke_a.png" );
+	set_property( &karaoke_btn, "texture_focus",  &data_folder + "btn_karaoke_b.png" );
+	set_property( &karaoke_btn, "x", &x );
+	set_property( &karaoke_btn, "y", &y + &d*1 );
+	set_property( &karaoke_btn, "width", &button_width );
+	set_property( &karaoke_btn, "height", &button_height );
+
+	set_property( &minigame_btn, "name", "minigame" );
+	set_property( &minigame_btn, "texture_normal", &data_folder + "btn_minigame_a.png" );
+	set_property( &minigame_btn, "texture_focus",  &data_folder + "btn_minigame_b.png" );
+	set_property( &minigame_btn, "x", &x );
+	set_property( &minigame_btn, "y", &y + &d*2 );
+	set_property( &minigame_btn, "width", &button_width );
+	set_property( &minigame_btn, "height", &button_height );
+
+	set_property( &exit_btn, "name", "exit" );
+	set_property( &exit_btn, "texture_normal", &data_folder + "btn_exit_a.png" );
+	set_property( &exit_btn, "texture_focus",  &data_folder + "btn_exit_b.png" );
+	set_property( &exit_btn, "x", &x );
+	set_property( &exit_btn, "y", &y + &d*3 );
+	set_property( &exit_btn, "width", &button_width );
+	set_property( &exit_btn, "height", &button_height );
+
+	// ---------- お話モードメニュー設定
+
+	&y = 340;
+
+	set_property( &menu2, "name", "menu2" );
+	set_property( &menu2, "focus", 0 );
+	set_property( &menu2, "vib_amplitude", 8 );
+	set_property( &menu2, "vib_period", 300 );
+	set_property( &menu2, "visible", 0 );
+
+	set_property( &start_btn, "name", "start" );
+	set_property( &start_btn, "texture_normal", &data_folder + "btn_start_a.png" );
+	set_property( &start_btn, "texture_focus",  &data_folder + "btn_start_b.png" );
+	set_property( &start_btn, "x", &x );
+	set_property( &start_btn, "y", &y );
+	set_property( &start_btn, "width", &button_width );
+	set_property( &start_btn, "height", &button_height );
+
+	set_property( &cont_btn, "name", "continue" );
+	set_property( &cont_btn, "texture_normal", &data_folder + "btn_cont_a.png" );
+	set_property( &cont_btn, "texture_focus",  &data_folder + "btn_cont_b.png" );
+	set_property( &cont_btn, "x", &x );
+	set_property( &cont_btn, "y", &y + 60 );
+	set_property( &cont_btn, "width", &button_width );
+	set_property( &cont_btn, "height", &button_height );
+
+	// ---------- バージョンテキスト設定
+	
+	&x		= 300;
+	&y		= 460;
+	&width	= 320;
+	&height	= 15;
+
+	set_property( &version, "name", "version" );
+	set_property( &version, "font", "" );
+	set_property( &version, "font_height", 10 );
+	set_property( &version, "font_color", "0.2 0.2 0.2" );
+	set_property( &version, "x", &x );
+	set_property( &version, "y", &y );
+	set_property( &version, "width",  &width );
+	set_property( &version, "height", &height );
+	set_property( &version, "align", "right" );
+}
+
+//------------------------------------------------------------------------------------
+:エラーダイアログ設定
+{
+	// ダイアログボックス
+	&dlg	 	= create_object( "Sprite" );
+	&dlgtxt		= create_object( "TextBox" );
+
+	add_child( &scene, &dlg );
+	add_child( &scene, &dlgtxt );
+
+
+
+	&w = 256;
+	&h = 128;
+	&x = (640-&w)/2;
+	&y = (480-&h)/2;
+	&button_width  = 64;
+	&button_height = 32;
+	
+	set_property( &dlg, "name", "dlg" );
+	set_property( &dlg, "visible", 0 );
+	set_property( &dlg, "filename", &common_tex_folder + "panel_mini.png" );
+	set_property( &dlg, "x", &x );
+	set_property( &dlg, "y", &y );
+	set_property( &dlg, "width",  &w );
+	set_property( &dlg, "height", &h );
+	
+	set_property( &dlgtxt, "name", "dlgtxt" );
+	set_property( &dlgtxt, "visible", 0 );
+	set_property( &dlgtxt, "font", "" );
+	set_property( &dlgtxt, "font_height", 20 );
+	set_property( &dlgtxt, "font_color", "1.0 0.5 0.5" );
+	set_property( &dlgtxt, "x", &x+16 );
+	set_property( &dlgtxt, "y", &y+16 );
+	set_property( &dlgtxt, "width",  &w-16*2 );
+	set_property( &dlgtxt, "height", &h-24 );
+}
